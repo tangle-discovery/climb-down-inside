@@ -1,0 +1,277 @@
+{
+ "engine": "14RT-flex96C",
+ "checks": [
+  {
+   "id": "cycle",
+   "cmd": "python3 analysis/cycle.py --load 1 --load 0.5 --json analysis/headline_cycle.json",
+   "reads": {
+    "analysis/headline_cycle.json": {
+     "0.pmax": {
+      "expect": 146.08,
+      "tol_pct": 0.5,
+      "says": "firing pressure at full load, bar (published curve 145.5)"
+     },
+     "0.pcomp": {
+      "expect": 135.53,
+      "tol_pct": 0.5,
+      "says": "compression pressure at full load, bar"
+     },
+     "0.bsfc": {
+      "expect": 171.67,
+      "tol_pct": 0.3,
+      "min": 140,
+      "max": 215,
+      "says": "fuel at full load, g/kWh (published 171)"
+     },
+     "0.pscav": {
+      "expect": 3.8585,
+      "tol_pct": 0.5,
+      "says": "scavenge air at full load, bar"
+     },
+     "0.tcRpm": {
+      "expect": 10329.0,
+      "tol_pct": 0.5,
+      "says": "turbocharger speed at full load, rpm"
+     },
+     "0.surgeMargin": {
+      "expect": 0.088211,
+      "tol_pct": 5,
+      "min": 0.0,
+      "says": "distance of the compressor from surge at full load, share of flow",
+      "else": "The compressor would bark."
+     },
+     "1.pmax": {
+      "expect": 104.48,
+      "tol_pct": 0.5,
+      "says": "firing pressure at half load, bar (published curve 105.5)"
+     },
+     "1.bsfc": {
+      "expect": 172.41,
+      "tol_pct": 0.3,
+      "min": 140,
+      "max": 215,
+      "says": "fuel at half load, g/kWh"
+     }
+    }
+   }
+  },
+  {
+   "id": "two codes",
+   "cmd": "python3 analysis/two_codes.py",
+   "reads": {}
+  },
+  {
+   "id": "torsion",
+   "cmd": "python3 analysis/torsion.py",
+   "reads": {
+    "analysis/results.json": {
+     "torsion.one_node": {
+      "expect": 99.42,
+      "tol_pct": 1,
+      "says": "slowest natural twist of the shaft, swings a minute"
+     },
+     "torsion.two_node": {
+      "expect": 532.6,
+      "tol_pct": 1,
+      "says": "second natural twist, swings a minute"
+     },
+     "torsion.peak_line_one_cut": {
+      "expect": 26.4,
+      "tol_pct": 3,
+      "says": "worst twisting stress in the shaft line with one cylinder cut, MPa"
+     }
+    },
+    "analysis/torsion.json": {
+     "test_12_with_damper.0.error_vs_measured_pct": {
+      "min": -5,
+      "max": 5,
+      "says": "miss against the measured first natural twist of a 12-cylinder sister (LEE2009), %"
+     },
+     "test_12_with_damper.1.error_vs_measured_pct": {
+      "min": -5,
+      "max": 5,
+      "says": "miss against its measured second twist, %"
+     }
+    }
+   }
+  },
+  {
+   "id": "crankshaft",
+   "cmd": "python3 analysis/crankshaft.py",
+   "reads": {
+    "analysis/results.json": {
+     "crankshaft.acceptability": {
+      "expect": 1.53,
+      "tol_pct": 2,
+      "min": 1.15,
+      "says": "crankshaft fatigue factor by IACS UR M53",
+      "else": "The class rule wants 1.15: thicker pins, a longer web, or less firing pressure."
+     },
+     "crankshaft.slip_margin": {
+      "expect": 1.84,
+      "tol_pct": 2,
+      "min": 1.0,
+      "says": "grip of the shrink fit against the greatest torque",
+      "else": "The journal would slip in the web."
+     }
+    }
+   }
+  },
+  {
+   "id": "tie-rods",
+   "cmd": "python3 analysis/tie_rods.py",
+   "reads": {
+    "analysis/results.json": {
+     "tie_rod.preload": {
+      "expect": 5220000.0,
+      "tol_pct": 1,
+      "says": "pull of one tie rod, N"
+     },
+     "tie_rod.joint_margin": {
+      "expect": 1.31,
+      "tol_pct": 2,
+      "min": 1.0,
+      "says": "tie rod pull against the peak gas load on the worst girder",
+      "else": "The frame would open at every firing."
+     }
+    }
+   }
+  },
+  {
+   "id": "forces",
+   "cmd": "python3 analysis/forces.py",
+   "reads": {
+    "analysis/results.json": {
+     "forces.crosshead_pressure": {
+      "expect": 9.89,
+      "tol_pct": 2,
+      "says": "oil film load on the crosshead pin, MPa"
+     },
+     "forces.crankpin_pressure": {
+      "expect": 17.7,
+      "tol_pct": 2,
+      "max": 24,
+      "says": "load on the crankpin, MPa",
+      "else": "White metal does not live long above about 24."
+     },
+     "forces.guide_force": {
+      "expect": 1.11,
+      "tol_pct": 2,
+      "says": "sideways push of the crosshead shoe, MN"
+     }
+    }
+   }
+  },
+  {
+   "id": "firing-order",
+   "cmd": "python3 analysis/firing_order.py",
+   "reads": {
+    "analysis/firing_order.json": {
+     "order": {
+      "expect": [
+       1,
+       8,
+       14,
+       9,
+       2,
+       4,
+       11,
+       12,
+       7,
+       3,
+       5,
+       13,
+       10,
+       6
+      ],
+      "says": "best firing order found"
+     }
+    }
+   }
+  },
+  {
+   "id": "frame",
+   "cmd": "python3 analysis/frame.py",
+   "reads": {
+    "analysis/frame.json": {
+     "fits.0.f0_Hz": {
+      "expect": 6.57,
+      "tol_pct": 3,
+      "says": "frame frequency from the 1997 test bed measurement, Hz"
+     },
+     "fits.0.rms_all_orders_mm_s": {
+      "expect": 13.3,
+      "tol_pct": 8,
+      "says": "engine top, all orders, mm/s rms (measured 10.9 and 13.6)"
+     }
+    }
+   }
+  },
+  {
+   "id": "page shaking",
+   "cmd": "python3 analysis/shake_check.py",
+   "reads": {
+    "analysis/shake.json": {
+     "worst_pct": {
+      "max": 2.0,
+      "says": "page and Python apart on shaft stress, moments and guide force, %",
+      "else": "shake.js and torsion.py or forces.py no longer describe the same engine"
+     },
+     "twist_worst_pct": {
+      "max": 2.0,
+      "says": "page and Python apart on the angle of the shaft, %"
+     }
+    }
+   }
+  },
+  {
+   "id": "knowledge rows",
+   "cmd": "python3 refs/notes/row_numbers.py",
+   "home_only": true,
+   "reads": {}
+  },
+  {
+   "id": "liner",
+   "cmd": "python3 analysis/liner.py",
+   "reads": {
+    "analysis/liner.json": {
+     "headline.wall_full": {
+      "expect": 242.2,
+      "tol_pct": 2,
+      "says": "liner at the top ring's line at full load, C, film fitted to six measured depths"
+     },
+     "headline.dry_draws_quarter_s27": {
+      "max": 0,
+      "says": "draws of 4,000 with a wall dry of acid at 25 % load and 2.7 % sulphur",
+      "else": "the claim that a slow liner is always wet with acid has fallen: rewrite edge.md"
+     },
+     "headline.cross_s27": {
+      "expect": 81.18,
+      "tol_pct": 4,
+      "says": "load above which the top of the liner is dry of acid, 2.7 % sulphur, %"
+     },
+     "headline.water_six_points": {
+      "expect": 30.13,
+      "tol_pct": 8,
+      "says": "load below which water joins the acid there, %"
+     },
+     "headline.koh_miss": {
+      "expect": 6.651,
+      "tol_pct": 5,
+      "says": "how many times short our acid falls of what MAN measured"
+     },
+     "headline.cliff_half": {
+      "expect": 145.7,
+      "tol_pct": 2,
+      "says": "wall at which water floods the acid at half load, C (Mitsubishi saw 140)"
+     },
+     "headline.flooded_bypass": {
+      "expect": 19.93,
+      "tol_pct": 12,
+      "says": "chance that water floods the ring line with the bypass, %"
+     }
+    }
+   }
+  }
+ ]
+}

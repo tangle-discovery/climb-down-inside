@@ -1,0 +1,174 @@
+engine,case,what,cycle_py,cycle_js,unit,gap_pct
+14RT-flex96C,load=0.1,firing pressure,68.874,68.892,bar,+0.03
+14RT-flex96C,load=0.1,compression pressure,48.047,48.061,bar,+0.03
+14RT-flex96C,load=0.1,indicated pressure,5.006,5.0059,bar,-0.00
+14RT-flex96C,load=0.1,fuel rate,195.14,195.12,g/kWh,-0.01
+14RT-flex96C,load=0.1,scavenge pressure,1.074,1.0742,bar,+0.02
+14RT-flex96C,load=0.1,air flow,22.211,22.242,kg/s,+0.14
+14RT-flex96C,load=0.1,exhaust before turbine,567.52,567.39,K,-0.02
+14RT-flex96C,load=0.1,exhaust after turbine,562.95,562.8,K,-0.03
+14RT-flex96C,load=0.1,turbocharger speed,1505.4,1508.8,rpm,+0.23
+14RT-flex96C,load=0.1,trapped air ratio,3.0717,3.0741,-,+0.08
+14RT-flex96C,load=0.25,firing pressure,84.576,84.57,bar,-0.01
+14RT-flex96C,load=0.25,compression pressure,54.88,54.882,bar,+0.00
+14RT-flex96C,load=0.25,indicated pressure,8.3791,8.3794,bar,+0.00
+14RT-flex96C,load=0.25,fuel rate,179.82,179.81,g/kWh,-0.00
+14RT-flex96C,load=0.25,scavenge pressure,1.2233,1.2232,bar,-0.01
+14RT-flex96C,load=0.25,air flow,37.547,37.545,kg/s,-0.01
+14RT-flex96C,load=0.25,exhaust before turbine,695.37,695.75,K,+0.05
+14RT-flex96C,load=0.25,exhaust after turbine,676.86,677.27,K,+0.06
+14RT-flex96C,load=0.25,turbocharger speed,3235,3234.2,rpm,-0.03
+14RT-flex96C,load=0.25,trapped air ratio,2.0703,2.0701,-,-0.01
+14RT-flex96C,load=0.5,firing pressure,104.48,104.49,bar,+0.01
+14RT-flex96C,load=0.5,compression pressure,68.142,68.056,bar,-0.13
+14RT-flex96C,load=0.5,indicated pressure,12.714,12.713,bar,-0.00
+14RT-flex96C,load=0.5,fuel rate,172.41,172.4,g/kWh,-0.01
+14RT-flex96C,load=0.5,scavenge pressure,1.8598,1.8607,bar,+0.05
+14RT-flex96C,load=0.5,air flow,77.748,77.778,kg/s,+0.04
+14RT-flex96C,load=0.5,exhaust before turbine,691.04,690.93,K,-0.02
+14RT-flex96C,load=0.5,exhaust after turbine,624.63,624.56,K,-0.01
+14RT-flex96C,load=0.5,turbocharger speed,6560.2,6563.2,rpm,+0.05
+14RT-flex96C,load=0.5,trapped air ratio,1.8553,1.8562,-,+0.05
+14RT-flex96C,load=0.75,firing pressure,132.04,132.18,bar,+0.11
+14RT-flex96C,load=0.75,compression pressure,101.36,101.17,bar,-0.18
+14RT-flex96C,load=0.75,indicated pressure,16.349,16.347,bar,-0.01
+14RT-flex96C,load=0.75,fuel rate,169.01,168.95,g/kWh,-0.03
+14RT-flex96C,load=0.75,scavenge pressure,2.8718,2.8795,bar,+0.27
+14RT-flex96C,load=0.75,air flow,122.36,122.52,kg/s,+0.13
+14RT-flex96C,load=0.75,exhaust before turbine,678.61,677.32,K,-0.19
+14RT-flex96C,load=0.75,exhaust after turbine,560.02,558.7,K,-0.24
+14RT-flex96C,load=0.75,turbocharger speed,8769.6,8780.1,rpm,+0.12
+14RT-flex96C,load=0.75,trapped air ratio,2.0944,2.1005,-,+0.29
+14RT-flex96C,load=0.85,firing pressure,141.22,141.34,bar,+0.09
+14RT-flex96C,load=0.85,compression pressure,113.57,113.75,bar,+0.16
+14RT-flex96C,load=0.85,indicated pressure,17.685,17.684,bar,-0.00
+14RT-flex96C,load=0.85,fuel rate,168.19,168.15,g/kWh,-0.02
+14RT-flex96C,load=0.85,scavenge pressure,3.2218,3.2267,bar,+0.15
+14RT-flex96C,load=0.85,air flow,136.67,136.8,kg/s,+0.10
+14RT-flex96C,load=0.85,exhaust before turbine,684.99,684.27,K,-0.11
+14RT-flex96C,load=0.85,exhaust after turbine,551.9,551.19,K,-0.13
+14RT-flex96C,load=0.85,turbocharger speed,9313.7,9321.4,rpm,+0.08
+14RT-flex96C,load=0.85,trapped air ratio,2.1293,2.1331,-,+0.18
+14RT-flex96C,load=1,firing pressure,146.08,146.17,bar,+0.06
+14RT-flex96C,load=1,compression pressure,135.53,135.69,bar,+0.11
+14RT-flex96C,load=1,indicated pressure,19.594,19.594,bar,-0.00
+14RT-flex96C,load=1,fuel rate,171.67,171.65,g/kWh,-0.01
+14RT-flex96C,load=1,scavenge pressure,3.8585,3.8626,bar,+0.11
+14RT-flex96C,load=1,air flow,161.49,161.55,kg/s,+0.04
+14RT-flex96C,load=1,exhaust before turbine,707.87,707.35,K,-0.07
+14RT-flex96C,load=1,exhaust after turbine,549.57,549.13,K,-0.08
+14RT-flex96C,load=1,turbocharger speed,10329,10333,rpm,+0.04
+14RT-flex96C,load=1,trapped air ratio,2.1725,2.1751,-,+0.12
+14RT-flex96C,load=1.1,firing pressure,151.3,151.3,bar,-0.00
+14RT-flex96C,load=1.1,compression pressure,151.3,151.3,bar,-0.00
+14RT-flex96C,load=1.1,indicated pressure,20.814,20.814,bar,+0.00
+14RT-flex96C,load=1.1,fuel rate,175.19,175.18,g/kWh,-0.00
+14RT-flex96C,load=1.1,scavenge pressure,4.2525,4.2528,bar,+0.01
+14RT-flex96C,load=1.1,air flow,175.25,175.25,kg/s,+0.00
+14RT-flex96C,load=1.1,exhaust before turbine,733.75,733.83,K,+0.01
+14RT-flex96C,load=1.1,exhaust after turbine,558.94,559.15,K,+0.04
+14RT-flex96C,load=1.1,turbocharger speed,11055,11055,rpm,+0.00
+14RT-flex96C,load=1.1,trapped air ratio,2.1705,2.1705,-,-0.00
+14RT-flex96C,load=1 ambientT=318.1 coolerWaterT=309.1,firing pressure,142.89,142.96,bar,+0.05
+14RT-flex96C,load=1 ambientT=318.1 coolerWaterT=309.1,compression pressure,130,130.13,bar,+0.10
+14RT-flex96C,load=1 ambientT=318.1 coolerWaterT=309.1,indicated pressure,19.594,19.594,bar,-0.00
+14RT-flex96C,load=1 ambientT=318.1 coolerWaterT=309.1,fuel rate,173.4,173.38,g/kWh,-0.01
+14RT-flex96C,load=1 ambientT=318.1 coolerWaterT=309.1,scavenge pressure,3.7368,3.7399,bar,+0.08
+14RT-flex96C,load=1 ambientT=318.1 coolerWaterT=309.1,air flow,152.58,152.66,kg/s,+0.06
+14RT-flex96C,load=1 ambientT=318.1 coolerWaterT=309.1,exhaust before turbine,745.04,744.61,K,-0.06
+14RT-flex96C,load=1 ambientT=318.1 coolerWaterT=309.1,exhaust after turbine,583.17,582.89,K,-0.05
+14RT-flex96C,load=1 ambientT=318.1 coolerWaterT=309.1,turbocharger speed,10502,10506,rpm,+0.04
+14RT-flex96C,load=1 ambientT=318.1 coolerWaterT=309.1,trapped air ratio,2.0147,2.0166,-,+0.09
+14RT-flex96C,load=0.75 exhaustValveClose=-100,firing pressure,138.93,138.87,bar,-0.04
+14RT-flex96C,load=0.75 exhaustValveClose=-100,compression pressure,112.69,112.06,bar,-0.56
+14RT-flex96C,load=0.75 exhaustValveClose=-100,indicated pressure,16.349,16.35,bar,+0.00
+14RT-flex96C,load=0.75 exhaustValveClose=-100,fuel rate,168.9,168.91,g/kWh,+0.01
+14RT-flex96C,load=0.75 exhaustValveClose=-100,scavenge pressure,2.853,2.85,bar,-0.11
+14RT-flex96C,load=0.75 exhaustValveClose=-100,air flow,120.86,120.78,kg/s,-0.07
+14RT-flex96C,load=0.75 exhaustValveClose=-100,exhaust before turbine,680.72,681.51,K,+0.12
+14RT-flex96C,load=0.75 exhaustValveClose=-100,exhaust after turbine,563.1,563.99,K,+0.16
+14RT-flex96C,load=0.75 exhaustValveClose=-100,turbocharger speed,8730.1,8725.6,rpm,-0.05
+14RT-flex96C,load=0.75 exhaustValveClose=-100,trapped air ratio,2.22,2.2172,-,-0.13
+14RT-flex96C,load=0.75 blowby=0.03,firing pressure,130.08,130.16,bar,+0.06
+14RT-flex96C,load=0.75 blowby=0.03,compression pressure,98.372,98.132,bar,-0.24
+14RT-flex96C,load=0.75 blowby=0.03,indicated pressure,16.349,16.348,bar,-0.00
+14RT-flex96C,load=0.75 blowby=0.03,fuel rate,174.98,174.94,g/kWh,-0.02
+14RT-flex96C,load=0.75 blowby=0.03,scavenge pressure,2.8411,2.846,bar,+0.17
+14RT-flex96C,load=0.75 blowby=0.03,air flow,122.22,122.34,kg/s,+0.10
+14RT-flex96C,load=0.75 blowby=0.03,exhaust before turbine,695.63,694.84,K,-0.11
+14RT-flex96C,load=0.75 blowby=0.03,exhaust after turbine,576.19,575.41,K,-0.14
+14RT-flex96C,load=0.75 blowby=0.03,turbocharger speed,8733.6,8740.7,rpm,+0.08
+14RT-flex96C,load=0.75 blowby=0.03,trapped air ratio,2.0039,2.0076,-,+0.19
+14RT-flex96C,load=0.5 cylindersCut=1,firing pressure,107.84,107.88,bar,+0.03
+14RT-flex96C,load=0.5 cylindersCut=1,compression pressure,69.346,69.279,bar,-0.10
+14RT-flex96C,load=0.5 cylindersCut=1,indicated pressure,13.703,13.703,bar,-0.00
+14RT-flex96C,load=0.5 cylindersCut=1,fuel rate,173.94,173.92,g/kWh,-0.02
+14RT-flex96C,load=0.5 cylindersCut=1,scavenge pressure,1.8968,1.8983,bar,+0.08
+14RT-flex96C,load=0.5 cylindersCut=1,air flow,79.333,79.369,kg/s,+0.05
+14RT-flex96C,load=0.5 cylindersCut=1,exhaust before turbine,691.56,691.15,K,-0.06
+14RT-flex96C,load=0.5 cylindersCut=1,exhaust after turbine,622.9,622.52,K,-0.06
+14RT-flex96C,load=0.5 cylindersCut=1,turbocharger speed,6679.7,6684.2,rpm,+0.07
+14RT-flex96C,load=0.5 cylindersCut=1,trapped air ratio,1.7409,1.7424,-,+0.09
+14RT-flex96C,load=1 cylindersCut=2 governor=1,speed the governor allows,81.727,81.688,rpm,-0.05
+14RT-flex96C,load=1 cylindersCut=2 governor=1,lowest,79.667,79.504,rpm,-0.20
+14RT-flex96C,load=1 cylindersCut=2 governor=1,highest,91.889,91.813,rpm,-0.08
+14RT-flex96C,load=0.675 turbosCutOut=1,firing pressure,144.56,144.52,bar,-0.02
+14RT-flex96C,load=0.675 turbosCutOut=1,compression pressure,124.39,124.37,bar,-0.01
+14RT-flex96C,load=0.675 turbosCutOut=1,indicated pressure,15.308,15.308,bar,+0.00
+14RT-flex96C,load=0.675 turbosCutOut=1,fuel rate,169.99,170,g/kWh,+0.00
+14RT-flex96C,load=0.675 turbosCutOut=1,scavenge pressure,3.3285,3.328,bar,-0.02
+14RT-flex96C,load=0.675 turbosCutOut=1,air flow,114.99,115.02,kg/s,+0.03
+14RT-flex96C,load=0.675 turbosCutOut=1,exhaust before turbine,663.55,664.01,K,+0.07
+14RT-flex96C,load=0.675 turbosCutOut=1,exhaust after turbine,522.07,522.48,K,+0.08
+14RT-flex96C,load=0.675 turbosCutOut=1,turbocharger speed,9790.6,9791.5,rpm,+0.01
+14RT-flex96C,load=0.675 turbosCutOut=1,trapped air ratio,2.5378,2.5372,-,-0.03
+6 x 500 x 2200 mm,load=0.1,firing pressure,69.791,69.829,bar,+0.06
+6 x 500 x 2200 mm,load=0.1,compression pressure,48.147,48.153,bar,+0.01
+6 x 500 x 2200 mm,load=0.1,indicated pressure,5.0058,5.0059,bar,+0.00
+6 x 500 x 2200 mm,load=0.1,fuel rate,199.49,199.49,g/kWh,+0.00
+6 x 500 x 2200 mm,load=0.1,scavenge pressure,1.0668,1.0668,bar,+0.00
+6 x 500 x 2200 mm,load=0.1,air flow,2.6711,2.6714,kg/s,+0.01
+6 x 500 x 2200 mm,load=0.1,exhaust before turbine,545.58,545.87,K,+0.05
+6 x 500 x 2200 mm,load=0.1,exhaust after turbine,541.11,541.39,K,+0.05
+6 x 500 x 2200 mm,load=0.1,turbocharger speed,4275.2,4275.7,rpm,+0.01
+6 x 500 x 2200 mm,load=0.1,trapped air ratio,3.0589,3.059,-,+0.01
+6 x 500 x 2200 mm,load=0.25,firing pressure,86.958,86.958,bar,+0.00
+6 x 500 x 2200 mm,load=0.25,compression pressure,56.38,56.391,bar,+0.02
+6 x 500 x 2200 mm,load=0.25,indicated pressure,8.3788,8.3794,bar,+0.01
+6 x 500 x 2200 mm,load=0.25,fuel rate,181.49,181.5,g/kWh,+0.01
+6 x 500 x 2200 mm,load=0.25,scavenge pressure,1.2261,1.2262,bar,+0.01
+6 x 500 x 2200 mm,load=0.25,air flow,4.8508,4.8529,kg/s,+0.04
+6 x 500 x 2200 mm,load=0.25,exhaust before turbine,639.65,639.96,K,+0.05
+6 x 500 x 2200 mm,load=0.25,exhaust after turbine,620.34,620.65,K,+0.05
+6 x 500 x 2200 mm,load=0.25,turbocharger speed,9764.7,9768.1,rpm,+0.04
+6 x 500 x 2200 mm,load=0.25,trapped air ratio,2.1654,2.1655,-,+0.01
+6 x 500 x 2200 mm,load=0.5,firing pressure,107.39,107.45,bar,+0.05
+6 x 500 x 2200 mm,load=0.5,compression pressure,70.683,70.797,bar,+0.16
+6 x 500 x 2200 mm,load=0.5,indicated pressure,12.713,12.712,bar,-0.01
+6 x 500 x 2200 mm,load=0.5,fuel rate,173.29,173.24,g/kWh,-0.03
+6 x 500 x 2200 mm,load=0.5,scavenge pressure,1.8249,1.8281,bar,+0.18
+6 x 500 x 2200 mm,load=0.5,air flow,9.5279,9.5368,kg/s,+0.09
+6 x 500 x 2200 mm,load=0.5,exhaust before turbine,653.75,652.9,K,-0.13
+6 x 500 x 2200 mm,load=0.5,exhaust after turbine,588.34,587.42,K,-0.16
+6 x 500 x 2200 mm,load=0.5,turbocharger speed,19182,19210,rpm,+0.14
+6 x 500 x 2200 mm,load=0.5,trapped air ratio,1.9091,1.9128,-,+0.19
+6 x 500 x 2200 mm,load=0.75,firing pressure,133.4,133.47,bar,+0.05
+6 x 500 x 2200 mm,load=0.75,compression pressure,103.72,103.85,bar,+0.13
+6 x 500 x 2200 mm,load=0.75,indicated pressure,16.349,16.348,bar,-0.00
+6 x 500 x 2200 mm,load=0.75,fuel rate,169.34,169.31,g/kWh,-0.02
+6 x 500 x 2200 mm,load=0.75,scavenge pressure,2.7448,2.7482,bar,+0.12
+6 x 500 x 2200 mm,load=0.75,air flow,14.452,14.465,kg/s,+0.09
+6 x 500 x 2200 mm,load=0.75,exhaust before turbine,654.68,654.29,K,-0.06
+6 x 500 x 2200 mm,load=0.75,exhaust after turbine,540.53,540.08,K,-0.08
+6 x 500 x 2200 mm,load=0.75,turbocharger speed,25402,25418,rpm,+0.06
+6 x 500 x 2200 mm,load=0.75,trapped air ratio,2.1141,2.1172,-,+0.14
+6 x 500 x 2200 mm,load=1,firing pressure,145.06,145.1,bar,+0.03
+6 x 500 x 2200 mm,load=1,compression pressure,136.8,136.92,bar,+0.09
+6 x 500 x 2200 mm,load=1,indicated pressure,19.593,19.593,bar,-0.00
+6 x 500 x 2200 mm,load=1,fuel rate,171.82,171.8,g/kWh,-0.01
+6 x 500 x 2200 mm,load=1,scavenge pressure,3.6524,3.6557,bar,+0.09
+6 x 500 x 2200 mm,load=1,air flow,18.772,18.788,kg/s,+0.08
+6 x 500 x 2200 mm,load=1,exhaust before turbine,689.1,688.88,K,-0.03
+6 x 500 x 2200 mm,load=1,exhaust after turbine,536.55,536.33,K,-0.04
+6 x 500 x 2200 mm,load=1,turbocharger speed,29925,29941,rpm,+0.05
+6 x 500 x 2200 mm,load=1,trapped air ratio,2.1733,2.1755,-,+0.10

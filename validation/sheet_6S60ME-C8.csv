@@ -1,0 +1,9 @@
+# MAN B&W 6S60ME-C8.5, bore 600, stroke 2400 mm, 9,930 kW at 90.4 rpm, 16.2 bar mean effective. Engine shop test points of HOSSEINI2026 (ASME OMAE2026-182237), figs 2 to 6, PDF pages 6 to 8.
+# The figures are vector drawings: the values are the centres of the printed diamonds, good to the last digit given. Not stated in the paper: ambient, fuel heating value, whether the fuel is corrected to ISO, whether scavenge pressure is absolute (1.43 at 25 % load only makes sense as absolute).
+load_pct,pscav_bar,pcomp_bar,pmax_bar,T_before_turbine_C,bsfc_g_kWh
+25,1.43,71,111,232,177.0
+35,1.74,86,128,240,174.9
+50,2.06,102,144,280,170.0
+70,2.92,115,155,315,167.7
+75,3.03,116,156,328,170.0
+100,3.72,136,162,380,175.0

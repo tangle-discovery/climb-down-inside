@@ -1,0 +1,461 @@
+name,value,unit,kind,source
+geometry.bore,0.96,m,published,TR2008 p23
+geometry.stroke,2.5,m,published,TR2008 p23
+geometry.cylinders,14,-,published,TR2008 p23
+geometry.pitch,1.68,m,computed,TR2008 p23 length table: A(14)-A(13) = 25914-24234 mm
+geometry.gear_bay,0.91,m,computed,"TR2008 p23: A(8)-A(7)-pitch = 910 mm, the supply-unit drive in the middle, from 8 cylinders up"
+geometry.gear_after_cyl,7,-,assumed,mid-engine drive; settle with a 14-cylinder outline drawing
+geometry.rod_length,2.88,m,published,"FD11 PDF 13, connecting rod assembly A2-40692: 2880 between pin centres; LEE2009 Table 3 r/l 0.434 agrees. My reading off OPS11 p16, 2845 +/-9, was wrong: that sheet is unevenly shrunk (column 6.13 mm/px, bedplate 6.03)"
+geometry.bedplate_width,4.48,m,published,TR2008 p23 B
+geometry.bedplate_half,1.8,m,published,TR2008 p23 C
+geometry.height_above_shaft,10.925,m,published,TR2008 p23 D
+geometry.depth_below_shaft,2.594,m,published,TR2008 p23 G
+geometry.length,25.914,m,published,TR2008 p23 A
+geometry.piston_draw_height,12.95,m,published,TR2008 p23 F
+geometry.mass_dry,2300,t,published,TR2008 p23
+geometry.crosshead_pin_diameter,0.9,m,published,MM2014 0330-1 p16: crosshead pin outer diameter 900 (0/-0.10)
+geometry.crankpin_diameter,0.99,m,published,MM2014 0330-1 p16: crankshaft (pin) outer diameter 990 (0/-0.10)
+geometry.main_journal_diameter,0.99,m,published,"FD11 PDF 9, main bearing assembly A1-20691"
+geometry.main_bearing_shell_width,0.425,m,published,"FD11 PDF 9: shell 425 long, 15.5 clear of the web each side; MM2014 0330-1 p5 agrees"
+rating.power_per_cylinder,5720,kW,published,OPS11 p31 curve title; RTA14 p1
+rating.speed,102,rpm,published,OPS11 p31; TR2008 p23
+rating.pmax_full,145,bar,published,"RTAC2004 PDF p5, principal parameters"
+rating.bsfc_full,171,g/kWh,published,"RTAC2004 PDF p5 at 5,720 kW a cylinder and 18.6 bar; LCV 42.7 MJ/kg, ISO 3046-1, tolerance 5%, no engine-driven pumps (PDF p23)"
+rating.fuel_lcv,42.7,MJ/kg,published,RTAC2004 PDF p23
+masses.piston_with_rod,5444,kg,published,MM2014 0360-1 p2: piston with piston rod complete
+masses.piston_crown,1420,kg,published,MM2014 0360-1 p2
+masses.piston_skirt,361,kg,published,MM2014 0360-1 p2
+masses.piston_rod,3287,kg,published,MM2014 0360-1 p2
+masses.crosshead_with_shoes,7417,kg,published,"MM2014 0360-1 p2: crosshead with guide shoes, complete"
+masses.connecting_rod,7900,kg,published,MM2014 0360-1 p2: connecting rod complete
+masses.tie_rod,1335,kg,published,MM2014 0360-1 p1: tie rod complete
+masses.cylinder_liner,9058,kg,published,MM2014 0360-1 p1
+masses.cylinder_cover,6893,kg,published,MM2014 0360-1 p1: cover without accessories
+masses.reciprocating,17834,kg/cyl,published,"LEE2009 Table 3, 12RT-flex96C-B reciprocating mass per cylinder"
+masses.crank_unbalance,7001.0,kg,computed,"analysis/forces.py: two webs and crankpin at crank radius, from the web outline measured on FD11 PDF 6 and 7"
+masses.conrod_rotating_share,0.47,-,computed,"cad/masses.json: balance point of rod, covers, shells and studs, 0.468 of the length from the crosshead (a second sum of ours from FD11 PDF 13: 0.48); was 0.54 assumed"
+masses.crosshead_pin,4680,kg,published,MM2014 0360-1: crosshead complete without shoes
+masses.guide_shoe,1325,kg,published,"MM2014 0360-1: guide shoe complete, each"
+masses.con_rod_shank,5330,kg,published,MM2014 0360-1
+masses.main_bearing_cover,949,kg,published,"MM2014 0360-1: 850 to 949, wide type taken"
+masses.main_bearing_shell,234,kg,published,"MM2014 0360-1: 184 to 234, wide type taken"
+masses.supporting_ring,3580,kg,published,MM2014 0360-1
+masses.crankpin_cover,1226,kg,published,MM2014 0360-1: lower half of the bottom end bearing with its two studs
+masses.crosshead_cover,854,kg,published,MM2014 0360-1: upper half of the top end bearing
+masses.crosshead_shell,202,kg,published,MM2014 0360-1
+masses.crankpin_shell,91,kg,published,MM2014 0360-1
+masses.spraying_plate,256,kg,published,MM2014 0360-1: spraying plate with oil pipe
+masses.exhaust_valve_complete,2927,kg,published,MM2014 0360-1
+masses.valve_spindle,234,kg,published,MM2014 0360-1
+masses.starting_valve,104,kg,published,MM2014 0360-1
+masses.injection_valve,26.6,kg,published,MM2014 0360-1
+masses.flywheel,7800,kg,published,"MM2014 0360-1: 4070 to 7800, heaviest taken"
+crank.web_thickness,410,mm,published,WNSD1997 fig 19 p18; 1680 = 404 + 2 x 410 + 456
+crank.pin_length,404,mm,published,"WNSD1997 fig 19 p18, crank throw of the RTA96C. My reading of OPS11 p17 was 415 +/-10. A 1997 drawing: no later one in hand, but the free journal of 456 it leaves agrees with FD11 PDF 9"
+crank.web_width,1924,mm,measured,"FD11 PDF 6: web across the shaft at shaft height, scaled by the 990 journal, +/-10 mm"
+crank.web_radius,948,mm,measured,"FD11 PDF 6: lower edge of the web from the shaft centre, +/-10 mm"
+crank.web_width_at_pin,1445,mm,measured,"FD11 PDF 6: web width at the crankpin centre, scaled by the 990 journal, +/-12 mm"
+crank.web_top_above_pin,493,mm,measured,"FD11 PDF 7: top of the web above the crankpin centre, +/-15 mm"
+crank.pin_bore,395,mm,measured,"FD11 PDF 6: bore of the crankpin that takes weight out of the throw, +/-8 mm"
+crank.relief_bottom,1009,mm,measured,"WNSD1997 fig 19: height above the shaft where the outer bevel starts, scaled by the 990 pin, +/-10 mm"
+crank.fillet_radius,62,mm,measured,"WNSD1997 fig 19: fillet recessed into the web under the pin, scaled by the 990 pin, +/-10 mm"
+crank.shrink_ratio,1.9,mm/m,assumed,shrink fit interference over diameter; class rules for semi-built shafts work near 1.4 to 2.0; not checked further
+crank.collar_radius,995,mm,measured,"FD11 PDF 10: thrust collar, scaled by the pitch, +/-20 mm"
+crank.collar_x0,-1478,mm,measured,"FD11 PDF 10: aft face of the thrust collar from cylinder 1, +/-20 mm"
+crank.collar_x1,-1132,mm,measured,"FD11 PDF 10: forward face of the thrust collar from cylinder 1, +/-20 mm"
+crank.belly_bevel,214,mm,measured,"WNSD1997 fig 19: depth of the bevel on the inner lower edge of the web, +/-10 mm"
+tie_rod.diameter,140,mm,published,"MM2014 0352-1: tie rod thread M140x6, and no shank wider than its thread goes through the nut. Check: 1335 kg less two nuts of 49 and two rings of 33 (MM2014 0360-1) over 9.58 m gives 141"
+tie_rod.y,912,mm,measured,"FD11 PDF 9 and OPS11 p167, both scaled by the 990 journal, +/-5 mm"
+tie_rod.bore,186,mm,measured,"FD11 PDF 9: hole in the bearing girder, +/-4 mm"
+tie_rod.thread_diameter,140,mm,published,MM2014 0352-1 tightening values: tie rod M140x6
+tie_rod.top_above_jacket,480,mm,measured,"FD11 PDF 6: end of the tie rod above the jacket top, with hydraulic thread, +/-30 mm"
+tie_rod.nut_height,140,mm,computed,49 kg a nut (MM2014 0360-1) at one thread diameter high gives 250 outside; analysis/tie_rods.py
+tie_rod.elongation_1000bar,16.5,mm,published,MM2014 1903-1: 15.5 to 17.5 total from 100 to 1000 bar; FD11 PDF 63 measured 13.35 to 14.25 on engine 3928
+bearing.saddle_bore,1081,mm,published,FD11 PDF 9: housing bore of the main bearing
+bearing.clearance_main_max,0.5,mm,published,"FD11 PDF 9: +0.40 to +0.50 tight; MM2014 0330-1 allows 0.3 to 0.6 new, 0.75 worn"
+bearing.clearance_main_min,0.4,mm,published,FD11 PDF 9: +0.40 to +0.50 with elastic studs and tie rods tight
+bearing.cover_length,405,mm,published,FD11 PDF 9: type I
+bearing.shell_thickness,45,mm,published,FD11 PDF 63: lower shell 45.00 nominal
+bearing.stud_y,596,mm,measured,"FD11 PDF 9: elastic studs from the shaft centre, scaled by the 990 journal, +/-5 mm"
+bearing.cover_seat,350,mm,published,FD11 PDF 9: stud nut seat above the bedplate top
+bearing.cover_top,917,mm,measured,"FD11 PDF 9, +/-6 mm"
+bearing.stud_x,110,mm,assumed,TR2008 p14: two pairs of studs a cap; their spacing along the shaft is not drawn
+bearing.thrust_clearance,0.96,mm,measured,FD11 PDF 64: measured on engine 3928; plan 0.80 to 1.30
+bearing.stud_thread,64,mm,published,MM2014 0352-1: M64x6
+heights.crosshead_to_crown,4465,mm,computed,crosshead.foot_height 380 plus 4085 from piston rod foot to crown rim (FD11 PDF 12). OPS11 reading was 4434
+heights.column_top_above_tdc_crosshead,670,mm,computed,"FD11 PDF 6: column top 400 + 4400 = 4800, less crosshead pin at TDC 1250 + 2880 = 4130. OPS11 reading was 653"
+heights.jacket_height,2200,mm,published,FD11 PDF 6: 2200 from column top to the platform and jacket top. OPS11 reading was 2203
+heights.bedplate_top,400,mm,published,FD11 PDF 6 and 9: 400 above the shaft centre
+heights.bedplate_foot,1800,mm,published,"FD11 PDF 6: bedplate 2200 high, 400 of it above the shaft centre. OPS11 reading was 1806"
+heights.liner_top_above_crown,6.1,mm,measured,"FD11 PDF 62: distance b, piston at top centre below the upper edge of the liner, eleven cylinders 5.72 to 6.52, mean 6.14, no shims. Our height stack gives 5"
+shaft.throw_inertia,40010.0,kg m2,computed,"fit to LEE2009 (12RT-flex96C-B, calculated there: 196.81 cpm with damper; 74.73 rad/s and 283,708 kg m2 without); analysis/torsion.py"
+shaft.throw_stiffness,3798000000.0,N m/rad,computed,"fit to LEE2009 (12RT-flex96C-B, calculated there: 196.81 cpm with damper; 74.73 rad/s and 283,708 kg m2 without); analysis/torsion.py"
+shaft.line_stiffness,33180000.0,N m/rad,computed,"analysis/torsion.py: 121 m of class minimum shaft, 833 mm, the last 10 m 1.22 times thicker"
+shaft.flywheel_inertia,35000,kg m2,assumed,"flywheel, thrust collar and flanges; MM2014 0360-1 gives flywheel mass 4070-7800 kg; settle with a torsional calculation sheet"
+shaft.gear_inertia,8000,kg m2,assumed,gear wheel on crankshaft 2315 to 3517 kg (MM2014 0360-1) at about 1.6 m
+shaft.free_end_inertia,2171,kg m2,computed,"analysis/torsion.py: damper inner part 671 kg m2 (540 on the 12-cylinder sister, LEE2009, resized with the ring) plus the free-end flange"
+shaft.damper_inertia,12130.0,kg m2,computed,"analysis/torsion.py: the maker's 12-cylinder damper (LEE2009) resized by the same mass, tuning and loss ratios"
+shaft.damper_stiffness,46780000.0,N m/rad,computed,analysis/torsion.py: as shaft.damper_inertia
+shaft.damper_damping,242300.0,N m s/rad,computed,analysis/torsion.py: as shaft.damper_inertia
+shaft.propeller_inertia_wet,545600.0,kg m2,computed,analysis/torsion.py: LEE2009 propeller scaled with torque to the 5/3
+shaft.line_diameter,0.833,m,computed,analysis/torsion.py: IACS UR M68.4 with 600 N/mm2 steel
+shaft.internal_loss,0.02,-,computed,"analysis/torsion.py: ratio of critical, set so the 12-cylinder shaft without damper shows the 35 N/mm2 LEE2009 calculates in the ninth order"
+shaft.line_length,121,m,measured,"EMMA2013: DMAIB marine accident report, Emma Maersk flooding, December 2013, figure 30, scaled on the 397.71 m length: propeller to engine-room bulkhead (frame 166) 117 m plus 2 to 7 m to the engine, whose place in the 36 m room is not drawn; trade captions say 120 m"
+shaft.line_inertia,49460.0,kg m2,computed,analysis/torsion.py: the same shaft as shaft.line_stiffness
+shaft.free_flange_inertia,1500,kg m2,assumed,"coupling flange and stub at the free end, round number; the damper hub comes on top of it in shaft.free_end_inertia"
+running.firing_order,"[1, 8, 14, 9, 2, 4, 11, 12, 7, 3, 5, 13, 10, 6]",-,computed,"analysis/firing_order.py: least moment in orders 1, 2, 4 to 7. It is the mirror image of sequence 53 in EP1496217, and the same rule returns the maker's own 12-cylinder order; the maker's 14-cylinder order is not on file"
+frame.h_mode_freq,6.6,Hz,computed,"analysis/frame.py: from the third and fifth order sideways motion measured on the 11RTA96C test bed (WNSD1997 fig. 65, p. 46); 6.4 to 6.7 there. In a ship the bottom is softer and stays are fitted: 5 to 9 Hz is the band to quote"
+frame.x_mode_freq,6.6,Hz,computed,"analysis/frame.py: from the third and fifth order sideways motion measured on the 11RTA96C test bed (WNSD1997 fig. 65, p. 46); taken the same for rocking and twisting, as for slices that each stand on their own piece of foundation"
+frame.damping,0.05,-,assumed,"ratio of critical, engine frame with friction bracing"
+frame.moving_share,0.73,-,computed,"analysis/frame.py: from the third and fifth order sideways motion measured on the 11RTA96C test bed (WNSD1997 fig. 65, p. 46): mass that seems to move with the top when the whole length rocks, share of dry mass, foundation included"
+frame.axial_freq,8.0,Hz,assumed,engine and double bottom fore and aft
+frame.station_height,5.0,m,assumed,platform beside the column at crosshead top; settle with CAD platform height
+frame.band,"[5.0, 9.0]",Hz,assumed,where a ship may put the frame frequency: no published figure for a 12 to 14 cylinder engine of this bore was found (3 searches)
+hull.length,397.71,m,published,"EMMA2013 p. 5, length overall"
+hull.breadth,56.4,m,published,EMMA2013 p. 5
+hull.mass,260000,t,assumed,loaded displacement plus vertical added water; checked later
+hull.two_node_freq,0.45,Hz,assumed,"vertical bending, large container ship"
+hull.damping,0.02,-,assumed,"ratio of critical, rises with order in the code"
+hull.engine_position,0.38,-,measured,"EMMA2013: DMAIB marine accident report, Emma Maersk flooding, December 2013, figure 30, scaled on the 397.71 m length: engine centre from the stern, engine taken mid-way in its room; was 0.35 assumed"
+hull.thrust,4500000.0,N,assumed,"propeller thrust at full power, about 0.65*80 MW/(11.8 m/s)"
+crosshead.guide_half_width,712,mm,measured,"OPS11 p193: running face of the guide plate from the centre line, scaled by the 900 pin, +/-6 mm"
+crosshead.shoe_height,1290,mm,measured,"OPS11 p192, scaled by the 900 pin, +/-8 mm"
+crosshead.foot_height,380,mm,measured,"seat of the piston rod foot above the pin centre: 376 on OPS11 p192 scaled by the 900 pin, 385 if the crown rim meets the joint; +/-6 mm"
+crosshead.pin_center_length,874,mm,measured,"OPS11 p193 scaled by the 900 pin, +/-8 mm; fits the 880 housing of FD11 PDF 13"
+crosshead.pin_length,1220,mm,measured,"OPS11 PDF 193 scaled by the 900 pin, +/-10 mm: the pin alone. The 1272 that stood here ran over the retaining covers, 26 thick each"
+crosshead.journal_small,551,mm,measured,"OPS11 p193: ends that carry the guide shoes, scaled by the 900 pin, +/-6 mm"
+crosshead.pin_bore,176,mm,measured,"OPS11 p192: central oil drain bore, scaled by the 900 pin, +/-6 mm"
+crosshead.shoe_x_in,481,mm,measured,"OPS11 p193: inner edge of the guide shoe from the cylinder centre, +/-8 mm"
+crosshead.shoe_x_out,747,mm,measured,"OPS11 p193: outer edge of the guide shoe from the cylinder centre, +/-8 mm"
+crosshead.shell_thickness,22,mm,measured,"OPS11 p192, scaled by the 900 pin, +/-4 mm"
+crosshead.foot_x,562,mm,measured,"OPS11 p192 and p193: piston rod foot along the shaft, +/-6 mm; the fork gap is 576 (FD11 PDF 13)"
+crosshead.foot_y,496,mm,measured,"OPS11 p193 and FD11 PDF 12: piston rod foot across the shaft, +/-6 mm"
+crosshead.foot_thickness,154,mm,measured,"FD11 PDF 12 scaled by the printed 720, +/-4 mm"
+crosshead.guide_clearance,1.0,mm,published,"FD11 PDF 63: shoe to guide plan 0.20 to 1.10, both sides together on this engine 0.94 to 1.26 at the lower edge; 1.0 taken"
+crosshead.foot_stud_thread,52,mm,published,"MM2014 0352-1 item 32: M52, piston rod to crosshead"
+crosshead.clearance_vertical,0.7,mm,published,"MM2014 0330-1: 0.50 to 0.90 new, 1.05 worn; middle taken"
+con_rod.shank_diameter,360,mm,published,FD11 PDF 13. OPS11 reading was 354
+con_rod.big_end_width,1410,mm,published,FD11 PDF 13. OPS11 reading was 1405
+con_rod.big_end_radius,675,mm,published,FD11 PDF 13: lower cover reaches 675 below the crankpin centre. OPS11 reading was 670
+con_rod.big_end_height,650,mm,measured,"OPS11 p16: palm above the crankpin centre, 107 px at 6.065, +/-10 mm"
+con_rod.big_stud_y,583,mm,measured,"OPS11 p16: 94 px from the centre line at 6.2, +/-8 mm"
+con_rod.big_end_thickness,370,mm,published,FD11 PDF 13: thickness along the shaft
+con_rod.small_end_width,1250,mm,published,"FD11 PDF 13: across the crosshead bearing, fuel to exhaust side"
+con_rod.small_end_thickness,880,mm,published,FD11 PDF 13: length of the crosshead bearing housing along the shaft
+con_rod.small_end_fork_gap,576,mm,published,"FD11 PDF 13: clear width between the two upper covers, where the piston rod foot stands"
+con_rod.small_end_radius,615,mm,published,FD11 PDF 13: upper covers reach 615 above the crosshead pin centre
+con_rod.small_stud_thread,80,mm,published,MM2014 0352-1 item 29: M80x6
+con_rod.big_stud_thread,110,mm,published,MM2014 0352-1 item 30: M110x6
+con_rod.clearance_vertical,0.65,mm,published,"MM2014 0330-1: 0.50 to 0.80 new, 0.95 worn; middle taken"
+piston.rod_diameter,370,mm,published,"FD11 PDF 12, piston assembly A2-21242. OPS11 reading was 360"
+piston.height,720,mm,published,FD11 PDF 12: crown rim to the lower edge of the skirt
+piston.top_land,205,mm,measured,"FD11 PDF 12 scaled by the printed 720: crown rim to the first ring groove, +/-2 mm"
+piston.groove_pitch,53.4,mm,measured,"FD11 PDF 12: grooves at 205, 257, 311 and 365, +/-2 mm"
+piston.crown_height,432,mm,measured,"FD11 PDF 12: crown rim to the seat on the skirt, +/-3 mm"
+piston.dish_depth,45,mm,measured,"FD11 PDF 12: middle of the crown below its rim, +/-3 mm"
+piston.wall_bore_r,375,mm,measured,"FD11 PDF 12: pitch radius of the twelve elastic bolts, +/-3 mm"
+piston.bolts,12,-,published,OPS11 p194: crown and rod held by twelve elastic bolts
+piston.rod_bore,196,mm,measured,"FD11 PDF 12: bore of the piston rod, scaled by the printed 720, +/-4 mm"
+piston.oil_pipe,162,mm,measured,"FD11 PDF 12: outside of the oil return pipe in the rod, +/-4 mm"
+piston.band_height,44,mm,measured,"FD11 PDF 12: bronze rubbing band in the skirt, +/-3 mm. FD11 draws one, TR2008 p17 speaks of two"
+piston.ring_gap_hot,6,mm,assumed,"free gap in the running state, plain rings; settle with MM2014 0330-1"
+piston.top_land_diameter,951.7,mm,published,MM2014 0330-1 piston page: crown outer diameter at the top land
+piston.crown_diameter,956.7,mm,published,MM2014 0330-1 piston page: crown outer diameter at the ring lands
+piston.skirt_diameter,958.9,mm,published,MM2014 0330-1: skirt 958.9 (0/-0.2)
+piston.band_diameter,959.3,mm,published,"MM2014 0330-1: rubbing ring 959.3 (0/-0.1), wears to 957"
+piston.groove_height_upper,20.5,mm,published,MM2014 0330-1: two upper grooves 20 +0.50/+0.45
+piston.groove_height_lower,20.4,mm,published,MM2014 0330-1: two lower grooves 20 +0.40/+0.35
+piston.groove_depth,31,mm,published,MM2014 0330-1
+piston.ring_height,20,mm,published,MM2014 0330-1: 20 (0/-0.03)
+piston.ring_width,30,mm,published,MM2014 0330-1: 30 +/-0.45
+piston.bolt_thread,48,mm,published,"MM2014 0352-1 item 33: M48x3, piston rod to crown"
+liner.port_height,170,mm,measured,"FD11 PDF 6 and OPS11 p175: 169 and 172, +/-5 mm. Follows the stroke: ports are a share of it"
+liner.collar_radius,707,mm,measured,"OPS11 p175 scaled by the 960 bore, +/-6 mm"
+liner.collar_depth,430,mm,measured,"OPS11 p175: collar seat below the joint, +/-6 mm"
+liner.outer_radius,577,mm,measured,"OPS11 p175: outside of the liner in the water space, +/-6 mm"
+liner.lower_radius,545,mm,measured,"OPS11 p175: outside of the liner below the ports, +/-6 mm"
+liner.port_drop,26,mm,measured,"port lower edge below the crown rim at BDC, OPS11 p175 against the crown at 6095, +/-10 mm. Follows the stroke like the port"
+liner.ports,30,-,assumed,count not shown on any sheet in hand; pitch of the ports drawn on OPS11 p175 fits 28 to 32
+liner.port_angle,20,deg,assumed,swirl angle to the radius; settle with a liner drawing
+liner.oil_quills,10,-,published,OPS11 p176: ten ECL-SIP valves a cylinder
+liner.quill_drop,1181,mm,measured,"OPS11 p175: oil quills below the joint, +/-8 mm"
+liner.tail,731,mm,measured,"OPS11 p175: liner length 3231 less the stroke 2500, +/-10 mm; the gauge stations of FD11 PDF 64 add to 3130 and stop short of the end"
+liner.apr_step,1.5,mm,assumed,"how far the anti-polishing ring stands inside the bore, on the radius; TR2008 p17 says only that its clearance to the crown is smaller than the liner's"
+liner.apr_height,165,mm,assumed,"must end above the first ring groove at TDC, which is 210 below the joint"
+liner.apr_thickness,12,mm,assumed,radial thickness in its recess
+liner.cooling_bores,54,-,assumed,count not shown; settle with a liner drawing
+liner.cooling_bore_diameter,20,mm,measured,"OPS11 p175, +/-4 mm"
+liner.top_ring_line,220,mm,computed,"engine.json: joint to crown rim 5, top land 205, half a ring height 10; DU1997 p902 draws 203 on the first RTA96C"
+liner.cooling_bore_top_radius,516,mm,measured,"OPS11 p175: centre line of the cooling bores 38 mm below the joint, +/-6 mm"
+liner.cooling_bore_bottom_radius,652,mm,measured,"OPS11 p175: centre line of the cooling bores at the collar seat, 430 mm below the joint, +/-6 mm"
+liner.cooling_bore_top,38,mm,measured,"OPS11 p175: upper end of the cooling bores below the joint, +/-6 mm"
+liner.water_inlet,960,mm,measured,"OPS11 p175, KE: cooling water inlet below the joint, scaled by the printed 1600 to the jacket top, +/-10 mm"
+liner.water_space_bottom,1340,mm,measured,"OPS11 p175, O-ring 9: lower end of the water space below the joint, scaled by the printed 1600, +/-10 mm"
+liner.jacket_seat_top,1710,mm,measured,"OPS11 p175, near O-ring 10: where the liner enters the jacket bore, below the joint, +/-15 mm"
+liner.conductivity,45,W/mK,assumed,"grey cast iron with hard phase near 200 C, usual 40 to 50; settle with a maker's material sheet"
+liner.water_outlet,"[[0.5, 0.7, 0.85, 1.0], [348.33, 348.6, 349.15, 349.97]]",K,measured,"FD11 PDF 50: cylinder cooling water outlet, mean of eleven cylinders read from the image, 75 to 77 C"
+liner.water_rise,"[[0.5, 0.7, 0.85, 1.0], [9.2, 11.5, 12.0, 14.8]]",K,measured,"FD11 PDF 50: cylinder cooling water, outlet mean less inlet (66, 64, 64, 62 C); constant flow assumed, as WinGD's CIMAC 2019 paper 437 p. 9 says of these systems"
+liner.oil_groove_width,8,mm,assumed,"zigzag groove that joins the oil quills. MSI2008 sheet MSI-0103E (PDF 10) names ""cylinder oil lubricating holes and grooves""; a visitor of a 14RT-flex96C in 2012 saw it run in a zigzag. No size on file, settle with a photograph that has a scale in it"
+liner.oil_groove_depth,3,mm,assumed,as liner.oil_groove_width
+liner.oil_groove_rise,60,mm,assumed,height of one zigzag from the quill hole up to the next peak; as liner.oil_groove_width
+liner.film_share,0.621,-,computed,"analysis/liner.py: tuned on one point, 180 C at 270 mm below the top ring line, 11RTA96C at 18.2 bar and 90 rpm (DU1997 p902); 0.46 to 0.72 as the ring friction coefficient goes from 0.10 to 0.02"
+liner.film_share_six,0.83,-,computed,"analysis/liner.py film swept against all six measured depths of the first 11RTA96C (DU1997 p902, WNSD1997): rms 27 K at 0.83, 45 K at 0.62; usable range 0.75 to 1.05"
+valve.stroke,118,mm,published,FD11 PDF 15: valve stroke; 122.5 is the greatest the spring space allows
+valve.spindle_length,1865,mm,published,FD11 PDF 15
+valve.disc_bottom,167,mm,published,FD11 PDF 15: face of the closed valve above the liner joint
+valve.disc_diameter,515,mm,measured,"FD11 PDF 15 scaled by the printed 365, +/-5 mm. OPS11 reading was 550"
+valve.stem_diameter,100,mm,measured,"FD11 PDF 15, +/-4 mm"
+valve.cage_height,845,mm,published,FD11 PDF 15: cover seat to the air spring housing
+valve.actuator_height,932,mm,published,FD11 PDF 15: cage top to the top of the housing
+valve.outlet_y,490,mm,published,FD11 PDF 15
+valve.outlet_z,1150,mm,published,FD11 PDF 15: centre of the exhaust flange above the liner joint
+valve.outlet_bore,430,mm,published,FD11 PDF 15
+valve.outlet_flange,620,mm,published,FD11 PDF 15
+valve.outlet_angle,40,deg,published,FD11 PDF 15
+valve.cage_stud_x,454,mm,measured,"FD11 PDF 7 and 15: two elastic studs hold the valve cage, +/-6 mm"
+valve.seat_throat,464,mm,measured,"FD11 PDF 15 scaled by the printed 365, +/-6 mm"
+turbo.turbine_area,0.33465,m2,computed,"analysis/cycle_tune.py: tuned on FD11 PDF 50, 100 % load, scavenge pressure 2.89 bar gauge; 14/11 of the test engine for 14 cylinders"
+turbo.count,4,-,published,"BSU report 236/20 p. 39 on the EBBA MAERSK, 14RT-flex96C: ""meist mit vier Turboladern"". The 11-cylinder engine has 3 (FD11 PDF 62)"
+turbo.efficiency_full,0.68,-,published,HEIM2002: minimum total efficiency asked for on RTA engines
+turbo.compressor_factor,0.956,-,computed,analysis/turbo.py: 0.824 from the 100 % temperatures of FD11 PDF 50 over 0.862 on the map
+turbo.speed_factor,1.039,-,computed,analysis/turbo.py: 10203 rpm of FD11 PDF 50 over 9818 on the map
+turbo.size,1.0,-,assumed,flow capacity over the MET83 of the test engine per kW carried; 1 is the same match
+turbo.bearing_loss,0.02,-,assumed,"share of compressor power at full load, falls with speed to the 1.8"
+turbo.cooler_effectiveness,0.97,-,measured,FD11 PDF 50 at 100 %: 214.3 to 48.2 C on 43 C water
+turbo.cooler_loss,1570,Pa,published,"FD11 PDF 50 at 100 %: 140, 190, 150 mm water"
+turbo.filter_loss,670,Pa,published,"FD11 PDF 50 at 100 %: 0.80, 0.70, 0.50 kPa"
+turbo.back_pressure,2390,Pa,published,"FD11 PDF 50 at 100 %: 280, 300, 150 mm water"
+turbo.blower_head,4500,Pa,assumed,"auxiliary blowers, near 450 mm water; the 25 % column of the shop test implies about 400"
+turbo.blower_on,0.34,bar,published,OPS11 p223 (PDF 224): switched on at 0.034 MPa falling
+turbo.blower_off,0.46,bar,published,OPS11 p223 (PDF 224): switched off at 0.046 MPa rising
+turbo.lambda_full,2.173,-,computed,"trapped air over the air the fuel needs at 100 % load, ISO conditions, this engine after tuning; sizes the turbine of an engine that gives no area"
+turbo.count_per_cylinder,0.2727,-,computed,"FD11 PDF 5: three MET83SEII on 11 cylinders at 5,720 kW each; 14 cylinders give 3.8, so four; settle with the outline drawing of a 14-cylinder engine"
+shaft_line.flange_to_cyl1,2620,mm,published,"FD11 PDF 10, crankshaft assembly A2-01644: driving end flange face to cylinder 1"
+shaft_line.thrust_bearing_span,910,mm,published,"FD11 PDF 10: first bearing to second bearing, thrust collar between them"
+shaft_line.cyl_to_gear,1295,mm,published,"FD11 PDF 10: last cylinder before the gear to the gear flange face, and on to the next"
+shaft_line.last_cyl_to_damper,1570,mm,published,FD11 PDF 10: last cylinder to the damper flange
+layout.manifold_y,2400,mm,published,FD11 PDF 6
+layout.turbocharger_y,4020,mm,published,FD11 PDF 6
+layout.gear_teeth,"[122, 99, 69, 53]",-,published,FD11 PDF 14
+layout.gear_module,20,mm,published,FD11 PDF 14
+layout.gear_y,"[0, 0, -1243.76, -2400]",-,published,"FD11 PDF 14, mm on this engine"
+layout.gear_z,"[0, 2210, 3342.33, 3750]",-,published,"FD11 PDF 14, mm on this engine"
+layout.turbocharger_z_above_jacket,1184,mm,published,FD11 PDF 6
+layout.manifold_z_above_jacket,3426,mm,published,FD11 PDF 6: 1184 + 2242
+layout.supply_shaft_y,-2400,mm,published,FD11 PDF 14
+layout.platform_lower_below_column,570,mm,published,FD11 PDF 6: column top 4800 less lower platform 400 + 3830
+layout.actuator_pipe,75,mm,published,"FD11 PDF 62: pressure pipe to the exhaust valve, 45 inside, 75 outside"
+layout.injection_pipe,20,mm,published,"FD11 PDF 62: high pressure pipe to the injection valve, 9 inside, 20 outside"
+layout.injection_sheath,34,mm,assumed,"outer tube that catches a leak round the 20 mm pipe; the rule asks for one, no size on file"
+support_ring.inner_radius,612,mm,measured,"OPS11 p175, +/-6 mm"
+support_ring.outer_radius,712,mm,measured,"OPS11 p175, +/-6 mm"
+jacket.half_width,1155,mm,measured,"OPS11 p175 and FD11 PDF 6, +/-8 mm"
+jacket.bore_radius,570,mm,measured,"OPS11 p175, +/-6 mm"
+gland.top,405,mm,measured,"OPS11 p179 against p175: gland top above the column top, +/-10 mm"
+gland.bottom,30,mm,measured,"as above, lower scraper above the column top, +/-10 mm"
+gland.housing_radius,347,mm,measured,"OPS11 p179 scaled by the 370 rod, +/-4 mm"
+gland.flange_radius,401,mm,measured,"OPS11 PDF 179 scaled by the 370 rod, +/-4 mm: edge of the flange. The 426 that stood here was the tip of the protection pins"
+gland.pin_radius,425,mm,measured,"OPS11 PDF 179 scaled by the 370 rod, +/-4 mm: tips of the four Nylatron pins that keep the gland box off the liner wall while it goes down"
+cover.width,1650,mm,measured,"FD11 PDF 15: across the flats, scaled by the printed 365, +/-8 mm"
+cover.radius,910,mm,measured,"FD11 PDF 15: corner radius, +/-8 mm"
+cover.height,570,mm,published,FD11 PDF 15: liner joint to the valve cage seat
+cover.stud_circle_radius,795,mm,measured,"FD11 PDF 15: eight studs, +/-6 mm"
+cover.stud_angle,27,deg,measured,"FD11 PDF 15: studs at 27 and 63 degrees in each quarter, +/-1"
+cover.stud_diameter,100,mm,measured,"FD11 PDF 6 scaled by the 960 bore, +/-8 mm"
+cover.stud_top,775,mm,measured,"FD11 PDF 6: stud end above the liner joint, +/-10 mm"
+cover.injector_angles,"[90, 210, 330]",deg,measured,"FD11 PDF 6 and 7: one injector on the exhaust side, two inclined ones fore and aft on the fuel half; TR2008 p17 says three, symmetrically placed"
+cover.injector_tilt,9,deg,measured,"FD11 PDF 6, +/-1 deg"
+cover.injector_tip_radius,462,mm,measured,"FD11 PDF 6 scaled by the 960 bore, +/-6 mm"
+cover.starting_valve_angle,-90,deg,measured,FD11 PDF 6: air pipe enters on the fuel side
+cover.cooling_bores,40,-,assumed,count not shown; settle with a cover drawing
+column.base_half_width,2010,mm,measured,"FD11 PDF 6: outer plate at the bedplate, +/-15 mm"
+column.top_half_width,1155,mm,measured,"FD11 PDF 6: outer plate at the top, +/-15 mm"
+column.wall_x,215,mm,measured,"OPS11 p193: 225 from the bearing centre, +/-8 mm on an unevenly shrunk scan. Set to 215 because the web face stands at 228 (FD11 PDF 9: 15.5 clear of a 425 shell) and the shaft grows along the engine when it warms"
+column.wall_thickness,28,mm,measured,"OPS11 p193, +/-4 mm"
+column.guide_plate_x,349,mm,measured,"OPS11 p193: half length of the guide plate about the bearing centre, +/-8 mm"
+column.guide_plate_thickness,88,mm,measured,"96 on OPS11 p193, 80 on FD11 PDF 9, +/-8 mm"
+column.centre_wall,56,mm,measured,"OPS11 p193 and FD11 PDF 7: wall between two crank spaces, +/-10 mm"
+column.door_width,1090,mm,measured,"FD11 PDF 16: fuel side crankcase door, +/-20 mm"
+column.door_height,1585,mm,measured,"FD11 PDF 16: fuel side crankcase door, +/-20 mm"
+column.relief_diameter,1145,mm,measured,"FD11 PDF 38: round door on the exhaust side, +/-20 mm"
+column.rung_pitch,355,mm,measured,"FD11 PDF 6: ladder rungs in the crankcase, +/-5 mm"
+column.rung_width,300,mm,measured,"FD11 PDF 6, +/-8 mm"
+column.guide_bottom_z,1320,mm,measured,"FD11 PDF 6: lower end of the guide plate above the shaft, +/-30 mm"
+column.door_bottom_above_bed,100,mm,measured,"FD11 PDF 16, +/-20 mm"
+bedplate.pan_top_half,1420,mm,published,FD11 PDF 8: 2840 between the machined feet
+bedplate.pan_bottom_half,1050,mm,measured,"FD11 PDF 8, +/-15 mm"
+bedplate.girder_half,1090,mm,measured,"FD11 PDF 8: cast bearing girder, +/-15 mm"
+bedplate.side_y,2033,mm,measured,"FD11 PDF 8: outer wall, +/-15 mm"
+bedplate.plate,40,mm,assumed,welded plates of the bedplate wings; only 53 and 42 of the foot are printed (FD11 PDF 8)
+bedplate.foot_top_plate,53,mm,published,FD11 PDF 8 section F-F
+bedplate.foot_base_plate,42,mm,published,FD11 PDF 8 section F-F
+bedplate.foot_height,500,mm,published,FD11 PDF 8 section F-F
+checks.liner_joint_above_jacket,1600,mm,published,FD11 PDF 15: 1600 from the top edge of the cylinder jacket to the liner joint. For the 960 x 2500 engine only; cad/check_variants.py holds the layout to it
+checks.engine_top,10947,mm,published,FD11 PDF 6: 12747 less 1800; FD11 PDF 5 and TR2008 p23 say 10925. For the 960 x 2500 engine only
+gas_exchange.compression_ratio,18.862,-,computed,"analysis/cycle_tune.py: tuned on FD11 PDF 50, 100 % load, compression pressure 133.7 bar gauge. Half of a pair with valve_close: closing 5 deg later takes about 1.2 more ratio for the same pressure. Check on the pair: the model compresses 12.8 to 1 from the moment the valve seals; the NOx file of the sister engine prints 13.3 as nominal ratio (FD11 PDF 79)"
+gas_exchange.valve_lift,0.118,m,published,"FD11 PDF 15, exhaust valve assembly A3-60917: 118 stroke, 122.5 maximum"
+gas_exchange.valve_open,121.5,deg,computed,"command at 114.5 deg on the 11RT-flex96C (FD11 PDF 62) plus 7 deg until the oil lifts the valve, which makes the 121.5 measured on a smaller sister, the 6RT-flex58T-B, at every load (DU2004 p876 fig 6, +/-1 deg)"
+gas_exchange.valve_close,"[[0.25, 0.5, 0.75, 1], [-117, -94, -88, -84]]",deg,assumed,"fully shut, deg after top, by load. Full load: command at 223.5 deg on the 11RT-flex96C (FD11 PDF 62), 7.5 deg until it moves, 45 deg to shut. Below full load the curve is that of the 6RT-flex58T-B (DU2004 p876 fig 6, +/-2 deg); nobody prints it for the 96C, and at 25 % load it closes too early for this engine: compression comes out 17 % high"
+gas_exchange.valve_open_time,0.042,s,assumed,"measured on the 6RT-flex58T-B, 580 mm bore: 26.5 deg at 105 rpm, lift = 1-(1-t)^1.7 (DU2004 p876 fig 6); taken over for 960 mm"
+gas_exchange.valve_close_time,0.071,s,assumed,"measured on the 6RT-flex58T-B, 580 mm bore: 45 deg at 105 rpm and the same time at 50 and 25 % load, lift = (1-t)^1.7 (DU2004 p876 fig 6); taken over for 960 mm"
+gas_exchange.valve_cd,0.7,-,assumed,flow coefficient of a poppet valve over its curtain area; not tuned
+gas_exchange.port_width_share,0.62,-,assumed,open share of the liner circumference at the ports; settle with the liner drawing
+gas_exchange.port_cd,0.7,-,assumed,"inclined sharp-edged ports; flow is limited by the valve, so this moves little"
+gas_exchange.mix_fraction,0.2,-,assumed,share of incoming air that mixes at once with burned gas; uniflow engines trap 93 to 97 % fresh air
+gas_exchange.short_exponent,3,-,assumed,"fresh air reaches the valve as (fresh volume share)^3; 1 would be perfect mixing, large is pure displacement"
+gas_exchange.valve_drive,hydraulic,-,published,TR2008 p9: exhaust valve driven by servo oil from a common rail; the ramps take a fixed time. cam = ramps fixed in crank angle
+combustion.injection_start,0.16264,deg,computed,"analysis/cycle_tune.py: tuned on FD11 PDF 50, 100 % load, firing pressure 144.9 bar gauge. Found afterwards: the setting table prints injection begin +0.5 (FD11 PDF 62), the NOx file 0.6 (FD11 PDF 79)"
+combustion.timing_offset,"[[0.25, 0.5, 0.7, 0.85, 1.0, 1.1], [0.6, -0.8, -2.3, -1.0, 0, 0.6]]",deg,published,"FD11 PDF 50, 53, VIT line of the shop test record: load against offset, + is later (OPS11 p215)"
+combustion.rail_pressure,"[[0.25, 0.7, 0.85, 1.0], [600, 600, 799, 815]]",bar,published,"FD11 PDF 50, 53, fuel oil rail"
+combustion.injection_duration,18.5,deg,computed,"the printed nozzle holes (combustion.nozzle_holes, three injectors) pass the fuel of full load in 18.5 deg at 675 bar with a flow coefficient of 0.73, a normal value; 18.5 is also what WNSD1997 p42 prints for the 1997 camshaft engine of the same bore"
+combustion.injectors,3,-,published,TR2008 p9
+combustion.mix_constant,1.45,-,assumed,"fitted to the pressure trace of another engine, the 6RT-flex58T-B, 580 mm bore (analysis/fit_trace.py, DU2004 p875 fig 5, validation/trace_RTflex58T.csv); taken over for 960 mm"
+combustion.dissipation,0.35,-,assumed,decay of spray turbulence over V^(1/3)/sqrt(k)
+combustion.swirl_energy,0.02,-,assumed,background turbulence over mean piston speed squared
+combustion.cloud_exponent,0.5,-,assumed,"best of 1/3, 1/2 and 2/3 on the same trace of the 6RT-flex58T-B that also burns out in time at every load"
+combustion.spray_delay,0.0049,s,assumed,"fitted to the same trace of the 6RT-flex58T-B: needle signal to first burning, about 2 deg of it is the injection pressure building up"
+combustion.nozzle_holes,"[1.425, 1.375, 1.35, 1.3, 1.275]",mm,published,"FD11 PDF 62, setting table of the 11RT-flex96C: five holes in each of the three injectors, needle lift 1.6 mm, opening at 375 bar"
+fuel.carbon,0.863,-,published,"FD11 PDF 82, marine diesel oil of the test"
+fuel.hydrogen,0.123,-,published,FD11 PDF 82
+fuel.density,868.6,kg/m3,published,"FD11 PDF 82, at 15 C"
+fuel.shop_test_sulphur,0.0087,-,published,FD11 PDF 82: marine diesel oil of the shop test
+fuel.price_hsfo,581,USD/t,published,"SHIPBUNKER2026: Singapore, high sulphur fuel oil, 23 December 2026"
+fuel.price_vlsfo,779,USD/t,published,"SHIPBUNKER2026: Singapore, 0.5 % sulphur fuel, 23 December 2026"
+heat.film_factor,0.59024,-,computed,"analysis/cycle_tune.py: tuned on FD11 PDF 50, 100 % load, fuel 173.3 g/kWh at 42.7 MJ/kg. A closing number: whatever else is wrong with the heat balance ends up here. Band in validation/summary.json, wall_loss"
+heat.crown_temperature,658,K,published,DU1997 p902 fig 6: crown 370 to 400 C at a load the paper does not print
+heat.cover_temperature,600,K,published,"DU1997 p902 fig 6: cover 200 to 320 C, valve face 540 to 590 C; area mean"
+heat.liner_temperature,480,K,published,"DU1997 p902 fig 6: 245 C at the top ring, 180 C 270 mm lower"
+heat.jacket_share,0.063,-,published,"WHR2004: heat to jacket water, share of the fuel, 12RTA96C at 68,640 kW"
+heat.scavenge_humidity,14.8,g/kg,measured,"FD11 PDF 83 and 84: humidity of the scavenging air at 50 to 100 % load, 13.8 to 16.0 g/kg; at 25 % 24 to 26 by the same sheet"
+heat.hot_face_ratio,1.0,-,published,"HOH1979 has one film coefficient for all walls, so 1. The measured metal of the 11RTA96C asks for about 2.6 (analysis/cycle_heat_split.py); not used, because the film factor above was tuned with 1"
+friction.fmep,1.0,bar,published,"MAN706: ""practically independent of the engine load. By experience, k1 has been found to be approx. 1 bar"". LEE2009 prints 19.89 bar indicated at our rating, which would make it 1.30"
+friction.ring_share_liner,0.5,-,assumed,"share of the ring pack's own friction heat that enters the liner, the rest goes up through the ring; 0.3 to 0.8"
+friction.ring_coefficient,0.05,-,assumed,"friction coefficient of the ring pack over a turn, part oil film and part contact, 0.02 to 0.10; settle with a floating liner test"
+water_guide.outer_radius,822,mm,measured,"OPS11 p175: water guide jacket round the cover joint, +/-8 mm"
+water_guide.above_joint,125,mm,measured,"OPS11 p175, +/-6 mm"
+water_guide.below_joint,131,mm,measured,"OPS11 p175, +/-6 mm"
+flywheel.radius,1860,mm,measured,"FD11 PDF 10: toothed rim of the turning wheel, +/-25 mm"
+damper.radius,1842,mm,measured,"FD11 PDF 10: torsional damper, +/-25 mm"
+damper.width,484,mm,measured,"FD11 PDF 10, +/-25 mm"
+sound.compressor_blades,11,-,measured,"FD11 PDF 133 fig 4-6, MET83SEII impeller: six leading-edge tips fitted as equal steps on a tilted circle give 11.1 +/-0.3; as many splitters between them. The MET-SD before it has 11 full and 11 splitter blades (RIV2008)"
+sound.rotor_speed_full,10203,rpm,published,"FD11 PDF 50, turbocharger speed at 100% load in the shop test"
+sound.airborne_bands,"[101.1, 100.1, 100.6, 99.7, 99.6, 100.2, 99.5, 95.8, 88.7]","dB, 31.5 Hz to 8 kHz",published,"MANNOISE fig 7a curve 2A: 6L80MC Mk 5, 20580 kW at 93 rpm, mean at 1 m. Not this engine: the best public curve we could read"
+sound.airborne_mean,105,dB(A),published,"MANNOISE p8: average round the engine; the loudest place, near a turbocharger, is 3 to 5 higher"
+sound.valve_steel_speed,5000,m/s,assumed,bar speed of sound in a nickel alloy or steel spindle; settle by tapping one
+sound.oil_speed,1300,m/s,assumed,servo oil in a steel pipe at 200 bar; settle with the bulk modulus of the oil
+sound.servo_pipe,3,m,assumed,pipe from rail unit to valve actuator; settle with the CAD
+sound.receiver_area,3.1,m2,assumed,"cross section of the scavenge receiver, the rough CAD drum of 990 mm radius; settle with the CAD"
+fill.air_cooler,0.25,-,assumed,the CAD is a closed envelope; share of it that is metal; settle with the cooler's weight plate
+fill.turbocharger,0.55,-,assumed,as above: a MET83SE is a cast shell round air
+fill.grating,0.12,-,assumed,"30 x 3 bars at 34 mm fill 9%, cross bars the rest"
+fill.supply_unit,0.45,-,assumed,housing drawn solid
+fill.aux_blower,0.35,-,assumed,casing and motor drawn solid
+fill.torsional_damper,0.5,-,assumed,spring packs and oil spaces drawn solid
+tol.alpha_cast_iron,1.12e-05,1/K,assumed,handbook range for grey cast iron 10.5 to 12 e-6
+tol.alpha_steel,1.2e-05,1/K,assumed,"handbook, low alloy steel, 20 to 200 C"
+tol.liner_bore_plus,0.23,mm,published,FD11 PDF 64: plan 960 +0.23/0 at 20 C; eleven liners of engine 3928 measured +0.03 to +0.23
+tol.crown_minus,0.1,mm,assumed,manual prints no tolerance for 951.7 and 956.7; same width as the rubbing band
+tol.skirt_minus,0.2,mm,published,MM2014 0330-1: 958.9 (0/-0.2)
+tol.band_minus,0.1,mm,published,MM2014 0330-1: 959.3 (0/-0.1)
+tol.band_wear_limit,957,mm,published,"MM2014 0330-1: rubbing ring, minimum"
+tol.skirt_temperature,363,K,assumed,skirt sits below the rings and is washed by oil-cooled iron; settle with a thermocouple trial
+tol.liner_low_temperature,343,K,assumed,"lower liner, scavenge air 47 C outside and gas already expanded inside; settle with a thermocouple trial"
+tol.liner_mid_temperature,423,K,assumed,between 180 C 270 mm below the top ring (DU1997 p902) and the lower liner
+tol.crown_land_temperature,523,K,assumed,land between the 370 to 400 C top (DU1997 p902) and the cooled first groove
+tol.throw_radius,0.5,mm,assumed,"crank radius of a semi-built throw, plus or minus; our drawing asks for it, no maker's sheet on file"
+tol.rod_length,0.3,mm,assumed,"between bearing centres, plus or minus; ours"
+tol.piston_height,0.5,mm,assumed,"piston rod foot to crown rim, plus or minus; ours, as on drawing 96C-0340"
+tol.pin_to_foot,0.1,mm,assumed,"crosshead pin centre to its rod seat, plus or minus; ours"
+tol.frame_height,0.8,mm,assumed,"shaft centre to jacket top through bedplate, column and jacket, plus or minus; ours, machined faces of three welded and cast bodies"
+tol.liner_joint,0.3,mm,assumed,"jacket top to liner joint through the supporting ring, plus or minus; ours"
+tol.cover_depth,0.3,mm,assumed,"joint to the combustion face of the cover, plus or minus; ours"
+tol.shells,0.05,mm,assumed,"three white metal shells, crown thickness, plus or minus each; ours"
+tol.shim,1,mm,assumed,"one compression shim between piston rod foot and crosshead; MM2014 2124-2 names them, prints no thickness"
+tol.compression_exponent,1.36,-,assumed,"dp/p = -n dV/V over the last of the stroke; air at 700 to 900 K, some heat lost"
+tol.measured_b,"[6.52, 6.52, 5.97, 5.72, 6.17, 6.12, 5.97, 6.02, 5.87, 6.22, 6.42]",mm,measured,"FD11 PDF 62: crown below the liner edge at top centre, cylinders 1 to 11, gasket removed, shim 0"
+tol.ring_groove_upper_min,0.45,mm,published,MM2014 0330-1: two upper ring grooves 20 +0.50/+0.45
+tol.ring_groove_upper_max,0.5,mm,published,MM2014 0330-1: as tol.ring_groove_upper_min
+tol.ring_groove_lower_min,0.35,mm,published,MM2014 0330-1: two lower ring grooves 20 +0.40/+0.35
+tol.ring_groove_lower_max,0.4,mm,published,MM2014 0330-1: as tol.ring_groove_lower_min
+tol.ring_height_minus,0.03,mm,published,MM2014 0330-1: ring height 20 0/-0.03
+tol.ring_play_worn_upper,0.75,mm,published,"MM2014 0330-1: largest play of the two upper rings in their grooves, point A; 0.95 at point B"
+tol.ring_play_worn_lower,0.65,mm,published,"MM2014 0330-1: largest play of the two lower rings, point A; 0.80 at point B"
+tol.liner_bore_worn,966.7,mm,published,"MM2014 0330-1: cylinder liner bore, largest after wear"
+tol.journal_minus,0.1,mm,published,"MM2014 0330-1 p16: crankpin 990 and crosshead pin 900, both 0/-0.10; the main journal taken alike"
+tol.bearing_housing,0.105,mm,assumed,"bore for the main bearing shells, grade H7 of ISO 286 for 1000 to 1250; the drawing sheet FD11 PDF 9 prints 1081 without its tolerance"
+tol.shell_spread,0.02,mm,measured,FD11 PDF 63: lower main bearing shells of engine 3928 measured 45.00 -0.13 to -0.15
+tol.main_play_new_min,0.3,mm,published,"MM2014 0330-1: main bearing, vertical play 0.3 to 0.6 new"
+tol.main_play_new_max,0.6,mm,published,MM2014 0330-1: as tol.main_play_new_min
+tol.main_play_worn,0.75,mm,published,"MM2014 0330-1: main bearing, largest vertical play"
+tol.crankpin_play_min,0.5,mm,published,MM2014 0330-1: bottom end bearing 0.50 to 0.80 new
+tol.crankpin_play_max,0.8,mm,published,MM2014 0330-1: as tol.crankpin_play_min
+tol.crankpin_play_worn,0.95,mm,published,"MM2014 0330-1: bottom end bearing, largest vertical play"
+tol.crosshead_play_min,0.5,mm,published,MM2014 0330-1: top end bearing 0.50 to 0.90 new
+tol.crosshead_play_max,0.9,mm,published,MM2014 0330-1: as tol.crosshead_play_min
+tol.crosshead_play_worn,1.05,mm,published,"MM2014 0330-1: top end bearing, largest vertical play"
+tol.measured_main_play,"[0.45, 0.5]",mm,measured,"FD11 PDF 63: least and most of main bearings 3 to 14 on engine 3928, plan 0.40 to 0.50; bearing 2 has 0.43 to 0.44, the thrust bearing 0.90 to 0.91"
+tol.measured_crankpin_play,"[0.62, 0.76]",mm,measured,"FD11 PDF 63: least and most of eleven bottom end bearings, plan 0.50 to 0.80"
+tol.measured_crosshead_play,"[0.67, 0.77]",mm,measured,"FD11 PDF 63: least and most of eleven top end bearings, plan 0.50 to 0.90"
+tol.measured_tie_rod_stretch,"[13.35, 14.25]",mm,measured,"FD11 PDF 63: total elongation of the tie rods of engine 3928, least and most"
+governor.torque_limit,"[[0.725, 0.936], [0.682, 1]]",-,published,"FD11 PDF 61, governor of the 11RT-flex96C: fuel command 60 % up to 74 rpm, 90 % from 97 rpm; as share of rated speed against share of the fuel of full load, which is 88 % (FD11 PDF 62). Capped at the fuel of full load, OPS11 sheet 0500-1"
+governor.scavenge_limit,"[[0, 2.9], [0.58, 1.085]]",-,published,"FD11 PDF 60: fuel command 51 % at no scavenge pressure, 95.5 % at 2.9 bar gauge; as share of the fuel of full load, which is 88 %"
+governor.air_band,"[[0.5, 0.75, 0.85, 1.0], [1.04, 0.98, 1.01, 0.92], [1.06, 1.01, 1.03, 0.96], [1.22, 1.1, 1.06, 1.03]]",-,computed,"scavenge pressure (gauge) measured over computed, by load: lowest, middle, highest of 14 readings on the 11RT-flex96C and the 11RTA96C; a run that asked for more fuel than ours counts for less air; computed from the tests in analysis/cycle_validate.py (validation/summary.json, governor_band)"
+governor.fuel_band,"[1.05, 1.0, 0.99]",-,computed,"fuel asked for by the governor, measured over computed: highest, middle, lowest of 8 runs of the shop test at 50 to 110 % load; the highest is the run with a cylinder cut; computed from the tests in analysis/cycle_validate.py (validation/summary.json, governor_band)"
+tunnel.bulkhead_to_propeller,117,m,measured,"EMMA2013 figure 30, scaled on the 397.71 m length: engine-room bulkhead at frame 166 to the propeller"
+tunnel.sections,10,-,assumed,"forged intermediate shafts between the engine flange and the 10 m propeller shaft, one bearing each, about 11 m apart; settle with a shafting plan"
+tunnel.tail_length,10,m,assumed,"propeller shaft in its stern tube, the same 10 m as in analysis/torsion.py"
+tunnel.flange_ratio,1.75,-,assumed,coupling flange diameter over shaft diameter; EMMA2013 figure 16 shows flanges near this size; settle with a shafting plan
+tunnel.flange_thickness_ratio,0.25,-,assumed,coupling flange thickness over shaft diameter; settle with a shafting plan
+tunnel.coupling_bolts,12,-,assumed,fitted bolts in one coupling; settle with a shafting plan
+tunnel.walkway_below_shaft,1.1,m,assumed,judged by eye from the photograph EMMA2013 figure 16: a standing man looks just over the shaft
+tunnel.walkway_width,1.2,m,assumed,judged by eye from EMMA2013 figure 16
+tunnel.height_above_shaft,2.3,m,assumed,"deckhead of the tunnel, judged by eye from EMMA2013 figure 16"
+tunnel.lamps_per_section,2,-,assumed,row of lamps under the deckhead as in EMMA2013 figure 16; spacing not given
+tunnel.even_ring_width,0.12,m,assumed,"free ring beside the flywheel that turns evenly, the principle of the Geiger torsiograph (a heavy ring loose on a driven wheel); no such ring is fitted on this engine, it stands here to show the swing"
+marks.cold_drain_cylinder,9,-,assumed,"which piston underside drain is blocked in the picture; any of them can be. The sign itself: OPS11 0240-1/A1 p. 55, feel the drain pipes by hand"
+marks.drain_pipe_diameter,0.09,m,assumed,"piston underside drain, outside diameter; settle with a pipe diagram"
+marks.thermometer_diameter,0.24,m,assumed,"dial thermometer on each exhaust branch, drawn large enough to read from the cover storey"
+marks.chisel_line_width,0.006,m,assumed,"line across the shrink joint, cut and filled with paint so it can be found from the crank room; a surveyor's own line is finer. Where the maker marks this shaft is not on file; the inner face of the web is the only one where both halves can be seen, the outer has 15.5 mm to the bearing (FD11 PDF 9)"
+marks.chisel_paint_width,0.03,m,assumed,"white stripe the chisel line is cut in, on a black patch, so the eye finds it from the crank room; width of a small paint brush"
+faults.still_firing_after,0.5,h,published,"BSU report 236/20 p. 14: cut out about 05:00, exhaust climbing again half an hour later. Published for one event; that it repeats is assumed"
+faults.scavenge_fire_after,1.9,h,published,"BSU report 236/20: cut out about 05:00, scavenge fire alarms at 06:56. Published for one event; that it repeats is assumed"
+faults.blocked_drain_fire_after,72,h,assumed,how long sludge gathers under a piston with a blocked drain before it lights; nobody prints a figure
+faults.fire_burns_out,0.25,h,published,OPS11 0450-1 PDF p. 80: burns out in 5 to 15 minutes once the fuel is cut
+faults.fire_under_piston,140,C,assumed,"air under a piston with a fire in it; the printed limits are 80 C alarm and 120 C slow-down, OPS11 0250-1 PDF p. 58"
+faults.under_piston_normal,60,C,assumed,"air under a sound piston; the alarm stands at 80 C, OPS11 0250-1 PDF p. 58"
+faults.fire_exhaust_rise,60,K,assumed,"how far the exhaust of a cylinder climbs with a fire under it; the sheet only says that it climbs, OPS11 0450-1 PDF p. 80"
+faults.ring_breaks_at,27000,h,assumed,a set of rings run well past its overhaul; nobody can say which ring or when
+faults.ring_cylinder,3,-,assumed,which cylinder loses a ring in the picture; any of them can
+faults.ring_blowby,0.06,-,assumed,share of the charge past a broken ring; above the 5 % limit computed in analysis/failures.py
+faults.ring_exhaust_rise,50,K,published,OPS11 0250-1 note 9 PDF p. 59: the allowed deviation of one exhaust from the mean
+faults.exhaust_alarm,515,C,published,"OPS11 0250-1 PDF p. 58: exhaust gas at the cylinder outlet, alarm 515, slow-down 530"
+faults.still_firing_from_hours,20000,h,assumed,"our rule: only worn units do this. It happened once, on one ship, with units that had run 26,312 hours (BSU report 236/20)"
+oil.feed,"[[0.5, 0.7, 0.85, 1.0], [1.84, 1.66, 1.58, 1.51]]",g/kWh,published,"FD11 PDF 50: cylinder oil on the shop test, running in"
+oil.feed_service,0.75,g/kWh,published,"TR2008 p18: guide feed rate 0.7 to 0.8 g/kWh after running in, pulse lubrication"
+oil.alkali,70,mgKOH/g,assumed,"BN 70, the usual cylinder oil for heavy fuel until about 2013 (LEJRE2019 p. 35); BN 85, 100 and 140 came after"
+ship.displacement,217000,t,assumed,"laden at 16.02 m: deadweight 156,907 t (EMMA2013) and a light ship of about 60,000 t; ships of the same length displace 240,900 to 255,200 t at 16.0 m (FHR2018 table 1); settle with the ship's trim and stability book"
+ship.speed_at_rating,25.6,kn,assumed,"service speed 24.50 kn (EMMA2013), taken at 85 to 90 % of rated power on the propeller curve"
+ship.wake,0.22,-,assumed,usual for a fine single-screw hull; settle with the model test
+ship.thrust_deduction,0.17,-,assumed,usual for a fine single-screw hull; settle with the model test
+ship.added_mass,0.06,-,assumed,"water that moves with the hull, share of the displacement; usual 5 to 8 %"
+starting.bottle_volume,40,m3,assumed,"2 x 8.5 m3 at 30 bar for 6 cylinders of the RTA96C (maker's installation manual 2004, table F13, read in a search extract), carried to 14 cylinders; settle with the RT-flex96C manual"
+starting.bottle_pressure,30,bar gauge,published,"TR2008, starting air of the RT-flex96C; the 11-cylinder test engine used 24.5 (OPS11 PDF 220)"
+starting.air_alarm,12,bar gauge,published,"OPS11 PDF 58, starting air at the engine inlet, alarm 1.2 MPa; below it the start is blocked (KONGSBERG2005)"
+starting.line_pressure_share,0.8,-,assumed,"what is left of the bottle pressure in the cylinder, after pipes and starting valve; settle with an indicator card of a start"
+starting.valve_close,120,deg,published,"WIRZ2011 table A.1 (PDF p. 170), from the control computer of a Wartsila 7RT-flex50, the maker's smaller sister engine: starting valve shuts. For our engine OPS11 PDF 182 says only that it opens about 90 before top when braking"
+starting.brake_speed,0.36,-,published,"KONGSBERG2005: remote control settings of a MAN B&W 5L90MC-L11 (74 rpm): braking air below 26.6 rpm, as share of rated speed. OPS11 PDF 182 says only: below a set limit"
+starting.brake_speed_emergency,0.54,-,published,KONGSBERG2005: remote control settings of a MAN B&W 5L90MC-L11 (74 rpm): 40 rpm in emergency run or after a failed start
+starting.fuel_on_speed,0.243,-,published,KONGSBERG2005: remote control settings of a MAN B&W 5L90MC-L11 (74 rpm): starting air off and fuel on at 18 rpm
+starting.start_fuel,0.15,-,published,OPS11 PDF 52: about 15 % start fuel charge
+starting.lowest_speed,0.098,-,measured,FD11 PDF 55: engine running at 10.0 rpm for 3 minutes on the test bed
+starting.astern_load,0.35,-,published,"OPS11 PDF 60: full astern is about 70 % of the speed, 35 % of the power"
+starting.attempts,3,-,published,KONGSBERG2005: remote control settings of a MAN B&W 5L90MC-L11 (74 rpm): start blocked after three attempts
+starting.air_time_limit,8,s,published,KONGSBERG2005: remote control settings of a MAN B&W 5L90MC-L11 (74 rpm): longest braking air and longest starting air
+starting.turbo_lag,8,s,assumed,time in which the scavenge pressure follows the fuel; settle with a record of a load step
+starting.idle_loss,0.2,bar,computed,"mean pressure a cylinder without fuel costs, 0.15 to 0.23 bar over the load range, page/src/physics/cycle.js with one cylinder cut"
+starting.valve_open,2,deg,published,"WIRZ2011 table A.1 (PDF p. 170), from the control computer of a Wartsila 7RT-flex50, the maker's smaller sister engine: starting valve opens this long after top centre, seen in the direction wanted"
+starting.valve_bore,0.103,-,published,"WIRZ2011 table A.1 (PDF p. 170), from the control computer of a Wartsila 7RT-flex50, the maker's smaller sister engine: air passes a seat of 51.5 mm on a bore of 500 mm; here as share of the bore"
+starting.valve_lift,0.028,-,published,"WIRZ2011 table A.1 (PDF p. 170), from the control computer of a Wartsila 7RT-flex50, the maker's smaller sister engine: lift 14.0 mm on a bore of 500 mm; here as share of the bore"
+starting.exhaust_open,140,deg,published,"WIRZ2011 table A.1 (PDF p. 170), from the control computer of a Wartsila 7RT-flex50, the maker's smaller sister engine: exhaust valve opens while the engine runs on air"
+starting.exhaust_close,220,deg,published,"WIRZ2011 table A.1 (PDF p. 170), from the control computer of a Wartsila 7RT-flex50, the maker's smaller sister engine: exhaust valve shuts while the engine runs on air"
+starting.flow_factor,0.9,-,published,"WIRZ2011 eq. 4.14 (PDF p. 58), a mean for valves of this kind; the author found the air on the ship somewhat weaker than his sum (PDF p. 109)"

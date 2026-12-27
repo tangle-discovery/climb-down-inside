@@ -1,0 +1,3 @@
+ring,play_new_min_mm,play_new_max_mm,worn_out_at_mm,sheets_of_paper_new,sheets_of_paper_worn,wear_left_mm,kind
+two upper rings,0.45,0.53,0.75,5,8,0.22,published
+two lower rings,0.35,0.43,0.65,3,6,0.22,published

@@ -1,0 +1,663 @@
+{
+ "about": "refs/notes/frontier_checks.py; everything here is computed unless it says assumed",
+ "ports": {
+  "healthy": [
+   {
+    "load": 0.25,
+    "blown_back_kg": 0.0,
+    "share_of_charge_pct": 0.0,
+    "over_scavenge_bar": -0.0674,
+    "gas_C": 462.0,
+    "warnings": []
+   },
+   {
+    "load": 0.5,
+    "blown_back_kg": 0.00154,
+    "share_of_charge_pct": 0.0568,
+    "over_scavenge_bar": 0.118,
+    "gas_C": 566.0,
+    "warnings": []
+   },
+   {
+    "load": 0.75,
+    "blown_back_kg": 0.00902,
+    "share_of_charge_pct": 0.229,
+    "over_scavenge_bar": 0.326,
+    "gas_C": 551.0,
+    "warnings": []
+   },
+   {
+    "load": 1.0,
+    "blown_back_kg": 0.0308,
+    "share_of_charge_pct": 0.608,
+    "over_scavenge_bar": 0.682,
+    "gas_C": 580.0,
+    "warnings": []
+   }
+  ],
+  "exhaust back pressure +5 kPa": [
+   {
+    "load": 0.25,
+    "blown_back_kg": 0.0,
+    "share_of_charge_pct": 0.0,
+    "over_scavenge_bar": -0.0653,
+    "gas_C": 465.0,
+    "warnings": []
+   },
+   {
+    "load": 0.5,
+    "blown_back_kg": 0.00214,
+    "share_of_charge_pct": 0.0804,
+    "over_scavenge_bar": 0.135,
+    "gas_C": 577.0,
+    "warnings": []
+   },
+   {
+    "load": 0.75,
+    "blown_back_kg": 0.0113,
+    "share_of_charge_pct": 0.295,
+    "over_scavenge_bar": 0.362,
+    "gas_C": 568.0,
+    "warnings": []
+   },
+   {
+    "load": 1.0,
+    "blown_back_kg": 0.0357,
+    "share_of_charge_pct": 0.726,
+    "over_scavenge_bar": 0.73,
+    "gas_C": 598.0,
+    "warnings": []
+   }
+  ],
+  "exhaust valve opens 5 deg late": [
+   {
+    "load": 0.25,
+    "blown_back_kg": 0.00906,
+    "share_of_charge_pct": 0.452,
+    "over_scavenge_bar": 0.203,
+    "gas_C": 506.0,
+    "warnings": []
+   },
+   {
+    "load": 0.5,
+    "blown_back_kg": 0.0514,
+    "share_of_charge_pct": 1.96,
+    "over_scavenge_bar": 0.707,
+    "gas_C": 638.0,
+    "warnings": []
+   },
+   {
+    "load": 0.75,
+    "blown_back_kg": 0.0924,
+    "share_of_charge_pct": 2.41,
+    "over_scavenge_bar": 1.11,
+    "gas_C": 611.0,
+    "warnings": []
+   },
+   {
+    "load": 1.0,
+    "blown_back_kg": 0.156,
+    "share_of_charge_pct": 3.15,
+    "over_scavenge_bar": 1.65,
+    "gas_C": 633.0,
+    "warnings": []
+   }
+  ],
+  "exhaust valve opens 10 deg late": [
+   {
+    "load": 0.25,
+    "blown_back_kg": 0.0734,
+    "share_of_charge_pct": 3.77,
+    "over_scavenge_bar": 0.722,
+    "gas_C": 589.0,
+    "warnings": []
+   },
+   {
+    "load": 0.5,
+    "blown_back_kg": 0.167,
+    "share_of_charge_pct": 6.72,
+    "over_scavenge_bar": 1.44,
+    "gas_C": 732.0,
+    "warnings": []
+   },
+   {
+    "load": 0.75,
+    "blown_back_kg": 0.251,
+    "share_of_charge_pct": 6.84,
+    "over_scavenge_bar": 1.97,
+    "gas_C": 681.0,
+    "warnings": []
+   },
+   {
+    "load": 1.0,
+    "blown_back_kg": 0.357,
+    "share_of_charge_pct": 7.45,
+    "over_scavenge_bar": 2.63,
+    "gas_C": 691.0,
+    "warnings": []
+   }
+  ]
+ },
+ "surge": {
+  "speed_held": [
+   {
+    "load": 0.5,
+    "cut": 0,
+    "margin_at_this_speed_pct": 27.0,
+    "margin_at_this_pressure_pct": 30.2,
+    "rpm": 81.0,
+    "tc_rpm": 6560.0,
+    "scavenge_bar": 1.86,
+    "warnings": []
+   },
+   {
+    "load": 0.5,
+    "cut": 1,
+    "margin_at_this_speed_pct": 26.4,
+    "margin_at_this_pressure_pct": 29.5,
+    "rpm": 81.0,
+    "tc_rpm": 6680.0,
+    "scavenge_bar": 1.9,
+    "warnings": []
+   },
+   {
+    "load": 0.5,
+    "cut": 2,
+    "margin_at_this_speed_pct": 25.7,
+    "margin_at_this_pressure_pct": 28.8,
+    "rpm": 81.0,
+    "tc_rpm": 6825.0,
+    "scavenge_bar": 1.94,
+    "warnings": []
+   },
+   {
+    "load": 0.5,
+    "cut": 3,
+    "margin_at_this_speed_pct": 25.1,
+    "margin_at_this_pressure_pct": 28.0,
+    "rpm": 81.0,
+    "tc_rpm": 7004.0,
+    "scavenge_bar": 2.0,
+    "warnings": [
+     "Only 1.52 times the air the fuel needs: black smoke."
+    ]
+   },
+   {
+    "load": 0.75,
+    "cut": 0,
+    "margin_at_this_speed_pct": 16.6,
+    "margin_at_this_pressure_pct": 20.8,
+    "rpm": 92.7,
+    "tc_rpm": 8770.0,
+    "scavenge_bar": 2.87,
+    "warnings": []
+   },
+   {
+    "load": 0.75,
+    "cut": 1,
+    "margin_at_this_speed_pct": 15.9,
+    "margin_at_this_pressure_pct": 19.8,
+    "rpm": 92.7,
+    "tc_rpm": 8864.0,
+    "scavenge_bar": 2.93,
+    "warnings": []
+   },
+   {
+    "load": 0.75,
+    "cut": 2,
+    "margin_at_this_speed_pct": 15.0,
+    "margin_at_this_pressure_pct": 18.9,
+    "rpm": 92.7,
+    "tc_rpm": 8980.0,
+    "scavenge_bar": 3.01,
+    "warnings": []
+   },
+   {
+    "load": 0.75,
+    "cut": 3,
+    "margin_at_this_speed_pct": 14.2,
+    "margin_at_this_pressure_pct": 17.9,
+    "rpm": 92.7,
+    "tc_rpm": 9121.0,
+    "scavenge_bar": 3.11,
+    "warnings": []
+   },
+   {
+    "load": 1.0,
+    "cut": 0,
+    "margin_at_this_speed_pct": 8.82,
+    "margin_at_this_pressure_pct": 15.1,
+    "rpm": 102.0,
+    "tc_rpm": 10330.0,
+    "scavenge_bar": 3.86,
+    "warnings": []
+   },
+   {
+    "load": 1.0,
+    "cut": 1,
+    "margin_at_this_speed_pct": 7.72,
+    "margin_at_this_pressure_pct": 13.9,
+    "rpm": 102.0,
+    "tc_rpm": 10440.0,
+    "scavenge_bar": 3.94,
+    "warnings": []
+   },
+   {
+    "load": 1.0,
+    "cut": 2,
+    "margin_at_this_speed_pct": 6.36,
+    "margin_at_this_pressure_pct": 12.7,
+    "rpm": 102.0,
+    "tc_rpm": 10590.0,
+    "scavenge_bar": 4.04,
+    "warnings": [
+     "Firing pressure 153 bar is above the 145 bar the engine is built for."
+    ]
+   },
+   {
+    "load": 1.0,
+    "cut": 3,
+    "margin_at_this_speed_pct": 4.79,
+    "margin_at_this_pressure_pct": 11.1,
+    "rpm": 102.0,
+    "tc_rpm": 10770.0,
+    "scavenge_bar": 4.17,
+    "warnings": [
+     "Firing pressure 158 bar is above the 145 bar the engine is built for."
+    ]
+   }
+  ],
+  "governor_one_cut": [
+   {
+    "load": 0.5,
+    "cut": 1,
+    "margin_at_this_speed_pct": 26.4,
+    "margin_at_this_pressure_pct": 29.5,
+    "rpm": 81.0,
+    "tc_rpm": 6680.0,
+    "scavenge_bar": 1.9,
+    "warnings": [],
+    "governor_at_its_limit": false
+   },
+   {
+    "load": 0.75,
+    "cut": 1,
+    "margin_at_this_speed_pct": 15.9,
+    "margin_at_this_pressure_pct": 19.8,
+    "rpm": 92.7,
+    "tc_rpm": 8864.0,
+    "scavenge_bar": 2.93,
+    "warnings": [],
+    "governor_at_its_limit": false
+   },
+   {
+    "load": 0.85,
+    "cut": 1,
+    "margin_at_this_speed_pct": 13.8,
+    "margin_at_this_pressure_pct": 18.0,
+    "rpm": 96.6,
+    "tc_rpm": 9424.0,
+    "scavenge_bar": 3.29,
+    "warnings": [],
+    "governor_at_its_limit": false
+   },
+   {
+    "load": 0.9,
+    "cut": 1,
+    "margin_at_this_speed_pct": 13.1,
+    "margin_at_this_pressure_pct": 17.5,
+    "rpm": 98.5,
+    "tc_rpm": 9804.0,
+    "scavenge_bar": 3.51,
+    "warnings": [],
+    "governor_at_its_limit": false
+   },
+   {
+    "load": 0.92,
+    "cut": 1,
+    "margin_at_this_speed_pct": 13.1,
+    "margin_at_this_pressure_pct": 17.5,
+    "rpm": 98.5,
+    "tc_rpm": 9800.0,
+    "scavenge_bar": 3.5,
+    "warnings": [],
+    "governor_at_its_limit": true
+   },
+   {
+    "load": 1.0,
+    "cut": 1,
+    "margin_at_this_speed_pct": 13.1,
+    "margin_at_this_pressure_pct": 17.5,
+    "rpm": 98.5,
+    "tc_rpm": 9800.0,
+    "scavenge_bar": 3.5,
+    "warnings": [],
+    "governor_at_its_limit": true
+   }
+  ]
+ },
+ "cut_test": {
+  "about": "11RT-flex96C, half load, cylinder 7 cut (engine 3925, 2006) against all firing (engine 3928, 2007); the fuel rise is inferred from the fuel command",
+  "fuel_command_pct": [
+   56.7,
+   66.1
+  ],
+  "smoke_limit_at_that_scavenge_pressure_pct": 67.9,
+  "smoke_limit_from": "read off FD11 PDF 60: 51 at none, 95.5 at 0.29 MPa",
+  "extra_fuel_in_each_live_cylinder_pct": {
+   "test": 18.1,
+   "model": 11.3,
+   "load shared out and nothing more": 10.0
+  },
+  "extra_fuel_in_all_pct": {
+   "test": 7.38,
+   "model": 1.16
+  }
+ },
+ "deadspot": {
+  "reach_deg": "assumed 90 to 115; the setting sits in the ship's control system and is printed nowhere we read",
+  "engines": {
+   "5": {
+    "firing_pitch_deg": 72.0,
+    "dead_in_a_row_before_a_gap": {
+     "90": 1,
+     "100": 1,
+     "105": 1,
+     "110": 1,
+     "115": 1
+    }
+   },
+   "6": {
+    "firing_pitch_deg": 60.0,
+    "dead_in_a_row_before_a_gap": {
+     "90": 1,
+     "100": 1,
+     "105": 1,
+     "110": 1,
+     "115": 1
+    }
+   },
+   "7": {
+    "firing_pitch_deg": 51.4,
+    "dead_in_a_row_before_a_gap": {
+     "90": 1,
+     "100": 1,
+     "105": 2,
+     "110": 2,
+     "115": 2
+    }
+   },
+   "8": {
+    "firing_pitch_deg": 45.0,
+    "dead_in_a_row_before_a_gap": {
+     "90": 2,
+     "100": 2,
+     "105": 2,
+     "110": 2,
+     "115": 2
+    }
+   },
+   "9": {
+    "firing_pitch_deg": 40.0,
+    "dead_in_a_row_before_a_gap": {
+     "90": 2,
+     "100": 2,
+     "105": 2,
+     "110": 2,
+     "115": 2
+    }
+   },
+   "10": {
+    "firing_pitch_deg": 36.0,
+    "dead_in_a_row_before_a_gap": {
+     "90": 2,
+     "100": 2,
+     "105": 2,
+     "110": 3,
+     "115": 3
+    }
+   },
+   "11": {
+    "firing_pitch_deg": 32.7,
+    "dead_in_a_row_before_a_gap": {
+     "90": 2,
+     "100": 3,
+     "105": 3,
+     "110": 3,
+     "115": 3
+    }
+   },
+   "12": {
+    "firing_pitch_deg": 30.0,
+    "dead_in_a_row_before_a_gap": {
+     "90": 3,
+     "100": 3,
+     "105": 3,
+     "110": 3,
+     "115": 3
+    }
+   },
+   "14": {
+    "firing_pitch_deg": 25.7,
+    "dead_in_a_row_before_a_gap": {
+     "90": 3,
+     "100": 3,
+     "105": 4,
+     "110": 4,
+     "115": 4
+    }
+   }
+  },
+  "this_engine": {
+   "firing_order": [
+    1,
+    8,
+    14,
+    9,
+    2,
+    4,
+    11,
+    12,
+    7,
+    3,
+    5,
+    13,
+    10,
+    6
+   ],
+   "reach_deg": 105,
+   "cut": 4,
+   "for_example": [
+    1,
+    8,
+    14,
+    9
+   ],
+   "gap_deg": 23.6,
+   "chance_of_stopping_there_pct": 6.55
+  }
+ },
+ "lobes": {
+  "lobes": 10,
+  "ring_mm": [
+   20.0,
+   30.0
+  ],
+  "depth_mm": [
+   {
+    "when": "firing peak, full load",
+    "bar": 146.0,
+    "E_GPa_assumed": 110.0,
+    "share_of_pressure": 0.5,
+    "depth": 0.16
+   },
+   {
+    "when": "firing peak, full load",
+    "bar": 146.0,
+    "E_GPa_assumed": 110.0,
+    "share_of_pressure": 1.0,
+    "depth": 0.32
+   },
+   {
+    "when": "firing peak, full load",
+    "bar": 146.0,
+    "E_GPa_assumed": 160.0,
+    "share_of_pressure": 0.5,
+    "depth": 0.11
+   },
+   {
+    "when": "firing peak, full load",
+    "bar": 146.0,
+    "E_GPa_assumed": 160.0,
+    "share_of_pressure": 1.0,
+    "depth": 0.22
+   },
+   {
+    "when": "compression at half load",
+    "bar": 68.1,
+    "E_GPa_assumed": 110.0,
+    "share_of_pressure": 0.5,
+    "depth": 0.0746
+   },
+   {
+    "when": "compression at half load",
+    "bar": 68.1,
+    "E_GPa_assumed": 110.0,
+    "share_of_pressure": 1.0,
+    "depth": 0.149
+   },
+   {
+    "when": "compression at half load",
+    "bar": 68.1,
+    "E_GPa_assumed": 160.0,
+    "share_of_pressure": 0.5,
+    "depth": 0.0513
+   },
+   {
+    "when": "compression at half load",
+    "bar": 68.1,
+    "E_GPa_assumed": 160.0,
+    "share_of_pressure": 1.0,
+    "depth": 0.103
+   }
+  ],
+  "measured_mm": {
+   "Sulzer 9RD90 at 29,800 h": 0.18,
+   "B&W 984 at 22,000 h": 0.33,
+   "MAN K9Z70 at 16,000 h": 0.08,
+   "src": "Baker and Casale 1976, other bores, rings and quill counts"
+  }
+ },
+ "runaway": {
+  "load": 0.85,
+  "rpm": 9314.0,
+  "compressor_MW": 4.95,
+  "share_of_fire_heat_the_turbine_turns_to_work_pct": 19.2,
+  "assumed": "rotor inertia 40 to 150 kg m2, not published for this rotor; turbine efficiency 0.85; oil 40 MJ/kg; runs to 125 % in seven seconds",
+  "one_cylinder_burns_kg_s": 0.227,
+  "cases": [
+   {
+    "inertia": 40.0,
+    "fire": "steady fire",
+    "oil_burnt_kg": 4.48,
+    "peak_MW": 25.6,
+    "peak_in_cylinders_of_fuel": 2.82,
+    "speed_pct_each_second": [
+     100.0,
+     110.1,
+     116.2,
+     120.0,
+     122.2,
+     123.6,
+     124.5,
+     125.0
+    ]
+   },
+   {
+    "inertia": 40.0,
+    "fire": "fire that doubles every second",
+    "oil_burnt_kg": 2.23,
+    "peak_MW": 62.3,
+    "peak_in_cylinders_of_fuel": 6.86,
+    "speed_pct_each_second": [
+     100.0,
+     100.3,
+     100.8,
+     101.7,
+     103.5,
+     106.9,
+     113.4,
+     125.0
+    ]
+   },
+   {
+    "inertia": 80.0,
+    "fire": "steady fire",
+    "oil_burnt_kg": 5.41,
+    "peak_MW": 30.9,
+    "peak_in_cylinders_of_fuel": 3.4,
+    "speed_pct_each_second": [
+     100.0,
+     106.8,
+     112.1,
+     116.1,
+     119.3,
+     121.7,
+     123.5,
+     125.0
+    ]
+   },
+   {
+    "inertia": 80.0,
+    "fire": "fire that doubles every second",
+    "oil_burnt_kg": 3.61,
+    "peak_MW": 101.0,
+    "peak_in_cylinders_of_fuel": 11.1,
+    "speed_pct_each_second": [
+     100.0,
+     100.3,
+     100.7,
+     101.7,
+     103.4,
+     106.8,
+     113.3,
+     125.0
+    ]
+   },
+   {
+    "inertia": 150.0,
+    "fire": "steady fire",
+    "oil_burnt_kg": 7.6,
+    "peak_MW": 43.4,
+    "peak_in_cylinders_of_fuel": 4.78,
+    "speed_pct_each_second": [
+     100.0,
+     105.4,
+     110.0,
+     114.0,
+     117.4,
+     120.3,
+     122.8,
+     125.0
+    ]
+   },
+   {
+    "inertia": 150.0,
+    "fire": "fire that doubles every second",
+    "oil_burnt_kg": 6.05,
+    "peak_MW": 169.0,
+    "peak_in_cylinders_of_fuel": 18.6,
+    "speed_pct_each_second": [
+     100.0,
+     100.2,
+     100.7,
+     101.6,
+     103.4,
+     106.7,
+     113.2,
+     125.0
+    ]
+   }
+  ]
+ }
+}

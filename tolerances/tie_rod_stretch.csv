@@ -1,0 +1,4 @@
+stretch_mm,force_left_in_one_rod_MN,tonnes,stress_MPa,against_the_middle_percent,kind
+15.5,4.91,500,319,-6.1,computed
+16.5,5.22,533,339,0.0,computed
+17.5,5.54,565,360,6.1,computed

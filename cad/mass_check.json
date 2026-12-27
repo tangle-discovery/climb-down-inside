@@ -1,0 +1,130 @@
+{
+ "engine_t": {
+  "computed": 2160.3,
+  "published": 2300,
+  "miss_percent": -6.1,
+  "of_which_envelopes_with_an_assumed_fill": 159.6
+ },
+ "parts_kg": {
+  "piston_crown": {
+   "published": 1420,
+   "computed": 1476.0,
+   "miss_percent": 3.9
+  },
+  "piston_skirt": {
+   "published": 361,
+   "computed": 350.8,
+   "miss_percent": -2.8
+  },
+  "piston_rod": {
+   "published": 3287,
+   "computed": 3273.9,
+   "miss_percent": -0.4
+  },
+  "spraying_plate": {
+   "published": 256,
+   "computed": 181.9,
+   "miss_percent": -28.9
+  },
+  "piston_with_rod": {
+   "published": 5444,
+   "computed": 5395.8,
+   "miss_percent": -0.9
+  },
+  "crosshead_pin": {
+   "published": 4680,
+   "computed": 4583.4,
+   "miss_percent": -2.1
+  },
+  "crosshead_with_shoes": {
+   "published": 7417,
+   "computed": 7393.2,
+   "miss_percent": -0.3
+  },
+  "guide_shoe": {
+   "published": 2650,
+   "computed": 2809.7,
+   "miss_percent": 6.0
+  },
+  "con_rod_shank": {
+   "published": 5330,
+   "computed": 5395.0,
+   "miss_percent": 1.2
+  },
+  "connecting_rod": {
+   "published": 7900,
+   "computed": 8056.6,
+   "miss_percent": 2.0
+  },
+  "crosshead_cover": {
+   "published": 854,
+   "computed": 980.0,
+   "miss_percent": 14.8
+  },
+  "crosshead_shell": {
+   "published": 202,
+   "computed": 217.1,
+   "miss_percent": 7.5
+  },
+  "crankpin_shell": {
+   "published": 91,
+   "computed": 100.2,
+   "miss_percent": 10.1
+  },
+  "cylinder_liner": {
+   "published": 9058,
+   "computed": 8106.9,
+   "miss_percent": -10.5
+  },
+  "supporting_ring": {
+   "published": 3580,
+   "computed": 3784.7,
+   "miss_percent": 5.7
+  },
+  "cylinder_cover": {
+   "published": 6893,
+   "computed": 6545.2,
+   "miss_percent": -5.0
+  },
+  "valve_spindle": {
+   "published": 234,
+   "computed": 305.9,
+   "miss_percent": 30.7
+  },
+  "exhaust_valve_complete": {
+   "published": 2927,
+   "computed": 3319.8,
+   "miss_percent": 13.4
+  },
+  "starting_valve": {
+   "published": 104,
+   "computed": 83.7,
+   "miss_percent": -19.5
+  },
+  "injection_valve": {
+   "published": 26.6,
+   "computed": 46.9,
+   "miss_percent": 76.2
+  },
+  "main_bearing_cover": {
+   "published": 949,
+   "computed": 1309.1,
+   "miss_percent": 37.9
+  },
+  "main_bearing_shell": {
+   "published": 234,
+   "computed": 246.5,
+   "miss_percent": 5.3
+  },
+  "tie_rod": {
+   "published": 2670,
+   "computed": 2472.5,
+   "miss_percent": -7.4
+  },
+  "flywheel": {
+   "published": 7800,
+   "computed": 7565.9,
+   "miss_percent": -3.0
+  }
+ }
+}

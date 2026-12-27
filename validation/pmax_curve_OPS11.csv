@@ -1,0 +1,6 @@
+# Firing pressure over load of the RT-flex96C, operating instructions OPS11, printed p. 31, curve read from the page image. Gauge. Reading error 0.3 bar.
+load_pct,pmax_bar_gauge
+25,72.2
+50,105.3
+75,129.8
+100,145.3

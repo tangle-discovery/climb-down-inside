@@ -1,0 +1,12 @@
+link,plus_minus_mm,count,worst_mm,square_mm2,worth_bar,kind
+crank radius,0.5,1,0.5,0.25,0.66,assumed
+rod between centres,0.3,1,0.3,0.09,0.39,assumed
+crosshead pin to rod seat,0.1,1,0.1,0.01,0.13,assumed
+piston rod foot to crown rim,0.5,1,0.5,0.25,0.66,assumed
+shaft centre to jacket top,0.8,1,0.8,0.64,1.05,assumed
+jacket top to liner joint,0.3,1,0.3,0.09,0.39,assumed
+joint to cover face,0.3,1,0.3,0.09,0.39,assumed
+three bearing shells,0.05,3,0.15,0.0075,0.2,assumed
+"all, worst way",2.95,,2.95,,3.9,computed
+"all, likely",1.19,,,1.428,1.6,computed
+one shim,1,1,1,,1.31,computed

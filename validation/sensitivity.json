@@ -1,0 +1,1712 @@
+{
+ "measured_put_in_place": {
+  "rows": [
+   {
+    "engine": "11RT-flex96C",
+    "load": 25.0,
+    "as_predicted": 2.91,
+    "scavenge_pressure_right": 3.24,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 0.964
+     },
+     "compression_pressure_too": {
+      "turboEfficiency": 0.953,
+      "exhaustValveClose": -99.056
+     },
+     "firing_pressure_too": {
+      "turboEfficiency": 0.917,
+      "exhaustValveClose": -98.985,
+      "injectionOffset": 1.713
+     }
+    },
+    "compression_pressure_too": 3.19,
+    "firing_pressure_too": 4.87
+   },
+   {
+    "engine": "11RT-flex96C",
+    "load": 50.0,
+    "as_predicted": 3.39,
+    "scavenge_pressure_right": 2.32,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 1.099
+     },
+     "compression_pressure_too": {
+      "turboEfficiency": 1.102,
+      "exhaustValveClose": -96.02
+     },
+     "firing_pressure_too": {
+      "turboEfficiency": 1.098,
+      "exhaustValveClose": -95.899,
+      "injectionOffset": 0.16
+     }
+    },
+    "compression_pressure_too": 2.25,
+    "firing_pressure_too": 3.12
+   },
+   {
+    "engine": "11RT-flex96C",
+    "load": 70.0,
+    "as_predicted": 2.51,
+    "scavenge_pressure_right": 2.05,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 1.046
+     },
+     "compression_pressure_too": {
+      "turboEfficiency": 1.044,
+      "exhaustValveClose": -85.941
+     },
+     "firing_pressure_too": {
+      "turboEfficiency": 1.047,
+      "exhaustValveClose": -85.974,
+      "injectionOffset": -0.203
+     }
+    },
+    "compression_pressure_too": 2.16,
+    "firing_pressure_too": 2.19
+   },
+   {
+    "engine": "11RT-flex96C",
+    "load": 85.0,
+    "as_predicted": 1.29,
+    "scavenge_pressure_right": 0.93,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 1.041
+     },
+     "compression_pressure_too": {
+      "turboEfficiency": 1.041,
+      "exhaustValveClose": -85.347
+     },
+     "firing_pressure_too": {
+      "turboEfficiency": 1.036,
+      "exhaustValveClose": -85.312,
+      "injectionOffset": 0.198
+     }
+    },
+    "compression_pressure_too": 0.95,
+    "firing_pressure_too": 1.21
+   },
+   {
+    "engine": "11RT-flex96C",
+    "load": 110.0,
+    "as_predicted": -0.12,
+    "scavenge_pressure_right": 0.2,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 0.958
+     },
+     "compression_pressure_too": {
+      "turboEfficiency": 0.957,
+      "exhaustValveClose": -82.299
+     },
+     "firing_pressure_too": {
+      "turboEfficiency": 0.961,
+      "exhaustValveClose": -82.314,
+      "injectionOffset": -0.153
+     }
+    },
+    "compression_pressure_too": 0.22,
+    "firing_pressure_too": 0.14
+   },
+   {
+    "engine": "MAN B&W 7K98MC",
+    "load": 100.0,
+    "as_predicted": -2.94,
+    "scavenge_pressure_right": -2.37,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 0.935
+     },
+     "compression_pressure_too": {
+      "turboEfficiency": 0.935,
+      "exhaustValveClose": -85.029
+     },
+     "firing_pressure_too": {
+      "turboEfficiency": 0.944,
+      "exhaustValveClose": -85.076,
+      "injectionOffset": -0.37
+     }
+    },
+    "compression_pressure_too": -2.4,
+    "firing_pressure_too": -2.55
+   },
+   {
+    "engine": "MAN B&W 7K98MC",
+    "load": 75.0,
+    "as_predicted": -3.5,
+    "scavenge_pressure_right": -3.48,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 0.998
+     },
+     "compression_pressure_too": {
+      "turboEfficiency": 1.001,
+      "exhaustValveClose": -86.56
+     },
+     "firing_pressure_too": {
+      "turboEfficiency": 1.003,
+      "exhaustValveClose": -86.637,
+      "injectionOffset": -0.108
+     }
+    },
+    "compression_pressure_too": -3.58,
+    "firing_pressure_too": -3.63
+   },
+   {
+    "engine": "MAN B&W 7K98MC",
+    "load": 50.0,
+    "as_predicted": -3.39,
+    "scavenge_pressure_right": -4.21,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 1.082
+     },
+     "compression_pressure_too": {
+      "turboEfficiency": 1.091,
+      "exhaustValveClose": -89.83
+     },
+     "firing_pressure_too": {
+      "turboEfficiency": 1.061,
+      "exhaustValveClose": -89.591,
+      "injectionOffset": 1.302
+     }
+    },
+    "compression_pressure_too": -4.51,
+    "firing_pressure_too": -3.26
+   },
+   {
+    "engine": "MAN B&W 7K98MC",
+    "load": 25.0,
+    "as_predicted": -1.64,
+    "scavenge_pressure_right": null,
+    "needs": {
+     "scavenge_pressure_right": "cannot be reached",
+     "compression_pressure_too": "cannot be reached",
+     "firing_pressure_too": "cannot be reached"
+    },
+    "compression_pressure_too": null,
+    "firing_pressure_too": null
+   },
+   {
+    "engine": "MAN B&W 12K98ME-C",
+    "load": 100.0,
+    "as_predicted": -2.73,
+    "scavenge_pressure_right": -2.38,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 0.959
+     }
+    }
+   },
+   {
+    "engine": "MAN B&W 12K98ME-C",
+    "load": 85.0,
+    "as_predicted": -2.12,
+    "scavenge_pressure_right": -2.19,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 1.007
+     }
+    }
+   },
+   {
+    "engine": "MAN B&W 12K98ME-C",
+    "load": 75.0,
+    "as_predicted": -1.97,
+    "scavenge_pressure_right": -2.1,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 1.013
+     }
+    }
+   },
+   {
+    "engine": "MAN B&W 12K98ME-C",
+    "load": 50.0,
+    "as_predicted": -2.67,
+    "scavenge_pressure_right": -3.79,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 1.112
+     }
+    }
+   },
+   {
+    "engine": "MAN B&W 12K98ME-C",
+    "load": 25.0,
+    "as_predicted": -2.21,
+    "scavenge_pressure_right": null,
+    "needs": {
+     "scavenge_pressure_right": "cannot be reached"
+    }
+   },
+   {
+    "engine": "Sulzer 11RTA96C, 1997",
+    "load": 50.0,
+    "as_predicted": 3.21,
+    "scavenge_pressure_right": 3.03,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 1.016
+     },
+     "compression_pressure_too": {
+      "turboEfficiency": 1.026,
+      "exhaustValveClose": -90.421
+     },
+     "firing_pressure_too": {
+      "turboEfficiency": 0.986,
+      "exhaustValveClose": -90.154,
+      "injectionOffset": 1.949
+     }
+    },
+    "compression_pressure_too": 2.64,
+    "firing_pressure_too": 4.63
+   },
+   {
+    "engine": "Sulzer 11RTA96C, 1997",
+    "load": 75.0,
+    "as_predicted": 2.65,
+    "scavenge_pressure_right": 2.78,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 0.986
+     },
+     "compression_pressure_too": {
+      "turboEfficiency": 0.991,
+      "exhaustValveClose": -89.125
+     },
+     "firing_pressure_too": {
+      "turboEfficiency": 0.982,
+      "exhaustValveClose": -89.069,
+      "injectionOffset": 0.517
+     }
+    },
+    "compression_pressure_too": 2.57,
+    "firing_pressure_too": 2.56
+   },
+   {
+    "engine": "Sulzer 11RTA96C, 1997",
+    "load": 85.0,
+    "as_predicted": 1.49,
+    "scavenge_pressure_right": 1.46,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 1.004
+     },
+     "compression_pressure_too": {
+      "turboEfficiency": 1.008,
+      "exhaustValveClose": -88.12
+     },
+     "firing_pressure_too": {
+      "turboEfficiency": 1.006,
+      "exhaustValveClose": -87.93,
+      "injectionOffset": 0.088
+     }
+    },
+    "compression_pressure_too": 1.3,
+    "firing_pressure_too": 1.96
+   },
+   {
+    "engine": "Sulzer 11RTA96C, 1997",
+    "load": 100.0,
+    "as_predicted": 0.62,
+    "scavenge_pressure_right": 0.38,
+    "needs": {
+     "scavenge_pressure_right": {
+      "turboEfficiency": 1.039
+     },
+     "compression_pressure_too": {
+      "turboEfficiency": 1.04,
+      "exhaustValveClose": -84.601
+     },
+     "firing_pressure_too": {
+      "turboEfficiency": 1.024,
+      "exhaustValveClose": -84.545,
+      "injectionOffset": 0.523
+     }
+    },
+    "compression_pressure_too": 0.36,
+    "firing_pressure_too": 1.09
+   }
+  ],
+  "rms_percent": {
+   "scavenge_pressure_right": {
+    "readings": 16,
+    "rms_before": 2.54,
+    "rms_after": 2.56
+   },
+   "compression_pressure_too": {
+    "readings": 12,
+    "rms_before": 2.59,
+    "rms_after": 2.5
+   },
+   "firing_pressure_too": {
+    "readings": 12,
+    "rms_before": 2.59,
+    "rms_after": 2.93
+   }
+  }
+ },
+ "one_at_a_time": {
+  "readings": [
+   "11RT-flex96C, 25 %",
+   "11RT-flex96C, 50 %",
+   "11RT-flex96C, 70 %",
+   "11RT-flex96C, 85 %",
+   "11RT-flex96C, 110 %",
+   "MAN B&W 7K98MC, 100 %",
+   "MAN B&W 7K98MC, 75 %",
+   "MAN B&W 7K98MC, 50 %",
+   "MAN B&W 7K98MC, 25 %",
+   "MAN B&W 12K98ME-C, 100 %",
+   "MAN B&W 12K98ME-C, 85 %",
+   "MAN B&W 12K98ME-C, 75 %",
+   "MAN B&W 12K98ME-C, 50 %",
+   "MAN B&W 12K98ME-C, 25 %",
+   "Sulzer 11RTA96C, 1997, 50 %",
+   "Sulzer 11RTA96C, 1997, 75 %",
+   "Sulzer 11RTA96C, 1997, 85 %",
+   "Sulzer 11RTA96C, 1997, 100 %"
+  ],
+  "level_and_shape": {
+   "what": "Take one constant per engine out of the fuel error. What is left is the error in how fuel changes with load.",
+   "mean_miss_percent": {
+    "11RT-flex96C": 2.0,
+    "MAN B&W 7K98MC": -2.87,
+    "MAN B&W 12K98ME-C": -2.34,
+    "Sulzer 11RTA96C, 1997": 1.99
+   },
+   "rms_left_percent": 0.9,
+   "share_of_squared_error_in_the_level": 0.87
+  },
+  "as_predicted": [
+   2.91,
+   3.39,
+   2.51,
+   1.29,
+   -0.12,
+   -2.94,
+   -3.5,
+   -3.39,
+   -1.64,
+   -2.73,
+   -2.12,
+   -1.97,
+   -2.67,
+   -2.21,
+   3.21,
+   2.65,
+   1.49,
+   0.62
+  ],
+  "rms_percent": 2.48,
+  "moves_fuel_rms_by_part": {
+   "burning rate": 2.6,
+   "scavenging": 1.18,
+   "valve timing": 0.74,
+   "turbocharger": 0.64,
+   "friction": 0.45,
+   "wall heat": 0.08
+  },
+  "wall_percent_of_fuel": {
+   "used": 4.73,
+   "lowest": [
+    1.41,
+    "combustion.mix_constant",
+    "high"
+   ],
+   "highest": [
+    6.68,
+    "friction.fmep",
+    "low"
+   ]
+  },
+  "runs": [
+   {
+    "key": "gas_exchange.valve_cd",
+    "part": "scavenging",
+    "end": "low",
+    "value": 0.6,
+    "why": "poppet valves at high lift",
+    "rms_percent": 2.41,
+    "moves_fuel_rms": 0.44,
+    "moves_fuel_most": 1.09,
+    "where": "MAN B&W 12K98ME-C, 25 %",
+    "film_factor": 0.604,
+    "compression_ratio": 19.06,
+    "wall_percent_of_fuel": 4.96,
+    "tuned_exactly": true,
+    "misses": [
+     3.42,
+     3.76,
+     2.6,
+     1.35,
+     -0.21,
+     -2.63,
+     -3.1,
+     -2.93,
+     -2.45,
+     -2.51,
+     -2.01,
+     -1.73,
+     -2.28,
+     -1.12,
+     2.93,
+     2.43,
+     1.95,
+     1.05
+    ]
+   },
+   {
+    "key": "gas_exchange.valve_cd",
+    "part": "scavenging",
+    "end": "high",
+    "value": 0.8,
+    "why": "poppet valves at high lift",
+    "rms_percent": 2.47,
+    "moves_fuel_rms": 0.49,
+    "moves_fuel_most": -1.61,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.574,
+    "compression_ratio": 18.78,
+    "wall_percent_of_fuel": 4.55,
+    "tuned_exactly": true,
+    "misses": [
+     2.47,
+     3.11,
+     2.41,
+     1.24,
+     -0.04,
+     -2.94,
+     -3.54,
+     -3.58,
+     -3.25,
+     -2.75,
+     -2.13,
+     -1.99,
+     -2.64,
+     -2.65,
+     2.38,
+     2.01,
+     1.4,
+     0.52
+    ]
+   },
+   {
+    "key": "gas_exchange.port_cd",
+    "part": "scavenging",
+    "end": "low",
+    "value": 0.6,
+    "why": "inclined ports",
+    "rms_percent": 2.35,
+    "moves_fuel_rms": 0.48,
+    "moves_fuel_most": 0.97,
+    "where": "MAN B&W 12K98ME-C, 50 %",
+    "film_factor": 0.596,
+    "compression_ratio": 19.2,
+    "wall_percent_of_fuel": 4.86,
+    "tuned_exactly": true,
+    "misses": [
+     3.37,
+     3.7,
+     2.54,
+     1.35,
+     -0.27,
+     -2.59,
+     -3.13,
+     -3.02,
+     -2.43,
+     -2.37,
+     -1.89,
+     -1.14,
+     -1.7,
+     -1.55,
+     2.89,
+     2.36,
+     1.85,
+     1.02
+    ]
+   },
+   {
+    "key": "gas_exchange.port_cd",
+    "part": "scavenging",
+    "end": "high",
+    "value": 0.8,
+    "why": "inclined ports",
+    "rms_percent": 2.47,
+    "moves_fuel_rms": 0.54,
+    "moves_fuel_most": -1.64,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.582,
+    "compression_ratio": 18.62,
+    "wall_percent_of_fuel": 4.62,
+    "tuned_exactly": true,
+    "misses": [
+     2.57,
+     3.13,
+     2.48,
+     1.26,
+     0.0,
+     -2.9,
+     -3.39,
+     -3.34,
+     -3.28,
+     -3.33,
+     -2.65,
+     -1.81,
+     -2.33,
+     -2.56,
+     2.37,
+     1.91,
+     1.26,
+     0.37
+    ]
+   },
+   {
+    "key": "gas_exchange.mix_fraction",
+    "part": "scavenging",
+    "end": "low",
+    "value": 0.1,
+    "why": "from near plug flow to a third mixed",
+    "rms_percent": 2.63,
+    "moves_fuel_rms": 0.52,
+    "moves_fuel_most": 1.25,
+    "where": "MAN B&W 12K98ME-C, 25 %",
+    "film_factor": 0.673,
+    "compression_ratio": 18.68,
+    "wall_percent_of_fuel": 5.14,
+    "tuned_exactly": true,
+    "misses": [
+     3.36,
+     3.65,
+     2.75,
+     1.41,
+     -0.2,
+     -3.69,
+     -3.62,
+     -3.04,
+     -2.3,
+     -3.67,
+     -2.71,
+     -2.28,
+     -2.41,
+     -0.96,
+     3.05,
+     2.18,
+     1.55,
+     0.29
+    ]
+   },
+   {
+    "key": "gas_exchange.mix_fraction",
+    "part": "scavenging",
+    "end": "high",
+    "value": 0.35,
+    "why": "from near plug flow to a third mixed",
+    "rms_percent": 2.36,
+    "moves_fuel_rms": 0.66,
+    "moves_fuel_most": -1.4,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.463,
+    "compression_ratio": 19.11,
+    "wall_percent_of_fuel": 3.99,
+    "tuned_exactly": true,
+    "misses": [
+     2.14,
+     3.01,
+     2.17,
+     1.11,
+     0.0,
+     -2.54,
+     -3.29,
+     -3.62,
+     -3.04,
+     -1.71,
+     -1.48,
+     -1.5,
+     -2.85,
+     -2.49,
+     2.19,
+     2.56,
+     2.14,
+     1.83
+    ]
+   },
+   {
+    "key": "gas_exchange.short_exponent",
+    "part": "scavenging",
+    "end": "low",
+    "value": 2,
+    "why": "how early fresh air reaches the valve",
+    "rms_percent": 2.17,
+    "moves_fuel_rms": 0.65,
+    "moves_fuel_most": -1.21,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.465,
+    "compression_ratio": 19.03,
+    "wall_percent_of_fuel": 3.97,
+    "tuned_exactly": true,
+    "misses": [
+     2.11,
+     3.06,
+     2.26,
+     1.17,
+     -0.06,
+     -2.34,
+     -2.52,
+     -2.86,
+     -2.85,
+     -1.86,
+     -1.62,
+     -1.5,
+     -2.11,
+     -2.41,
+     2.27,
+     2.49,
+     2.01,
+     1.6
+    ]
+   },
+   {
+    "key": "gas_exchange.short_exponent",
+    "part": "scavenging",
+    "end": "high",
+    "value": 5,
+    "why": "how early fresh air reaches the valve",
+    "rms_percent": 2.66,
+    "moves_fuel_rms": 0.59,
+    "moves_fuel_most": 1.65,
+    "where": "MAN B&W 12K98ME-C, 25 %",
+    "film_factor": 0.705,
+    "compression_ratio": 18.72,
+    "wall_percent_of_fuel": 5.34,
+    "tuned_exactly": true,
+    "misses": [
+     3.64,
+     3.71,
+     2.75,
+     1.41,
+     -0.17,
+     -3.78,
+     -3.64,
+     -2.97,
+     -1.99,
+     -3.72,
+     -2.72,
+     -2.27,
+     -2.32,
+     -0.55,
+     3.3,
+     2.28,
+     1.62,
+     0.3
+    ]
+   },
+   {
+    "key": "gas_exchange.valve_close",
+    "part": "valve timing",
+    "end": "low",
+    "value": [
+     [
+      0.25,
+      1
+     ],
+     [
+      -84,
+      -84
+     ]
+    ],
+    "why": "no advance at part load, or 8 deg more than the smaller sister has",
+    "rms_percent": 2.51,
+    "moves_fuel_rms": 0.18,
+    "moves_fuel_most": 0.39,
+    "where": "11RT-flex96C, 25 %",
+    "film_factor": 0.59,
+    "compression_ratio": 18.86,
+    "wall_percent_of_fuel": 4.73,
+    "tuned_exactly": true,
+    "misses": [
+     3.3,
+     3.77,
+     2.66,
+     1.36,
+     -0.12,
+     -2.94,
+     -3.5,
+     -3.39,
+     -1.64,
+     -2.73,
+     -2.06,
+     -1.87,
+     -2.29,
+     -1.86,
+     3.21,
+     2.65,
+     1.49,
+     0.62
+    ]
+   },
+   {
+    "key": "gas_exchange.valve_close",
+    "part": "valve timing",
+    "end": "high",
+    "value": [
+     [
+      0.25,
+      0.5,
+      0.75,
+      1
+     ],
+     [
+      -125,
+      -102,
+      -92,
+      -84
+     ]
+    ],
+    "why": "no advance at part load, or 8 deg more than the smaller sister has",
+    "rms_percent": 2.48,
+    "moves_fuel_rms": 0.07,
+    "moves_fuel_most": 0.15,
+    "where": "MAN B&W 12K98ME-C, 25 %",
+    "film_factor": 0.59,
+    "compression_ratio": 18.86,
+    "wall_percent_of_fuel": 4.73,
+    "tuned_exactly": true,
+    "misses": [
+     3.06,
+     3.27,
+     2.44,
+     1.25,
+     -0.12,
+     -2.94,
+     -3.5,
+     -3.39,
+     -1.64,
+     -2.73,
+     -2.15,
+     -2.03,
+     -2.78,
+     -2.06,
+     3.21,
+     2.65,
+     1.49,
+     0.62
+    ]
+   },
+   {
+    "key": "gas_exchange.valve_close_time",
+    "part": "valve timing",
+    "end": "low",
+    "value": 0.055,
+    "why": "a heavier valve than on the 580 mm engine",
+    "rms_percent": 2.49,
+    "moves_fuel_rms": 0.53,
+    "moves_fuel_most": 1.55,
+    "where": "11RT-flex96C, 25 %",
+    "film_factor": 0.643,
+    "compression_ratio": 19.47,
+    "wall_percent_of_fuel": 5.13,
+    "tuned_exactly": true,
+    "misses": [
+     4.46,
+     4.19,
+     2.4,
+     1.33,
+     -0.32,
+     -2.64,
+     -3.21,
+     -3.22,
+     -1.35,
+     -2.4,
+     -1.97,
+     -1.32,
+     -2.05,
+     -1.9,
+     2.78,
+     2.44,
+     1.83,
+     1.14
+    ]
+   },
+   {
+    "key": "gas_exchange.valve_close_time",
+    "part": "valve timing",
+    "end": "high",
+    "value": 0.085,
+    "why": "a heavier valve than on the 580 mm engine",
+    "rms_percent": 2.53,
+    "moves_fuel_rms": 0.54,
+    "moves_fuel_most": -1.62,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.547,
+    "compression_ratio": 18.42,
+    "wall_percent_of_fuel": 4.41,
+    "tuned_exactly": true,
+    "misses": [
+     2.78,
+     3.32,
+     2.62,
+     1.3,
+     0.02,
+     -3.38,
+     -3.26,
+     -2.99,
+     -3.26,
+     -3.37,
+     -2.65,
+     -2.32,
+     -2.76,
+     -1.92,
+     2.45,
+     1.87,
+     1.26,
+     0.3
+    ]
+   },
+   {
+    "key": "gas_exchange.valve_open",
+    "part": "valve timing",
+    "end": "low",
+    "value": 117.5,
+    "why": "hydraulic delay of the larger valve",
+    "rms_percent": 2.47,
+    "moves_fuel_rms": 0.48,
+    "moves_fuel_most": -1.64,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.514,
+    "compression_ratio": 18.78,
+    "wall_percent_of_fuel": 4.06,
+    "tuned_exactly": true,
+    "misses": [
+     2.57,
+     3.23,
+     2.43,
+     1.23,
+     -0.03,
+     -2.91,
+     -3.55,
+     -3.52,
+     -3.28,
+     -2.71,
+     -2.13,
+     -1.99,
+     -2.59,
+     -2.55,
+     2.4,
+     2.0,
+     1.38,
+     0.55
+    ]
+   },
+   {
+    "key": "gas_exchange.valve_open",
+    "part": "valve timing",
+    "end": "high",
+    "value": 125.5,
+    "why": "hydraulic delay of the larger valve",
+    "rms_percent": 2.47,
+    "moves_fuel_rms": 0.42,
+    "moves_fuel_most": 1.16,
+    "where": "MAN B&W 12K98ME-C, 25 %",
+    "film_factor": 0.654,
+    "compression_ratio": 19.03,
+    "wall_percent_of_fuel": 5.35,
+    "tuned_exactly": true,
+    "misses": [
+     3.17,
+     3.58,
+     2.57,
+     1.35,
+     -0.21,
+     -2.8,
+     -3.32,
+     -3.17,
+     -2.61,
+     -2.67,
+     -2.14,
+     -1.87,
+     -2.45,
+     -1.05,
+     2.97,
+     2.53,
+     2.03,
+     1.11
+    ]
+   },
+   {
+    "key": "turbo.efficiency_full",
+    "part": "turbocharger",
+    "end": "low",
+    "value": 0.65,
+    "why": "total efficiency of the makers at the time",
+    "rms_percent": 2.48,
+    "moves_fuel_rms": 0.32,
+    "moves_fuel_most": -0.65,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.517,
+    "compression_ratio": 18.7,
+    "wall_percent_of_fuel": 4.27,
+    "tuned_exactly": true,
+    "misses": [
+     2.33,
+     2.94,
+     2.36,
+     1.22,
+     -0.04,
+     -2.88,
+     -3.57,
+     -3.8,
+     -2.29,
+     -2.64,
+     -2.15,
+     -2.07,
+     -3.06,
+     -2.73,
+     2.76,
+     2.48,
+     1.37,
+     0.57
+    ]
+   },
+   {
+    "key": "turbo.efficiency_full",
+    "part": "turbocharger",
+    "end": "high",
+    "value": 0.71,
+    "why": "total efficiency of the makers at the time",
+    "rms_percent": 2.54,
+    "moves_fuel_rms": 0.42,
+    "moves_fuel_most": 0.95,
+    "where": "MAN B&W 7K98MC, 50 %",
+    "film_factor": 0.641,
+    "compression_ratio": 19.0,
+    "wall_percent_of_fuel": 5.05,
+    "tuned_exactly": true,
+    "misses": [
+     3.25,
+     3.63,
+     2.55,
+     1.31,
+     -0.12,
+     -3.2,
+     -3.48,
+     -2.44,
+     -2.41,
+     -3.23,
+     -2.47,
+     -2.11,
+     -2.41,
+     -1.28,
+     3.4,
+     2.68,
+     1.56,
+     0.69
+    ]
+   },
+   {
+    "key": "turbo.blower_head",
+    "part": "turbocharger",
+    "end": "low",
+    "value": 3500,
+    "why": "auxiliary blowers",
+    "rms_percent": 2.48,
+    "moves_fuel_rms": 0.15,
+    "moves_fuel_most": 0.44,
+    "where": "11RT-flex96C, 25 %",
+    "film_factor": 0.59,
+    "compression_ratio": 18.86,
+    "wall_percent_of_fuel": 4.73,
+    "tuned_exactly": true,
+    "misses": [
+     3.36,
+     3.39,
+     2.51,
+     1.3,
+     -0.12,
+     -2.94,
+     -3.5,
+     -3.39,
+     -1.37,
+     -2.73,
+     -2.12,
+     -1.97,
+     -2.66,
+     -1.81,
+     3.21,
+     2.65,
+     1.49,
+     0.62
+    ]
+   },
+   {
+    "key": "turbo.blower_head",
+    "part": "turbocharger",
+    "end": "high",
+    "value": 6000,
+    "why": "auxiliary blowers",
+    "rms_percent": 2.49,
+    "moves_fuel_rms": 0.17,
+    "moves_fuel_most": -0.49,
+    "where": "11RT-flex96C, 25 %",
+    "film_factor": 0.59,
+    "compression_ratio": 18.86,
+    "wall_percent_of_fuel": 4.73,
+    "tuned_exactly": true,
+    "misses": [
+     2.43,
+     3.39,
+     2.51,
+     1.3,
+     -0.12,
+     -2.94,
+     -3.5,
+     -3.39,
+     -1.92,
+     -2.73,
+     -2.12,
+     -1.97,
+     -2.66,
+     -2.66,
+     3.21,
+     2.65,
+     1.49,
+     0.62
+    ]
+   },
+   {
+    "key": "turbo.cooler_effectiveness",
+    "part": "turbocharger",
+    "end": "low",
+    "value": 0.93,
+    "why": "fouled or clean cooler",
+    "rms_percent": 2.4,
+    "moves_fuel_rms": 0.45,
+    "moves_fuel_most": -1.38,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.562,
+    "compression_ratio": 19.0,
+    "wall_percent_of_fuel": 4.62,
+    "tuned_exactly": true,
+    "misses": [
+     2.6,
+     3.32,
+     2.41,
+     1.25,
+     -0.14,
+     -2.55,
+     -3.16,
+     -3.22,
+     -3.02,
+     -2.62,
+     -2.2,
+     -1.96,
+     -2.66,
+     -1.62,
+     2.58,
+     2.36,
+     1.94,
+     1.17
+    ]
+   },
+   {
+    "key": "turbo.cooler_effectiveness",
+    "part": "turbocharger",
+    "end": "high",
+    "value": 0.99,
+    "why": "fouled or clean cooler",
+    "rms_percent": 2.45,
+    "moves_fuel_rms": 0.36,
+    "moves_fuel_most": -1.19,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.604,
+    "compression_ratio": 18.79,
+    "wall_percent_of_fuel": 4.79,
+    "tuned_exactly": true,
+    "misses": [
+     3.07,
+     3.41,
+     2.57,
+     1.32,
+     -0.11,
+     -2.97,
+     -3.45,
+     -3.32,
+     -2.84,
+     -2.74,
+     -2.05,
+     -1.88,
+     -2.36,
+     -2.09,
+     2.62,
+     2.08,
+     1.42,
+     0.47
+    ]
+   },
+   {
+    "key": "combustion.mix_constant",
+    "part": "burning rate",
+    "end": "low",
+    "value": 1.1,
+    "why": "fitted on another engine",
+    "rms_percent": 2.74,
+    "moves_fuel_rms": 1.01,
+    "moves_fuel_most": 2.6,
+    "where": "11RT-flex96C, 25 %",
+    "film_factor": 0.78,
+    "compression_ratio": 18.78,
+    "wall_percent_of_fuel": 6.26,
+    "tuned_exactly": true,
+    "misses": [
+     5.51,
+     4.51,
+     2.56,
+     2.24,
+     -0.73,
+     -2.92,
+     -3.1,
+     -1.9,
+     -1.14,
+     -3.0,
+     -2.05,
+     -1.86,
+     -2.03,
+     -0.01,
+     3.67,
+     2.77,
+     2.35,
+     1.15
+    ]
+   },
+   {
+    "key": "combustion.mix_constant",
+    "part": "burning rate",
+    "end": "high",
+    "value": 1.9,
+    "why": "fitted on another engine",
+    "rms_percent": 3.09,
+    "moves_fuel_rms": 1.9,
+    "moves_fuel_most": -4.36,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.177,
+    "compression_ratio": 19.05,
+    "wall_percent_of_fuel": 1.41,
+    "tuned_exactly": true,
+    "misses": [
+     -0.82,
+     1.86,
+     2.3,
+     0.67,
+     0.77,
+     -3.77,
+     -4.48,
+     -4.36,
+     -6.0,
+     -3.49,
+     -3.35,
+     -2.9,
+     -4.17,
+     -4.73,
+     0.37,
+     0.68,
+     0.08,
+     -0.21
+    ]
+   },
+   {
+    "key": "combustion.cloud_exponent",
+    "part": "burning rate",
+    "end": "low",
+    "value": 0.333,
+    "why": "surface of the flame as it burns out",
+    "rms_percent": 2.64,
+    "moves_fuel_rms": 1.01,
+    "moves_fuel_most": 2.93,
+    "where": "MAN B&W 12K98ME-C, 25 %",
+    "film_factor": 0.773,
+    "compression_ratio": 18.79,
+    "wall_percent_of_fuel": 6.23,
+    "tuned_exactly": true,
+    "misses": [
+     4.68,
+     4.23,
+     2.73,
+     1.75,
+     -0.74,
+     -3.0,
+     -2.98,
+     -2.55,
+     -0.36,
+     -2.96,
+     -1.87,
+     -1.76,
+     -1.88,
+     0.72,
+     3.79,
+     2.98,
+     2.49,
+     1.25
+    ]
+   },
+   {
+    "key": "combustion.cloud_exponent",
+    "part": "burning rate",
+    "end": "high",
+    "value": 0.667,
+    "why": "surface of the flame as it burns out",
+    "rms_percent": 2.82,
+    "moves_fuel_rms": 1.41,
+    "moves_fuel_most": -3.09,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.275,
+    "compression_ratio": 18.99,
+    "wall_percent_of_fuel": 2.19,
+    "tuned_exactly": true,
+    "misses": [
+     -0.15,
+     2.09,
+     1.91,
+     0.68,
+     0.44,
+     -3.44,
+     -4.21,
+     -4.68,
+     -4.73,
+     -3.22,
+     -3.04,
+     -2.67,
+     -3.83,
+     -3.88,
+     1.66,
+     1.09,
+     0.44,
+     0.11
+    ]
+   },
+   {
+    "key": "combustion.spray_delay",
+    "part": "burning rate",
+    "end": "low",
+    "value": 0.0035,
+    "why": "fitted on another engine",
+    "rms_percent": 2.64,
+    "moves_fuel_rms": 0.51,
+    "moves_fuel_most": 1.29,
+    "where": "11RT-flex96C, 25 %",
+    "film_factor": 0.586,
+    "compression_ratio": 18.86,
+    "wall_percent_of_fuel": 4.71,
+    "tuned_exactly": true,
+    "misses": [
+     4.2,
+     4.08,
+     2.38,
+     1.28,
+     -0.28,
+     -3.03,
+     -3.47,
+     -3.36,
+     -2.13,
+     -2.92,
+     -2.33,
+     -2.11,
+     -2.7,
+     -0.96,
+     2.92,
+     2.46,
+     1.98,
+     1.06
+    ]
+   },
+   {
+    "key": "combustion.spray_delay",
+    "part": "burning rate",
+    "end": "high",
+    "value": 0.006,
+    "why": "fitted on another engine",
+    "rms_percent": 2.48,
+    "moves_fuel_rms": 0.35,
+    "moves_fuel_most": -1.28,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.593,
+    "compression_ratio": 18.86,
+    "wall_percent_of_fuel": 4.76,
+    "tuned_exactly": true,
+    "misses": [
+     2.93,
+     3.4,
+     2.72,
+     1.29,
+     -0.0,
+     -2.78,
+     -3.39,
+     -3.31,
+     -2.93,
+     -2.59,
+     -1.91,
+     -1.79,
+     -2.38,
+     -2.17,
+     3.42,
+     2.14,
+     1.52,
+     0.63
+    ]
+   },
+   {
+    "key": "combustion.dissipation",
+    "part": "burning rate",
+    "end": "low",
+    "value": 0.2,
+    "why": "decay of the spray turbulence",
+    "rms_percent": 2.51,
+    "moves_fuel_rms": 0.57,
+    "moves_fuel_most": 2.0,
+    "where": "MAN B&W 12K98ME-C, 25 %",
+    "film_factor": 0.676,
+    "compression_ratio": 18.82,
+    "wall_percent_of_fuel": 5.44,
+    "tuned_exactly": true,
+    "misses": [
+     3.61,
+     3.65,
+     2.51,
+     1.44,
+     -0.39,
+     -2.97,
+     -3.29,
+     -3.08,
+     -1.41,
+     -2.9,
+     -2.14,
+     -1.95,
+     -2.42,
+     -0.21,
+     3.33,
+     2.71,
+     2.23,
+     1.21
+    ]
+   },
+   {
+    "key": "combustion.dissipation",
+    "part": "burning rate",
+    "end": "high",
+    "value": 0.55,
+    "why": "decay of the spray turbulence",
+    "rms_percent": 2.44,
+    "moves_fuel_rms": 0.76,
+    "moves_fuel_most": -2.22,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.454,
+    "compression_ratio": 18.91,
+    "wall_percent_of_fuel": 3.63,
+    "tuned_exactly": true,
+    "misses": [
+     1.81,
+     2.96,
+     2.51,
+     1.11,
+     0.23,
+     -3.19,
+     -3.25,
+     -3.2,
+     -3.86,
+     -2.55,
+     -2.17,
+     -2.0,
+     -2.81,
+     -3.21,
+     1.93,
+     1.7,
+     1.04,
+     0.37
+    ]
+   },
+   {
+    "key": "combustion.injection_duration",
+    "part": "burning rate",
+    "end": "low",
+    "value": 16.5,
+    "why": "flow coefficient of the nozzle 0.66 to 0.82",
+    "rms_percent": 2.41,
+    "moves_fuel_rms": 0.47,
+    "moves_fuel_most": 0.75,
+    "where": "MAN B&W 12K98ME-C, 50 %",
+    "film_factor": 0.625,
+    "compression_ratio": 18.85,
+    "wall_percent_of_fuel": 5.0,
+    "tuned_exactly": true,
+    "misses": [
+     3.56,
+     3.73,
+     3.09,
+     1.65,
+     -0.6,
+     -2.69,
+     -3.07,
+     -2.82,
+     -2.29,
+     -2.46,
+     -1.66,
+     -1.53,
+     -1.92,
+     -1.52,
+     3.01,
+     2.37,
+     1.72,
+     0.7
+    ]
+   },
+   {
+    "key": "combustion.injection_duration",
+    "part": "burning rate",
+    "end": "high",
+    "value": 20.5,
+    "why": "flow coefficient of the nozzle 0.66 to 0.82",
+    "rms_percent": 2.56,
+    "moves_fuel_rms": 0.59,
+    "moves_fuel_most": -1.86,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.535,
+    "compression_ratio": 18.89,
+    "wall_percent_of_fuel": 4.27,
+    "tuned_exactly": true,
+    "misses": [
+     2.71,
+     3.26,
+     2.13,
+     1.54,
+     -0.08,
+     -3.02,
+     -3.68,
+     -3.12,
+     -3.5,
+     -3.04,
+     -2.66,
+     -2.38,
+     -3.13,
+     -2.25,
+     2.15,
+     1.96,
+     1.49,
+     0.77
+    ]
+   },
+   {
+    "key": "heat.crown_temperature",
+    "part": "wall heat",
+    "end": "low",
+    "value": 600,
+    "why": "read from a figure without a load",
+    "rms_percent": 2.48,
+    "moves_fuel_rms": 0.06,
+    "moves_fuel_most": -0.12,
+    "where": "11RT-flex96C, 25 %",
+    "film_factor": 0.576,
+    "compression_ratio": 18.88,
+    "wall_percent_of_fuel": 4.77,
+    "tuned_exactly": true,
+    "misses": [
+     2.79,
+     3.32,
+     2.48,
+     1.28,
+     -0.11,
+     -2.93,
+     -3.52,
+     -3.46,
+     -1.74,
+     -2.72,
+     -2.13,
+     -1.99,
+     -2.73,
+     -2.32,
+     3.14,
+     2.63,
+     1.48,
+     0.62
+    ]
+   },
+   {
+    "key": "heat.crown_temperature",
+    "part": "wall heat",
+    "end": "high",
+    "value": 720,
+    "why": "read from a figure without a load",
+    "rms_percent": 2.48,
+    "moves_fuel_rms": 0.07,
+    "moves_fuel_most": 0.14,
+    "where": "11RT-flex96C, 25 %",
+    "film_factor": 0.606,
+    "compression_ratio": 18.84,
+    "wall_percent_of_fuel": 4.69,
+    "tuned_exactly": true,
+    "misses": [
+     3.05,
+     3.46,
+     2.55,
+     1.32,
+     -0.13,
+     -2.94,
+     -3.47,
+     -3.31,
+     -1.52,
+     -2.74,
+     -2.11,
+     -1.95,
+     -2.58,
+     -2.09,
+     3.29,
+     2.68,
+     1.51,
+     0.61
+    ]
+   },
+   {
+    "key": "heat.liner_temperature",
+    "part": "wall heat",
+    "end": "low",
+    "value": 440,
+    "why": "read from a figure without a load",
+    "rms_percent": 2.48,
+    "moves_fuel_rms": 0.03,
+    "moves_fuel_most": -0.07,
+    "where": "11RT-flex96C, 25 %",
+    "film_factor": 0.585,
+    "compression_ratio": 18.87,
+    "wall_percent_of_fuel": 4.94,
+    "tuned_exactly": true,
+    "misses": [
+     2.84,
+     3.33,
+     2.48,
+     1.28,
+     -0.11,
+     -2.94,
+     -3.52,
+     -3.44,
+     -1.68,
+     -2.73,
+     -2.13,
+     -1.99,
+     -2.7,
+     -2.28,
+     3.2,
+     2.65,
+     1.47,
+     0.59
+    ]
+   },
+   {
+    "key": "heat.liner_temperature",
+    "part": "wall heat",
+    "end": "high",
+    "value": 520,
+    "why": "read from a figure without a load",
+    "rms_percent": 2.48,
+    "moves_fuel_rms": 0.04,
+    "moves_fuel_most": 0.07,
+    "where": "11RT-flex96C, 25 %",
+    "film_factor": 0.596,
+    "compression_ratio": 18.85,
+    "wall_percent_of_fuel": 4.52,
+    "tuned_exactly": true,
+    "misses": [
+     2.99,
+     3.45,
+     2.54,
+     1.31,
+     -0.13,
+     -2.94,
+     -3.48,
+     -3.33,
+     -1.58,
+     -2.73,
+     -2.11,
+     -1.96,
+     -2.61,
+     -2.15,
+     3.25,
+     2.66,
+     1.52,
+     0.63
+    ]
+   },
+   {
+    "key": "friction.fmep",
+    "part": "friction",
+    "end": "low",
+    "value": 0.7,
+    "why": "MAN706 says about 1.0; LEE2009 implies 1.30",
+    "rms_percent": 2.56,
+    "moves_fuel_rms": 0.45,
+    "moves_fuel_most": -1.15,
+    "where": "MAN B&W 7K98MC, 25 %",
+    "film_factor": 0.837,
+    "compression_ratio": 18.81,
+    "wall_percent_of_fuel": 6.68,
+    "tuned_exactly": true,
+    "misses": [
+     2.06,
+     2.95,
+     2.4,
+     1.26,
+     -0.06,
+     -2.99,
+     -3.67,
+     -3.85,
+     -2.79,
+     -2.78,
+     -2.21,
+     -2.13,
+     -3.12,
+     -3.1,
+     2.79,
+     2.52,
+     1.43,
+     0.6
+    ]
+   },
+   {
+    "key": "friction.fmep",
+    "part": "friction",
+    "end": "high",
+    "value": 1.3,
+    "why": "MAN706 says about 1.0; LEE2009 implies 1.30",
+    "rms_percent": 2.44,
+    "moves_fuel_rms": 0.37,
+    "moves_fuel_most": 0.75,
+    "where": "MAN B&W 7K98MC, 50 %",
+    "film_factor": 0.343,
+    "compression_ratio": 18.91,
+    "wall_percent_of_fuel": 2.77,
+    "tuned_exactly": true,
+    "misses": [
+     3.62,
+     3.75,
+     2.6,
+     1.31,
+     -0.16,
+     -2.64,
+     -3.0,
+     -2.64,
+     -1.87,
+     -2.68,
+     -2.04,
+     -1.83,
+     -2.28,
+     -1.46,
+     3.57,
+     2.75,
+     1.53,
+     0.63
+    ]
+   }
+  ]
+ }
+}

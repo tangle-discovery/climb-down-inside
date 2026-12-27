@@ -1,0 +1,62 @@
+{
+ "crank": 27,
+ "bay": 1,
+ "axes": "page: x along the shaft, y up, z = -exhaust side; metres; fov vertical, degrees",
+ "how": "poster-*.webp is frame 0 of film-*.webm; cylinder \"bay\" is sawn open, the others are closed; open = its piston crown at the top, 0..1 of the picture from the upper left",
+ "wide": {
+  "image": "poster-wide.webp",
+  "position": [
+   -6.2,
+   -1.1,
+   12.6
+  ],
+  "target": [
+   4.6,
+   3.75,
+   -0.0
+  ],
+  "fov": 56.0,
+  "size": [
+   1600,
+   900
+  ],
+  "open": [
+   0.3829,
+   0.1727
+  ],
+  "person": [
+   0.35,
+   -2.594,
+   3.9,
+   60.0
+  ]
+ },
+ "tall": {
+  "image": "poster-tall.webp",
+  "position": [
+   -6.35,
+   -1.15,
+   12.2
+  ],
+  "target": [
+   0.58,
+   3.8,
+   -0.0
+  ],
+  "fov": 61.5,
+  "size": [
+   780,
+   1690
+  ],
+  "open": [
+   0.4433,
+   0.2605
+  ],
+  "person": [
+   0.75,
+   -2.594,
+   3.55,
+   60.0
+  ]
+ }
+}

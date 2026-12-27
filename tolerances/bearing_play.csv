@@ -1,0 +1,4 @@
+bearing,plan_or_new_min_mm,new_max_mm,worn_out_at_mm,measured_min_mm,measured_max_mm,sheets_of_paper_new
+main bearing,0.4,0.5,0.75,0.45,0.5,4
+bottom end,0.5,0.8,0.95,0.62,0.76,6
+crosshead,0.5,0.9,1.05,0.67,0.77,7

@@ -1,0 +1,17 @@
+[
+ {
+  "part": "crosshead_retainer",
+  "cut_length_mm": 2940,
+  "area_m2": 0.3596
+ },
+ {
+  "part": "locking_segment",
+  "cut_length_mm": 1049,
+  "area_m2": 0.0543
+ },
+ {
+  "part": "column_wall_plate",
+  "cut_length_mm": 11439,
+  "area_m2": 4.2987
+ }
+]

@@ -1,0 +1,103 @@
+{
+ "what": "A second reading of the 11RT-flex96C shop test record, made without seeing the first (shoptest_11RTflex96C.csv), to catch slips of the pen. Source FD11 p49 (printed), 5 July 2007.",
+ "50": {
+  "power_kW": 31460,
+  "rpm": 81.0,
+  "bsfc_42700": 167.2,
+  "pscav_gauge_MPa": 0.101,
+  "tc_rpm": [
+   6670,
+   6665,
+   6640
+  ],
+  "T_receiver_C": 30,
+  "T_before_turbine_C": [
+   415,
+   445,
+   425
+  ],
+  "T_after_turbine_C": [
+   340,
+   330,
+   325
+  ],
+  "T_after_cylinder_C": 339,
+  "pmax_MPa": 10.63,
+  "pcomp_MPa": 7.35
+ },
+ "70": {
+  "power_kW": 43996,
+  "rpm": 90.5,
+  "bsfc_42700": 166.8,
+  "pscav_gauge_MPa": 0.181,
+  "tc_rpm": [
+   8470,
+   8490,
+   8455
+  ],
+  "T_receiver_C": 36,
+  "T_before_turbine_C": [
+   411,
+   445,
+   422
+  ],
+  "T_after_turbine_C": [
+   288,
+   292,
+   286
+  ],
+  "T_after_cylinder_C": 336,
+  "pmax_MPa": 12.67,
+  "pcomp_MPa": 9.41
+ },
+ "85": {
+  "power_kW": 53480,
+  "rpm": 96.6,
+  "bsfc_42700": 167.3,
+  "pscav_gauge_MPa": 0.237,
+  "tc_rpm": [
+   9360,
+   9360,
+   9310
+  ],
+  "T_receiver_C": 42,
+  "T_before_turbine_C": [
+   440,
+   470,
+   450
+  ],
+  "T_after_turbine_C": [
+   287,
+   289,
+   285
+  ],
+  "T_after_cylinder_C": 355,
+  "pmax_MPa": 14.04,
+  "pcomp_MPa": 11.5
+ },
+ "100": {
+  "power_kW": 62920,
+  "rpm": 102.0,
+  "bsfc_42700": 173.3,
+  "pscav_gauge_MPa": 0.289,
+  "tc_rpm": [
+   10220,
+   10220,
+   10170
+  ],
+  "T_receiver_C": 47,
+  "T_before_turbine_C": [
+   490,
+   519,
+   505
+  ],
+  "T_after_turbine_C": [
+   312,
+   313,
+   314
+  ],
+  "T_after_cylinder_C": 397,
+  "pmax_MPa": 14.49,
+  "pcomp_MPa": 13.37
+ }
+}

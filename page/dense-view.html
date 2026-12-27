@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The dense ship engine, bare</title>
+<style>html,body,canvas{margin:0;width:100%;height:100%;display:block;background:#111;touch-action:none}#t,#k{position:fixed;left:14px;font:14px/1.4 system-ui;color:#fff;text-shadow:0 0 5px #000,0 0 5px #000;pointer-events:none}#t{top:12px;font-size:17px}#k{bottom:12px;opacity:.75}</style>
+<canvas id="c"></canvas><div id="t">Unpacking the engine</div><div id="k">Drag to turn, wheel or pinch to come closer, tap a piece for its name. C cuts it open or shuts it, O takes it apart, R shows the engine room, space starts and stops it.</div>
+<!--MODULES--><!--MACHINE-->
+<script type="module">
+// The dense machine and nothing else: page/src/machine/ draws it, page/assets/machine.bin holds it. In the address: #eye=x,y,z&at=x,y,z&fov=30&th=27&cut=px,py,pz,nx,ny,nz&open=.5&whole&room&run (millimetres, z up)
+import { Machine } from 'm/index';
+const q = new URLSearchParams(location.hash.slice(1)), num = k => q.get(k)?.split(',').map(Number), c = document.getElementById('c'), t = document.getElementById('t'), n = document.getElementById('machine');
+const s = atob(n.textContent), bytes = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) bytes[i] = s.charCodeAt(i); n.remove();
+const m = window.m = await Machine.open(c, bytes, { keep: true, onProgress: p => { if (p < 1) t.textContent = `Unpacking the engine, ${Math.round(p * 100)} %`; } });
+const C = m.camera, CUT = { p: [1680, 0, 0], n: [-1, 0, 0] }; C.eye = num('eye') || [-13000, -19000, 9000]; C.at = num('at') || [8500, 0, 4200]; C.fov = +(q.get('fov') || 42); m.state.th = +(q.get('th') || 27); m.state.explode = +(q.get('open') || 0); { const a = num('cut'); m.state.cut = a ? { p: a.slice(0, 3), n: a.slice(3) } : q.has('whole') ? null : CUT; }
+const ROOM = new Set([...m.byId.keys()].filter(k => k.startsWith('room/'))), room = on => { m.state.missing = on ? new Set() : new Set(ROOM); }; let hall = q.has('room'); room(hall);
+let run = q.has('run'), last = performance.now(), said = 0, goal = m.state.explode; const name = () => { const p = m.state.picked; return p ? p.replace(/^\w+\//, '').replace(/#(\d+)$/, ' $1') : `${m.stats.pieces.toLocaleString('en')} pieces in sight`; };
+const f = now => { const dt = Math.min(.1, (now - last) / 1000); last = now; if (run) m.state.th += dt * 102 * 6 / 20; m.state.explode += (goal - m.state.explode) * Math.min(1, dt * 2); m.draw(dt); if (now > said) { said = now + 250; t.textContent = name(); } requestAnimationFrame(f); }; requestAnimationFrame(f);
+const orb = (dx, dy, k) => { const d = C.eye.map((v, i) => v - C.at[i]), l = Math.max(400, Math.min(60000, Math.hypot(...d) * k)), a = Math.atan2(d[1], d[0]) - dx, e = Math.max(-1.5, Math.min(1.5, Math.asin(d[2] / Math.hypot(...d)) + dy)); C.eye = [C.at[0] + l * Math.cos(e) * Math.cos(a), C.at[1] + l * Math.cos(e) * Math.sin(a), C.at[2] + l * Math.sin(e)]; };
+const P = new Map(); let moved = 0; c.onpointerdown = e => { P.set(e.pointerId, [e.clientX, e.clientY]); moved = 0; c.setPointerCapture(e.pointerId); };
+c.onpointermove = e => { const o = P.get(e.pointerId); if (!o) return; const w = [e.clientX, e.clientY], d = [w[0] - o[0], w[1] - o[1]]; moved += Math.abs(d[0]) + Math.abs(d[1]); if (P.size === 1) orb(d[0] * .006, d[1] * .006, 1); else { const z = [...P].find(([i]) => i !== e.pointerId)[1]; orb(0, 0, Math.hypot(o[0] - z[0], o[1] - z[1]) / Math.max(1, Math.hypot(w[0] - z[0], w[1] - z[1]))); } P.set(e.pointerId, w); };
+c.onpointerup = c.onpointercancel = e => { if (P.size === 1 && moved < 5 && e.type === 'pointerup') { const p = m.pick(e.clientX, e.clientY); m.state.picked = p ? p.id + (p.unit ? '#' + p.unit : '') : null; if (p?.point && e.detail !== 0) window.lastPoint = p.point; } P.delete(e.pointerId); };
+c.ondblclick = e => { const p = m.pick(e.clientX, e.clientY); if (p?.point) { const o = C.eye.map((v, i) => v - C.at[i]); C.at = [...p.point]; C.eye = C.at.map((v, i) => v + o[i] * .5); } };
+c.addEventListener('wheel', e => { e.preventDefault(); orb(0, 0, Math.exp(e.deltaY * .001)); }, { passive: false });
+onkeydown = e => { const k = e.key.toLowerCase(); if (k === ' ') run = !run; if (k === 'c') m.state.cut = m.state.cut ? null : CUT; if (k === 'r') room(hall = !hall); if (k === 'o') goal = goal ? 0 : 1; };
+</script></html>

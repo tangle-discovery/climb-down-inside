@@ -1,0 +1,127 @@
+{
+ "rod": {
+  "diameter_m": 0.14,
+  "clamped_length_m": 8.89,
+  "stiffness_N_m": 356706819.40759706
+ },
+ "frame_stiffness_per_rod_N_m": {
+  "used": 1884807986.7057698,
+  "from": "analysis/tie_rods_fe.json",
+  "plate areas": 3697358784.7440143,
+  "parts": {
+   "girder": 33136363636.36364,
+   "column": 5759760000.0,
+   "jacket": 14999999999.999998
+  }
+ },
+ "share_of_gas_load_the_rod_feels": 0.13760467796797632,
+ "tension": {
+  "15.5": {
+   "force_in_jack_MN": 5.165663384135518,
+   "force_left_MN": 4.907380214928742,
+   "stress_MPa": 318.78931381113347,
+   "rod_stretch_mm": 13.757461163985322,
+   "frame_squeeze_mm": 2.6036499471257892
+  },
+  "16.5": {
+   "force_in_jack_MN": 5.498931989563617,
+   "force_left_MN": 5.223985390085436,
+   "stress_MPa": 339.35636631507754,
+   "rod_stretch_mm": 14.645039303597278,
+   "frame_squeeze_mm": 2.7716273630693884
+  },
+  "17.5": {
+   "force_in_jack_MN": 5.832200594991715,
+   "force_left_MN": 5.540590565242129,
+   "stress_MPa": 359.92341881902166,
+   "rod_stretch_mm": 15.532617443209235,
+   "frame_squeeze_mm": 2.9396047790129876
+  }
+ },
+ "gas": {
+  "peak_on_cover_MN": 10.500418375171392,
+  "most_on_one_girder_MN": 9.270753198770185,
+  "girder": 12,
+  "from_one_cylinder_alone_MN": 5.250209187585696
+ },
+ "joint": {
+  "margin": 1.307155730135514,
+  "margin_least_stretch": 1.2279341707333615,
+  "gas_on_that_girder_at_145_bar_MN": 9.268260379740878,
+  "clamp_left_at_peak_MN": 2.4550663853075885,
+  "preload_that_may_be_lost_pct": 23.498021165670202,
+  "margin_with_one_cylinder_at_its_relief_valve_203_bar": 1.0657772426049628,
+  "hand": {
+   "one_cylinder_145_bar_MN": 10.49543273711278,
+   "two_rods_MN": 10.447970780170872,
+   "ratio": 1.9909556931799333
+  },
+  "first_strip_opens_at_times_peak_gas": {
+   "bedplate to column": 1.0349247021041685,
+   "column to jacket": 1.2088871819428155
+  },
+  "strip_at_y_mm": {
+   "bedplate to column": 935.9375,
+   "column to jacket": 728.75
+  }
+ },
+ "rod_fatigue": {
+  "alternating_stress_MPa": 20.717735009207647,
+  "mean_stress_MPa": 339.35636631507754
+ },
+ "jacket_bending_stiffness_assumed_Nm2": 26265800000.000004,
+ "cases": {
+  "all tight": {
+   "at_girder": 12,
+   "least_clamp_there_MN": 3.4637888676426125,
+   "least_clamp_at_neighbours_MN": [3.6413810189020483, 3.6727882840437416],
+   "jacket_lifts_mm": 1.0473959481621127,
+   "joint_opens": false
+  },
+  "one broken": {
+   "at_girder": 12,
+   "least_clamp_there_MN": 0.0,
+   "least_clamp_at_neighbours_MN": [3.276910709128511, 3.3123945373272004],
+   "jacket_lifts_mm": 1.166827015646634,
+   "joint_opens": true
+  },
+  "one half slack": {
+   "at_girder": 12,
+   "least_clamp_there_MN": 0.8517961725998949,
+   "least_clamp_at_neighbours_MN": [3.6413810189020483, 3.6727882840437416],
+   "jacket_lifts_mm": 1.0473959481621127,
+   "joint_opens": false
+  }
+ },
+ "note_of_the_long_part_Hz": {
+  "tight": 17.056277761013153,
+  "half slack": 12.902964339550795,
+  "loose": 6.485088005155146
+ },
+ "weight_check": {
+  "diameter_from_weight_m": 0.14080430197214577,
+  "thread_m": 0.14
+ },
+ "test_RTA58T": {
+  "thread": "M110x6",
+  "clamped_length_from_weight_m": 7.393402865689341,
+  "force_100_to_1000_bar_from_jack_seals_MN": 2.147082229187774,
+  "force_from_stretch_9.60_mm_MN": 2.13744444216446,
+  "our_method_reads_high_by_pct": -0.44887833788087583,
+  "stretch_published_mm": 9.6,
+  "first_run_blind": {
+   "stretch_mm": 8.890982458928473,
+   "error_pct": -7.385599386161735,
+   "frame": "stiffness from plate areas"
+  },
+  "second_run_not_blind": {
+   "stretch_mm": 9.643286624718122,
+   "error_pct": 0.45090234081377467,
+   "frame": "analysis/tie_rods_fe.json"
+  },
+  "what_changed": "the hand estimate of the frame stiffness gave way to the solid model of the 96C girder, column and jacket; planned beforehand, but done after the first miss was seen. Both runs take the RTA58T frame to be as stiff against its rods as ours.",
+  "mm_per_bar_100_to_600": 0.0106,
+  "mm_per_bar_600_to_1000": 0.01075,
+  "src": "RTA58T maintenance manual 1998: 0352-1, 0360-1, 1903-1, jack 94180 seals 240 outside and 165 inside"
+ }
+}

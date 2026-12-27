@@ -1,0 +1,35 @@
+{
+ "about": "How much worse one of four turbochargers may get before it surges, when the other three hold the pressure. Writes one_weak_charger.json beside it.",
+ "chargers": 4,
+ "rows": [
+  {
+   "load": 1.0,
+   "pressure_ratio": 3.901,
+   "kg_s_each": 40.37,
+   "margin_at_pressure_pct": 15.1,
+   "model_says_pct": 15.1,
+   "flow_it_may_lose_pct": 13.1,
+   "efficiency_it_may_lose_pct": 8.2,
+   "overall_efficiency": 0.681,
+   "points_it_may_lose": 5.6
+  },
+  {
+   "load": 0.5,
+   "pressure_ratio": 1.87,
+   "kg_s_each": 19.44,
+   "margin_at_pressure_pct": 30.2,
+   "model_says_pct": 30.2,
+   "flow_it_may_lose_pct": 23.2,
+   "efficiency_it_may_lose_pct": 18.4,
+   "overall_efficiency": 0.662,
+   "points_it_may_lose": 12.2
+  }
+ ],
+ "all_four_as_bad": {
+  "load": 1.0,
+  "margin_at_pressure_pct": 14.4,
+  "pressure_ratio": 3.619,
+  "exhaust_before_turbine_C": 477,
+  "it_was_C": 435
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "engine-page",
+  "private": true,
+  "type": "module",
+  "description": "Builds page/index.html, one file, no network. node build.mjs",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "three": "0.180.0", "meshoptimizer": "0.25.0" },
+  "devDependencies": { "esbuild": "0.25.10" }
+}

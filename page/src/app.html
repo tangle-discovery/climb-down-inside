@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>14RT-flex96C, running</title>
+<meta name="description" content="The most powerful engine that ever turned a ship, every piece of it, running. Touch a part and it answers. Climb in, cut it, open it, stop it.">
+<style>/*CSS*/</style>
+</head>
+<body>
+<main id="stage" tabindex="-1" aria-label="The engine, running in its room. Arrow keys walk round it, plus comes closer, Enter asks the part in the middle, space slows time.">
+<canvas id="c"></canvas>
+<div id="still" aria-hidden="true"></div>
+</main>
+<p id="first">I drive a ship.<br>Touch any part of me.</p>
+<div id="ui">
+<svg id="line" aria-hidden="true"><path/><circle r="5"/></svg>
+<button id="best" type="button"><i></i><b></b></button>
+<div id="ask" role="status" aria-live="polite"></div>
+<div id="blade" role="slider" tabindex="0" aria-label="Red blade. Draw it through the engine" aria-valuemin="0" aria-valuemax="100"><i></i><b></b></div>
+<div id="chain" role="slider" tabindex="0" aria-label="Chain hoist. Pull and the engine comes apart in the order a crew would take it" aria-valuemin="0" aria-valuemax="100"><svg viewBox="-30 -1120 60 1210" aria-hidden="true"><g id="links" fill="none" stroke="#cbbd97" stroke-width="2.6"></g><g fill="#a3200f" stroke="#2b0603" stroke-width="1.2"><path d="M-13 0h26l4 10v18l-7 10h-20l-7-10v-18z"/></g><path d="M0 38v8c0 5 13 8 13 20a13 13 0 1 1-26 0c0-4 2-7 5-9" fill="none" stroke="#e0d3ab" stroke-width="6.5" stroke-linecap="round"/></svg></div>
+<p id="stagesay" aria-live="polite"></p>
+<div id="tel" role="slider" tabindex="0" aria-label="Engine telegraph" aria-valuemin="0" aria-valuemax="10"></div>
+<button id="say" type="button" aria-live="polite"></button>
+<p id="clock" aria-hidden="true"></p>
+<button id="ears" type="button" aria-label="Sound: off" aria-pressed="false"><span aria-hidden="true">SOUND</span><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 24a14 14 0 0 1 28 0" fill="none" stroke-width="3"/><rect x="5" y="22" width="9" height="14" rx="4"/><rect x="30" y="22" width="9" height="14" rx="4"/><path class="x" d="M6 40 38 6" stroke-width="3"/></svg></button>
+</div>
+<noscript>This engine needs JavaScript and WebGL to run.</noscript>
+<!--DATA-->
+<script>/*JS*/</script>
+</body>
+</html>

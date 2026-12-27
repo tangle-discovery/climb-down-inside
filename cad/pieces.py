@@ -1,0 +1,2 @@
+"""Loose pieces drawn together in one part: how many of the named thing one copy holds."""
+PIECES = {'piston_bolt': 12, 'piston_rod_stud': 4, 'crosshead_middle': 2, 'guide_shoe': 4, 'crosshead_retainer': 2, 'main_bearing_stud': 4, 'tie_rod': 2, 'cover_stud': 8, 'valve_cage_stud': 2, 'con_rod_stud': 6, 'locking_segment': 2, 'lube_quill': 10, 'injection_pipe': 3, 'column_door': 2, 'column_door_side': 2, 'bedplate_side': 2}

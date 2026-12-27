@@ -1,0 +1,623 @@
+{
+ "TR2008": {
+  "title": "Wartsila RT-flex96C and RTA96C Technology Review",
+  "publisher": "Wartsila Corporation",
+  "date": "2008-02",
+  "url": "https://swiss-ships.ch/berichte/waertsilae/Wartsila-RTA96C-engine-technology-review.pdf"
+ },
+ "OPS11": {
+  "title": "Mitsubishi-Sulzer RT-flex96C Operating Instructions (11 cylinder engine)",
+  "publisher": "Mitsubishi Heavy Industries, Kobe",
+  "date": "2006",
+  "url": "https://www.downloadboatmanuals.com/files/Motors/Mitsubishi/Mitsubishi%20Sulzer%2011RT-FLEX96C%20Operating%20Instructions.pdf",
+  "note": "scan; page numbers are the printed running numbers bottom right (PDF page = printed + 1). Read, never redistributed"
+ },
+ "RTA14": {
+  "title": "14 cylinders and more cylinder power for the Sulzer RTA96C",
+  "url": "https://k4viz.com/pdf/14cyl_for_RTA96C.pdf"
+ },
+ "AEB2005": {
+  "title": "Sulzer RT-flex96C into Containership Service",
+  "publisher": "Wartsila Switzerland",
+  "date": "2005-02",
+  "url": "https://engine.od.ua/ufiles/Wartsila-20092.pdf"
+ },
+ "GUAN2015": {
+  "title": "Analysis of Two Stroke Marine Diesel Engine Operation Including Turbocharger Cut-Out by Using a Zero-Dimensional Model",
+  "publisher": "Energies 8(6) 5738",
+  "date": "2015",
+  "url": "https://www.mdpi.com/1996-1073/8/6/5738",
+  "note": "MAN B&W 7K98MC shop trial points, figures CC BY"
+ },
+ "GUAN2014": {
+  "title": "Computational investigation of a large containership propulsion engine operation at slow steaming conditions",
+  "publisher": "Applied Energy 130",
+  "date": "2014",
+  "url": "https://strathprints.strath.ac.uk/48459/",
+  "note": "MAN B&W 12K98ME-C shop trial points"
+ },
+ "MM2014": {
+  "title": "Maintenance Manual RT-flex96C, WECS-9520, 2014-04",
+  "publisher": "Wartsila Switzerland Ltd",
+  "date": "2014-04",
+  "url": "https://web.archive.org/web/20250317185256/https://doku.pub/documents/mm-rt-flex96cwecs-9520dynex2014-04-4qz3rke28k0k",
+  "note": "read from cached text excerpts of a public copy; section and page numbers are the manual's own. Read, never redistributed"
+ },
+ "LEE2009": {
+  "title": "A Study on the Torsional Vibration Characteristics of Super Large Two Stroke Low Speed Diesel Engines with Tuning Damper",
+  "publisher": "Transactions of the Korean Society for Noise and Vibration Engineering 19(1) 64-75",
+  "date": "2009-01",
+  "url": "https://doi.org/10.5050/KSNVN.2009.19.1.064",
+  "note": "12K98MC and 12RT-flex96C-B: masses, firing orders, damper data, calculated and measured natural frequencies and 9th order stresses"
+ },
+ "EP1496217": {
+  "title": "Two-stroke turbocharged internal combustion engine having 14 cylinders in a single row",
+  "publisher": "European Patent Office, EP 1 496 217 B1 (MAN B&W Diesel)",
+  "date": "2005-01-19",
+  "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP1496217NWB1/document.html",
+  "note": "55 firing sequences for 14 cylinders with limits on gas pulsation and nick moment vectors"
+ },
+ "FD11": {
+  "title": "Mitsubishi-Sulzer Main Diesel Engine 11RT-flex96C, Final Drawing, S.No. 2228 (finished plans, test record and instruction manuals, 493 pages)",
+  "publisher": "Mitsubishi Heavy Industries, Kobe",
+  "date": "2008-02, test record 2007-08",
+  "note": "scan; cited by PDF page. Printed dimensions are published; anything scaled off a sheet is measured. Read, never redistributed"
+ },
+ "DU1997": {
+  "title": "Development of the Diesel United-Sulzer RTA96C, main engine for large container ships (in Japanese)",
+  "publisher": "TECHNO MARINE (Bulletin of the Society of Naval Architects of Japan) no. 822, pp. 899-902",
+  "date": "1997-12",
+  "url": "https://doi.org/10.14856/technom.822.0_899",
+  "note": "shop trial of the first 11RTA96C: performance curves, wall temperatures of crown, cover, valve and liner"
+ },
+ "DU2004": {
+  "title": "Electronically controlled common rail low speed marine engine: Diesel United-Sulzer RT-flex (in Japanese)",
+  "publisher": "Journal of the JIME 39(12), pp. 872-878",
+  "date": "2004-12",
+  "url": "https://www.jstage.jst.go.jp/article/jime2001/39/12/39_12_872/_pdf/-char/ja",
+  "note": "fig 5: measured cylinder, rail and injection pressure and needle lift; fig 6: measured exhaust valve lift; 6RT-flex58T-B"
+ },
+ "WHR2004": {
+  "title": "Less Emissions Through Waste Heat Recovery",
+  "publisher": "Wartsila, Green Ship Technology Conference",
+  "date": "2004-04",
+  "url": "https://www.scribd.com/document/24360141/Less-Emissions-Through-Waste-Heat-Recovery",
+  "note": "heat balance of a 12RTA96C at 68,640 kW, 171 g/kWh: shaft 49.3, exhaust 25.4, scavenge air cooler 14.1, jacket water 6.3, lubricating oil 4.3, radiation 0.6 %"
+ },
+ "HEIM2002": {
+  "title": "Existing and Future Demands on the Turbocharging of Modern Large Two-stroke Diesel Engines",
+  "publisher": "8th Supercharging Conference, Dresden",
+  "date": "2002-10",
+  "url": "https://cmapspublic2.ihmc.us/rid=1159369410256_196298947_809/sulzer_turbocharging_00.pdf",
+  "note": "turbocharger total efficiency and pressure ratio for RTA engines"
+ },
+ "HOH1979": {
+  "title": "Advanced approaches for heat transfer calculations",
+  "publisher": "SAE paper 790825",
+  "date": "1979",
+  "url": "https://doi.org/10.4271/790825",
+  "note": "film coefficient 130 V^-0.06 p^0.8 T^-0.4 (cm + 1.4)^0.8, W/m2K with bar, K, m/s, m3; cited for the formula"
+ },
+ "GRI30": {
+  "title": "GRI-Mech 3.0 thermodynamic data",
+  "publisher": "Gas Research Institute, University of California at Berkeley",
+  "date": "1999",
+  "url": "http://combustion.berkeley.edu/gri-mech/version30/files30/thermo30.dat",
+  "note": "seven-coefficient polynomials of N2, O2, CO2, H2O, Ar"
+ },
+ "WNSD1997": {
+  "title": "Sulzer RTA84C and RTA96C engines: The reliable driving forces for large, fast containerships",
+  "publisher": "Wartsila NSD Switzerland, Winterthur",
+  "date": "1997-10",
+  "url": "https://www.dieselduck.info/machine/01%20prime%20movers/Sulzer%20SRTA84C-96C.pdf",
+  "note": "11RTA96C at 54,340 kW, 90 rpm: fuel, pressures and temperatures over load (fig 58, p. 41); wall temperatures; injection duration"
+ },
+ "MANNOISE": {
+  "title": "Diesel Engines and the Environment: Noise",
+  "publisher": "MAN B&W Diesel A/S, Copenhagen",
+  "date": "not printed on the copy read",
+  "url": "https://web.archive.org/web/20230407130558id_/https://www.dieselduck.info/library/05%20environmental/MAN%20B&W%20noise%20pollution.pdf",
+  "note": "Fig. 7a p. 9: octave bands of a 6L80MC Mk 5, read from the vector lines of the PDF to 0.2 dB; text pp. 8 and 9"
+ },
+ "RIV2008": {
+  "title": "Taking the MET series to another level",
+  "publisher": "Riviera Maritime Media",
+  "date": "2008-09-23",
+  "url": "https://www.rivieramm.com/news-content-hub/taking-the-met-series-to-another-level-52112",
+  "note": "MET-SD compressor wheel: 11 full and 11 splitter blades arranged alternately"
+ },
+ "MAN703": {
+  "title": "MC engine operation, section 703-04, running difficulties, supplementary comments",
+  "publisher": "MAN B&W Diesel",
+  "url": "https://maredu.hcg.gr/modules/document/file.php/MAK330/PERFORMANCE_EVALUATION/MC_Troubleshooting_Guide.pdf",
+  "note": "ring blow-by heard as a hiss at the scavenge box drain cock"
+ },
+ "MAN706": {
+  "title": "MAN B&W Diesel, Instruction Manual, Operation 706-05: Calculation of the indicated and effective engine power",
+  "publisher": "MAN B&W Diesel A/S, Copenhagen",
+  "date": "",
+  "url": "https://www.scribd.com/doc/120496148/MAN-B-W-Engine-Automation",
+  "note": "mean friction loss k1 about 1 bar, practically independent of load"
+ },
+ "JENSEN2012": {
+  "title": "Heat Transfer in Large Two-Stroke Marine Diesel Engines",
+  "publisher": "Technical University of Denmark, PhD thesis",
+  "date": "2012",
+  "url": "https://backend.orbit.dtu.dk/ws/files/60489462/Heat_Transfer_in_Large_Two_Stroke.pdf",
+  "note": "in-cylinder heat loss of two-stroke marine diesels 5 to 10 % of the fuel energy"
+ },
+ "BSU236/20": {
+  "title": "Untersuchungsbericht 236/20, Brand im Spülluftkanal der Hauptmaschine, EBBA MAERSK (in German)",
+  "publisher": "Bundesstelle für Seeunfalluntersuchung, Hamburg",
+  "date": "2023-05-25",
+  "url": "https://www.bsu-bund.de/SharedDocs/pdf/DE/Unfallberichte/2023/Untersuchungsbericht_236_20.pdf?__blob=publicationFile&v=2",
+  "note": "accident report on a 14RT-flex96C of 80,080 kW at 102 rpm: injection control unit described with drawings (pp. 44-47), leak rates and wear limit, exhaust temperatures with cylinder 10 cut out, scavenge fire of 29 July 2020. Pages are the report's own"
+ },
+ "RTAC2004": {
+  "title": "Sulzer RTA84C and RTA96C Technology Review",
+  "publisher": "Wartsila",
+  "date": "2004-06",
+  "url": "http://squirrel.sr.unh.edu/~jraeder/IAM550/d.uploads/diesel-engine-rtac_tr.pdf",
+  "note": "PDF p5 principal parameters: RTA96C at 5,720 kW a cylinder, 18.6 bar: 171 g/kWh at full load, 166 at 85 %, Pmax 145 bar. PDF p23: net calorific value 42.7 MJ/kg, ISO 3046-1, tolerance 5 %, no engine-driven pumps"
+ },
+ "LALIC2012": {
+  "title": "Structural Modifications for Improving the Tribological Properties of the Cylinder Unit in Two-stroke Slow Speed Marine Diesel Engines",
+  "publisher": "Transactions on Maritime Science 1(2), 89-95, University of Split",
+  "date": "2012",
+  "url": "https://www.toms.com.hr/index.php/toms/article/download/26/19",
+  "note": "figs 2 and 3, p. 91, reprinted from a Wartsila paper not found by us: RTA84T liner temperature, water dew line and wear down the stroke, with and without insulation. Load not stated"
+ },
+ "RTA84T2004": {
+  "title": "Sulzer RTA84T Technology Review",
+  "publisher": "Wartsila Corporation, Helsinki",
+  "date": "2004-06",
+  "url": "https://engine.od.ua/ufiles/Wartsila-20182.pdf",
+  "note": "p. 16: surface temperatures measured on the RTA84T-B at full-load R1 rating; p. 17: mid-stroke insulation, a Teflon band under stainless steel"
+ },
+ "EP0509956": {
+  "title": "Anordnung zur Zylinderkühlung einer Hubkolbenbrennkraftmaschine der Dieselbauart",
+  "publisher": "European Patent Office, EP 0 509 956 B1 (Sulzer)",
+  "date": "priority 1991-04-18",
+  "url": "https://patents.google.com/patent/EP0509956B1/de",
+  "note": "figs 3 and 4: running surface temperature and water dew point over the liner height at 100 and 50 % load, no numbers on the axis"
+ },
+ "HUDSON2007": {
+  "title": "The re-alignment afloat of a ship's main engine crankshaft using liquid nitrogen: the original repair re-visited",
+  "publisher": "The Presidents' Choice, IMechE",
+  "date": "2007",
+  "url": "https://waghornswood.net.nz/Manuals_01_18/Interesting/The_realignment_afloat_of_a_ships_main_engine_crankshaft.pdf",
+  "note": "Doxford 67LBD4, 1968: 9.5 mm of slip after a start on water; about 150 C between pin and web to free the fit; shrinkage of modern semi-built shafts given as about 1/600 of the diameter (p. 9)"
+ },
+ "EP0340156": {
+  "title": "Schmieranordnung für das Kreuzkopflager einer Zweitakt-Kolbenbrennkraftmaschine",
+  "publisher": "European Patent Office, EP 0 340 156 (Sulzer)",
+  "date": "priority 1988-04-27",
+  "url": "https://patents.google.com/patent/EP0340156A1/de",
+  "note": "least crosshead load about 60 degrees before top centre; about 3 bar lifts the pin there, about 50 bar near bottom centre"
+ },
+ "EMMA2013": {
+  "title": "Marine accident report: EMMA MAERSK, flooding of engine room on 1 February 2013",
+  "publisher": "Danish Maritime Accident Investigation Board",
+  "date": "2013-12-19",
+  "url": "https://dmaib.dk/media/8263/emma-maersk-flooding-of-engine-room-on-1-february-2013.pdf",
+  "note": "p. 5: 397.71 m, 56.40 m, 80,080 kW at 102 rpm. Figure 30, p. 30: profile; engine-room bulkhead at frame 166. Scaled on the length overall: 376 m between perpendiculars, propeller 117 m aft of that bulkhead, engine room 36 m long"
+ },
+ "RTA58TMM": {
+  "title": "Sulzer RTA58T maintenance manual",
+  "publisher": "Wartsila NSD Switzerland",
+  "date": "1998",
+  "url": "https://maritimeexpert.wordpress.com/wp-content/uploads/2016/08/mm-rta58t_2008-10.pdf",
+  "note": "0352-1 masses, 0360-1 and 1903-1 tie rod stretch, 94180 jack seals 240 and 165 mm"
+ },
+ "CLASSNK_D2020": {
+  "title": "Rules and Guidance Part D, 2020 amendment 1: 8.2.1 allowable torsional stress in crankshafts",
+  "publisher": "ClassNK",
+  "date": "2020-06-30",
+  "url": "https://www.classnk.or.jp/hp/pdf/rules/amendments/e-Amendments/20.06.30/410_part_d_e_20200630.pdf"
+ },
+ "URM68": {
+  "title": "IACS UR M68 Rev.2: dimensions of propulsion shafts and their permissible torsional vibration stresses",
+  "publisher": "IACS",
+  "date": "2015",
+  "url": "https://www.turkloydu.org/pdf-files/iacs-karar-ve-csr-degisimleri/iacs-es-gereklilikleri/UR_M68_Rev2_TR_EN.pdf"
+ },
+ "URM53": {
+  "title": "IACS UR M53 Rev.6: calculations for I.C. engine crankshafts",
+  "publisher": "IACS",
+  "date": "2025-04",
+  "url": "https://www.classnk.com/hp/pdf/info_service/iacs_ur_and_ui/ur_m53_rev.6_april_2025_ul.pdf"
+ },
+ "K90ME9PG": {
+  "title": "MAN B&W K90ME9-TII project guide",
+  "publisher": "MAN Diesel",
+  "date": "2010",
+  "url": "https://engine.od.ua/ufiles/MAN-K90me9.pdf",
+  "note": "external forces and moments at 84 rpm, PDF p. 290; top bracing and guide force moments, chapters 5.13 and 17.05"
+ },
+ "CORDTZ2015": {
+  "title": "Characteristics of sulfuric acid condensation on cylinder liners of large two-stroke marine engines",
+  "publisher": "Cordtz, Mayer, Eskildsen, Schramm; Technical University of Denmark",
+  "date": "2015",
+  "url": "https://backend.orbit.dtu.dk/ws/files/100218263/Characteristics_of_Sulfuric_Acid.pdf",
+  "note": "acid at 25 and 100 % load, walls of 170 and 210 C"
+ },
+ "CORDTZ2017": {
+  "title": "Modeling the condensation of sulfuric acid and water on the cylinder liner of a large two-stroke marine diesel engine",
+  "publisher": "Journal of Marine Science and Technology 23, 178-187",
+  "date": "2017-05-19",
+  "url": "https://backend.orbit.dtu.dk/ws/files/139063143/Modeling_of_the_Combined_Condensation_of_Sulfuric.pdf",
+  "note": "25 % load, three wall profiles, water and acid together"
+ },
+ "PRZYBYLA2025": {
+  "title": "Extended Verhoff-Banchero acid dew point model",
+  "publisher": "Archives of Thermodynamics 46(4)",
+  "date": "2025",
+  "url": "https://journals.pan.pl/Content/138125/9_AoT_4-2025_Przyby%C5%82a_911.pdf"
+ },
+ "CIMAC_CC2017": {
+  "title": "CIMAC Guideline 11/2017: cold corrosion in marine two stroke engines",
+  "publisher": "CIMAC Working Group 8",
+  "date": "2017-11",
+  "url": "https://web.archive.org/web/20260212221810/https://www.cimac.com/cms/upload/Publication_Press/WG_Publications/CIMAC_WG8_Guideline_2017_Two_Stroke_Engine_Cold_Corrosion.pdf"
+ },
+ "ABS2006V": {
+  "title": "Guidance Notes on Ship Vibration",
+  "publisher": "American Bureau of Shipping",
+  "date": "2006-04",
+  "url": "http://www.vibrationdata.com/tutorials/abs_ship_vibration.pdf",
+  "note": "p. 66, table 3: ISO 6954:2000 limits by area; work spaces 4 and 8 mm/s weighted rms, 143 and 286 mm/s2"
+ },
+ "MANSFIELD2000": {
+  "title": "Difference thresholds for automobile seat vibration",
+  "publisher": "Mansfield and Griffin, Applied Ergonomics 31(3) 255-261",
+  "date": "2000",
+  "url": "https://eprints.soton.ac.uk/10462",
+  "note": "about 13 % change in magnitude is just noticed; abstract and excerpts read, not the full text"
+ },
+ "MORIOKA2000": {
+  "title": "Difference thresholds for intensity perception of whole-body vertical vibration: effect of frequency and magnitude",
+  "publisher": "Morioka and Griffin, J. Acoust. Soc. Am. 107(1) 620-624",
+  "date": "2000",
+  "url": "https://eprints.soton.ac.uk/10521/1/12571_MM_MJG_2000_WBV_Difference_Thresholds_AUTHOR_ACCEPTED_MANUSCRIPT.pdf",
+  "note": "about 10 %, seated, vertical, 5 and 20 Hz; excerpts read"
+ },
+ "ISO2631_1C": {
+  "title": "ISO 2631-1:1997, annex C.3, perception",
+  "publisher": "ISO, as quoted in several papers",
+  "date": "1997",
+  "url": "https://www.extrica.com/article/19165",
+  "note": "half of alert, fit people just detect 0.015 m/s2 peak, weighted Wk (middle half of people 0.01 to 0.02). The standard itself is not on file; it is written for the vertical direction"
+ },
+ "PERRY1999": {
+  "title": "Perry's Chemical Engineers' Handbook, 7th edition, section 2, Physical and Chemical Data",
+  "publisher": "McGraw-Hill",
+  "date": "1999",
+  "url": "https://terpconnect.umd.edu/~nsw/chbe301/chap02.pdf",
+  "note": "tables 2-12 and 2-14, partial pressures of water and sulphuric acid over aqueous sulphuric acid, 0 to 350 C; read from a university's course copy, the origin is Vermeulen et al., AIChE meeting, Anaheim, 1982"
+ },
+ "GMITRO1963": {
+  "title": "Vapor-Liquid Equilibria for Aqueous Sulfuric Acid, UCRL-10886",
+  "publisher": "J. I. Gmitro and T. Vermeulen, Lawrence Radiation Laboratory, University of California",
+  "date": "1963-06-24",
+  "url": "https://digital.library.unt.edu/ark:/67531/metadc879525/",
+  "note": "the older calculation of the same pressures"
+ },
+ "CORDTZTHESIS2015": {
+  "title": "The Influence of Fuel Sulfur on the Operation of Large Two-Stroke Marine Diesel Engines",
+  "publisher": "R. F. Cordtz, PhD thesis, Technical University of Denmark, DCAMM S185",
+  "date": "2015",
+  "url": "https://backend.orbit.dtu.dk/ws/files/118855740/S185_Rasmus_Faurskov_Cordtz.pdf",
+  "note": "Verhoff and Banchero's equation printed as eq. 5.1, p. 33; conversion of sulphur to SO3 2.7 % at 100 % load and 3.65 % at 25 %, table 6.1; dew point traces fig. 6.5"
+ },
+ "LEJRE2019": {
+  "title": "Mechanisms of sulfur dioxide and sulfuric acid neutralization in lube oil for marine diesel engines",
+  "publisher": "K. H. Lejre, PhD thesis, Technical University of Denmark",
+  "date": "2019-05",
+  "url": "https://backend.orbit.dtu.dk/ws/files/183627527/PhD_Thesis_Kasper_Hartvig_Lejre_May2019.pdf",
+  "note": "pp. 31 to 36: strength of acid against attack on cast iron (Yahagi 1987 peak near 20 %, Amblard near 50 % in oil), drain oil sweep; p. 22: stay of the oil on the wall"
+ },
+ "WINGD437": {
+  "title": "Impact of Sulphur Cap 2020 on Two-Stroke Engine Tribology Aspects, CIMAC Congress 2019, paper 437",
+  "publisher": "K. Räss and others, WinGD",
+  "date": "2019",
+  "note": "p. 9: the usual cooling system has one stream of constant flow over the load range, its outlet held by changing the inlet; it cannot keep the liner warm at low load"
+ },
+ "SHIPBUNKER2026": {
+  "title": "Prices, Ship & Bunker",
+  "publisher": "Ship & Bunker",
+  "date": "read 2026-12-24, prices of 2026-12-23",
+  "url": "https://shipandbunker.com/prices",
+  "note": "Singapore: VLSFO 779, HSFO 581, MGO 968.5 dollars a tonne"
+ },
+ "GGS2014": {
+  "title": "Garcia, Gehle, Schakel (Shell), Journal of the JIME 49(1), pp. 100-104",
+  "publisher": "Japan Institute of Marine Engineering",
+  "date": "2014",
+  "url": "https://www.jstage.jst.go.jp/article/jime/49/1/49_100/_pdf",
+  "note": "dew point charts figs 2a, 2b; Bolnes wear with cooling water at 100 and 80 C"
+ },
+ "SHELLJAPAN1981": {
+  "title": "潤滑油の品質と動向(2) トランクピストン機関用エンジン油, 野附 勇典 (Shell Sekiyu), Journal of the MESJ 16(2), pp. 78-79",
+  "publisher": "Marine Engineering Society in Japan",
+  "date": "1981-02",
+  "url": "https://www.jstage.jst.go.jp/article/jime1966/16/2/16_2_78/_pdf",
+  "note": "the older Shell dew point chart, fig. 1, and acid pushed up from the cold lower liner"
+ },
+ "MAN2014SE": {
+  "title": "Service Experience, MAN B&W Two-Stroke Engines, 5510-0158-00ppr",
+  "publisher": "MAN Diesel & Turbo",
+  "date": "2014-05",
+  "url": "https://maritimeexpert.wordpress.com/wp-content/uploads/2016/08/service-experience.pdf",
+  "note": "a copy, not the maker's site; feed rate sweep figs 4 and 5 p. 8; jacket water bypass p. 9"
+ },
+ "MAN1987SL": {
+  "title": "Service Letter SL87-216/UM: service condition of cylinder liners",
+  "publisher": "MAN B&W Diesel",
+  "date": "1987-06",
+  "url": "https://www.scribd.com/document/489988797/SL1987-216-Service-Condition-of-Cylinder-Liners"
+ },
+ "GOLOTHAN1977": {
+  "title": "A Review of the Causes of Cylinder Wear in Marine Diesel Engines",
+  "publisher": "D. W. Golothan, Transactions of the Institute of Marine Engineers",
+  "date": "1977-11-29",
+  "url": "https://library.imarest.org/record/2126/files/2153.pdf"
+ },
+ "BAKERCASALE1976": {
+  "title": "Baker and Casale, Transactions of the Institute of Marine Engineers, vol. 88",
+  "publisher": "Institute of Marine Engineers",
+  "date": "1976",
+  "url": "https://library.imarest.org/record/2093/files/2120.pdf"
+ },
+ "DRAGSTED2013": {
+  "title": "The First 50 Years of Turbocharged 2-Stroke, Crosshead, Marine Diesel Engines",
+  "publisher": "J. Dragsted, CIMAC",
+  "date": "2013",
+  "url": "https://web.archive.org/web/20241203031919/https://www.cimac.com/cms/upload/history/Dragsted_History_Booklet_2013.pdf"
+ },
+ "KAHAKU2007": {
+  "title": "Historical development of two stroke slow speed marine diesel engines (in Japanese), Survey Reports on the Systemization of Technologies vol. 8",
+  "publisher": "K. Tayama, National Museum of Nature and Science, Tokyo",
+  "date": "2007-03",
+  "url": "http://sts.kahaku.go.jp/diversity/document/system/pdf/032.pdf",
+  "note": "p. 207, fig. 3.39: ten ships, wear against wall temperature"
+ },
+ "WG67_2016": {
+  "title": "Interaction between ship operation and cylinder lubrication, CIMAC Congress 2016, paper 67",
+  "publisher": "Weber and Raess, WinGD",
+  "date": "2016",
+  "url": "https://wingd.com/documents/general/papers/interaction-between-ship-operation-and-cyl-lubrication-of-2-stroke-diesel-engines-(cimac-paper).pdf"
+ },
+ "MANWHRS2014": {
+  "title": "Waste Heat Recovery System (WHRS) for Reduction of Fuel Consumption, Emissions and EEDI, 5510-0136-03ppr",
+  "publisher": "MAN Diesel & Turbo",
+  "date": "2014-08",
+  "url": "https://www.biofuels.co.jp/waste-heat-recovery-system.pdf",
+  "note": "PDF p. 5, fig 1: heat balance of the 12S90ME-C9.2, 69,720 kW at 84 rpm, ISO: shaft 49.3, exhaust 25.5, air cooler 16.5, jacket water 5.2, lubricating oil 2.9, radiation 0.6 % of the fuel"
+ },
+ "K90MC6PG": {
+  "title": "MAN B&W K90MC-C6-TII project guide",
+  "publisher": "MAN Diesel",
+  "date": "2010",
+  "url": "https://engine.od.ua/ufiles/MAN-K90mc-c6.pdf",
+  "note": "PDF p. 170: jacket water heat against load at fixed pitch, 0.742 x load + 0.258"
+ },
+ "OVERGAARD": {
+  "title": "Lubricant Transport across Piston Rings in Large Two-Stroke Diesel Engines, Theory and Experiments (PhD thesis)",
+  "publisher": "H. T. Overgaard, Technical University of Denmark, DCAMM Special Report S250",
+  "date": "2018",
+  "url": "https://backend.orbit.dtu.dk/ws/files/163020245/S250_Hannibal_Toxv_rd_Overgaard_PhD_Thesis.pdf",
+  "note": "PDF p. 30, fig 5a: friction of a two-stroke at full load, calculated: rings 59, guide shoes 23, bearings 12, skirt 4, rod seal 2 %"
+ },
+ "DEPCIK2002": {
+  "title": "A Universal Heat Transfer Correlation for Intake and Exhaust Flows in a Spark-Ignition Internal Combustion Engine",
+  "publisher": "Depcik and Assanis, SAE 2002-01-0372",
+  "date": "2002",
+  "url": "https://saemobilus.sae.org/papers/a-universal-heat-transfer-correlation-intake-exhaust-flows-spark-ignition-internal-combustion-engine-2002-01-0372",
+  "note": "Nu = 0.07 Re^0.75, small petrol engines; only the abstract was read, and the formula in it was garbled. Used far above its range of Re, as an upper hand figure"
+ },
+ "MSI2008": {
+  "title": "Mitsubishi-Sulzer Service Information, sheets collected for the RT-flex96C (index headed \"for Mitsubishi-Sulzer RT-flex96C Diesel Engine\", MSI-8707E to MSI-0602E)",
+  "publisher": "Mitsubishi Heavy Industries, Kobe",
+  "date": "1988 to 2007 by sheet; index stamped 2008-02-20",
+  "url": "https://downloadboatmanuals.com/files/Motors/Mitsubishi/Mitsubishi%20Sulzer%2011RT-FLEX96C%20Service%20Information.pdf",
+  "note": "scan; cite the sheet number and the PDF page (PDF page = handwritten running number + 1). The OCR misreads sheet numbers: the liner sheet on PDF p. 10 is MSI-0103E, not 0108E. MSI-0203E Rev. 2, PDF p. 16: exhaust valve disc, RTA96C/RT-flex96C, repair limit 12 mm, scrap limit 28 mm. MSI-9402E Rev. 2, PDF p. 83: valve cage, D1 470 mm (outer diameter of the seat spigot), D2 430 mm (gas passage above the seat), 20 mm of corrosion allowed. MSI-8914E Rev. 4, PDF p. 62: seat, limit T 92.5 mm. Sheets carry signatures and phone numbers: read, never redistributed"
+ },
+ "HARROLD2014": {
+  "title": "Lubricating Marine Crosshead Engines Operating at Reduced Load, Marine Engineering (Journal of the JIME) 49(1), pp. 88-95",
+  "publisher": "P. Harrold, Japan Institute of Marine Engineering",
+  "date": "2014",
+  "url": "https://www.jstage.jst.go.jp/article/jime/49/1/49_88/_pdf",
+  "note": "PDF p. 3: a lubricator driven by the engine's turns gives more oil for each kWh as load falls"
+ },
+ "MAN2011SL": {
+  "title": "Service Letter SL11-544/MTS: Low Load Operation, 2011 Update",
+  "publisher": "MAN Diesel & Turbo",
+  "date": "2011-06",
+  "url": "https://www.man-es.com/docs/default-source/service-letters/sl2011-544.pdf",
+  "note": "p. 3: oil by load above 25 % load, by turns below; mechanical lubricators feed far more than needed at low load"
+ },
+ "HE2019": {
+  "title": "New concept and design of electronically controlled cylinder lubrication system for large two-stroke marine diesel engines, Int. J. Engine Research",
+  "publisher": "He and others, University of Strathclyde",
+  "date": "2019",
+  "url": "https://strathprints.strath.ac.uk/66748/",
+  "note": "oil for each kWh against speed n: constant when fed by load, 1/n when by mean pressure, 1/n2 when by turns"
+ },
+ "US5306477": {
+  "title": "Use of wrought and cast materials and welding fillers for making and using hot concentrated sulphuric acid or oleum, US patent 5,306,477",
+  "publisher": "US Patent and Trademark Office",
+  "date": "1994",
+  "url": "https://patents.google.com/patent/US5306477A/en",
+  "note": "background: plain carbon steel serves from 68 to 99 % acid, to about 70 C; read as a search extract only"
+ },
+ "OILPRICE2026": {
+  "title": "Synthetic Marine Lubricant Market, price table",
+  "publisher": "Reports and Data",
+  "date": "2025-12-11",
+  "url": "https://www.reportsanddata.com/report-detail/synthetic-marine-lubricant-market",
+  "note": "cylinder oil of 100 BN, Singapore, 1,780 dollars a tonne; a market report, weak"
+ },
+ "EVISCO": {
+  "title": "Marine lubricant selection guide",
+  "publisher": "Evisco",
+  "date": "read 2026-12-24",
+  "url": "https://eviscoltd.com/marine-lubricant-selection-guide-stern-tube-bunker",
+  "note": "cylinder oil of BN 70 to 100, 3,200 to 4,500 dollars a tonne; a seller's page, weak"
+ },
+ "HOSSEINI2026": {
+  "title": "System-Based Modeling of a Two-Stroke Marine Engine Fuel Efficiency and its Uncertainties, OMAE2026-182237",
+  "publisher": "Hosseini, Mao, Lang; Chalmers University of Technology, ASME",
+  "date": "2026",
+  "url": "https://www.diva-portal.org/smash/get/diva2:2119732/FULLTEXT01.pdf",
+  "note": "PDF p. 5, table 1: MAN 6S60ME-C8.5, 600 x 2400 mm, 9,930 kW at 90.4 rpm; PDF pp. 6 to 8, figs 2 to 6: shop test points at 25, 35, 50, 70, 75, 100 % load, read from the vector drawing"
+ },
+ "KUROSAWA1992": {
+  "title": "Actual results of cylinder liner and piston ring wear of recent marine low speed diesel engines (in Japanese), Journal of the MESJ 27(3), pp. 248 ff",
+  "publisher": "Kurosawa and others, Marine Engineering Society in Japan",
+  "date": "1992",
+  "url": "https://www.jstage.jst.go.jp/article/jime1966/27/3/27_3_248/_pdf/-char/ja",
+  "note": "fig. 15: liner wear 37.788 exp(-1.889 x), hundredths of a mm in 1,000 h, x cylinder oil in g/BHPh; PDF p. 12"
+ },
+ "JIME4952": {
+  "title": "Slow steaming, opportunities and challenges: R. Holtbecker (Wartsila), Journal of the JIME 49(1), pp. 52 ff",
+  "publisher": "Japan Institute of Marine Engineering",
+  "date": "2014",
+  "url": "https://www.jstage.jst.go.jp/article/jime/49/1/49_52/_pdf",
+  "note": "PDF p. 7, fig. 11: fuel saved on an 8RT-flex96C-B with one of two turbochargers cut off"
+ },
+ "SORENSEN1964": {
+  "title": "Recent Development of the M.A.N. Marine Diesel Engine, Transactions of the Institute of Marine Engineers vol. 76",
+  "publisher": "Sorensen and Schmidt, IMarE",
+  "date": "1964",
+  "url": "https://thuishavenvierpolders.wordpress.com/wp-content/uploads/2017/01/man-diesel-engines.pdf",
+  "note": "PDF p. 11: normal cylinder lubricators feed only in proportion to the speed and over-oil at low load; M.A.N. had just made them follow the load on turbocharged engines"
+ },
+ "SL90261": {
+  "title": "Service Letter SL90-261/OG: Recommendations for Cylinder Oil Feed Rate and Cylinder Oil Quality for VT2BF, K-EF, K/L-GF and later engines",
+  "publisher": "MAN B&W Diesel A/S",
+  "date": "1990-02",
+  "url": "https://www.scribd.com/document/71057748",
+  "note": "text read, diagram not seen: on the propeller curve the feed for a day may be cut below what the turns give, in proportion to the mean pressure"
+ },
+ "OSTI6390573": {
+  "title": "Technical problems involved in slow-steaming rates in motor tankers (abstract)",
+  "publisher": "OSTI ETDEWEB record 6390573",
+  "date": "1978-03",
+  "url": "https://www.osti.gov/etdeweb/biblio/6390573",
+  "note": "abstract only: after some 6,000 h at 55 % load, wear of some liners of a large tanker up 100 %"
+ },
+ "WIRZ2011": {
+  "title": "Simulation und Optimierung des Notstopp-Manövers von Schiffen mit langsamlaufenden Zweitaktmotoren und Festpropellern",
+  "publisher": "F. Wirz, dissertation, Technische Universität Hamburg-Harburg, Schriftenreihe Schiffbau 654",
+  "date": "2011-03",
+  "url": "https://d-nb.info/1011144883/34",
+  "note": "PDF p. 114, fig. 5.8 and table 5.5: measured crash stop of an 8,200 TEU ship with a 12K98MC-C, shaft speed and ship speed against time; PDF page = printed + 20"
+ },
+ "KOJO1996": {
+  "title": "最近の大型船の主機後進性能について (How to Stop as Quickly as Possible to Avoid Collision)",
+  "publisher": "T. Kojo (NYK Line), Navigation no. 130, Japan Institute of Navigation, pp. 31-42",
+  "date": "1996-12",
+  "url": "https://www.jstage.jst.go.jp/article/jinnavi/130/0/130_KJ00005001206/_pdf",
+  "note": "crash stop of a 4,730 TEU ship, brake air at 28 rpm, p. 37 to 39; two to four minutes in which only the fuel is cut, p. 41"
+ },
+ "FHR2018": {
+  "title": "Manoeuvring characteristics, sub report 7: Comparison of the COSCO 20,000 TEU and other ultra large container ships",
+  "publisher": "K. Eloot, G. Delefortrie, F. Mostaert, Flanders Hydraulics Research, WL2018R16_023_7",
+  "date": "2018",
+  "url": "https://www.vliz.be/imisdocs/publications/45/313145.pdf",
+  "note": "PDF p. 13: crash stops; PDF p. 17: engine card of a ship with a 12K98ME7, telegraph table, 326 s to full astern, 694 s to stop"
+ },
+ "TSB2019": {
+  "title": "Marine transportation safety investigation report M19P0057, striking of the Pan Acacia by the Caravos Harmony",
+  "publisher": "Transportation Safety Board of Canada",
+  "date": "accident 2019-03-17",
+  "url": "https://www.tsb.gc.ca/eng/rapports-reports/marine/2019/m19p0057/m19p0057.html",
+  "note": "web text, no page numbers; emergency astern only if the lever passes within 2 seconds; brake air at 16 rpm, fuel at 12"
+ },
+ "MAIB2006": {
+  "title": "Report on the investigation of the engine failure of Savannah Express and her subsequent contact with a linkspan at Southampton Docks, 19 July 2005, report 8/2006",
+  "publisher": "Marine Accident Investigation Branch",
+  "date": "2006-03",
+  "url": "https://assets.publishing.service.gov.uk/media/547c708fe5274a428d0000ab/Savannah_Express.pdf",
+  "note": "12K98ME-C; tested astern on air and not on fuel, PDF pp. 13, 14, 53"
+ },
+ "MANVOL1": {
+  "title": "Instruction Book, Operation for 50-108MC/MC-C Engines, Volume I",
+  "publisher": "MAN B&W Diesel A/S, Copenhagen",
+  "date": "2004",
+  "url": "https://www.scribd.com/doc/120496148/MAN-B-W-Engine-Automation",
+  "note": "read in two web copies; cite section and its page. 704-04 Edition 0003 p. 6 (9): speed and load allowed by the thermal load with one cylinder misfiring, 4 to 14 cylinders; 706-02 p. 7: a leaking exhaust valve may hiss at reduced load"
+ },
+ "WINGDGUIDE2024": {
+  "title": "Guide for judging condition of piston-running components, version 6.0",
+  "publisher": "Winterthur Gas & Diesel",
+  "date": "2024-11",
+  "note": "p. 4: always check the ring locks, and look at the lower rings too"
+ },
+ "CA69": {
+  "title": "Crankcase Explosion Casualty Investigation, British Valour, offshore Bermuda, CA69",
+  "org": "Isle of Man Marine Administration",
+  "date": "event of 18 March 2001",
+  "url": "https://www.iomshipregistry.com/media/1623/cr-british-valour-crankcase-explosion.pdf",
+  "note": "printed page = PDF page minus 1"
+ },
+ "M474": {
+  "title": "Notice M.474, Explosions in Diesel Engined Vessels",
+  "org": "Board of Trade (UK)",
+  "date": "1963-02",
+  "url": "https://assets.publishing.service.gov.uk/media/5e57c3d686650c53a4e56775/msn474.pdf",
+  "note": "after the starting air explosion on Capetown Castle, 17 October 1960"
+ },
+ "CAPETOWN1960": {
+  "title": "Capetown Castle, explosion of 17 October 1960, after the Report of Court No. 8022",
+  "publisher": "marinediesels.info",
+  "url": "https://web.archive.org/web/20260312171159id_/http://www.marinediesels.info/Horror%20Stories/cape_town_castle.htm",
+  "note": "a teaching site's account of the court report; the report itself was not seen"
+ },
+ "MSIU2026": {
+  "title": "Simplified safety investigation report 04/2026, CMA CGM Shanghai, starting air line explosion on 15 March 2025",
+  "org": "Transport Malta, Marine Safety Investigation Unit",
+  "date": "2026-03",
+  "url": "https://safety4sea.com/wp-content/uploads/2026/03/Transport-Malta-MV-CMA-CGM-Shanghai-Final-Simplified-Safety-Investigation-Report-2026_03.pdf"
+ },
+ "MANSL668": {
+  "title": "Service Letter SL2018-668, starting air system",
+  "publisher": "MAN Energy Solutions",
+  "date": "2018",
+  "url": "https://www.man-es.com/docs/default-source/service-letters/sl2018-668.pdf",
+  "note": "written for MAN B&W two-stroke engines"
+ },
+ "MANSL715": {
+  "title": "Service Letter SL2021-715, bursting discs of the starting air system",
+  "publisher": "MAN Energy Solutions",
+  "date": "2021",
+  "url": "https://www.man-es.com/docs/default-source/service-letters/sl2021-715.pdf",
+  "note": "written for MAN B&W two-stroke engines"
+ },
+ "SCHIEMAN1996": {
+  "title": "Operating turbochargers, collection of articles from Turbo Magazine 1992 to 1996",
+  "authors": [
+   "J. Schieman"
+  ],
+  "publisher": "ABB Turbo Systems",
+  "date": "1996",
+  "url": "https://web.archive.org/web/20230808040239id_/https://www.dieselduck.info/machine/01%20prime%20movers/1996%20ABB%20Operating%20turbochargers.pdf"
+ },
+ "JTSBENGINE": {
+  "title": "Analysis of marine accidents, part on engine damage (in Japanese)",
+  "org": "Japan Transport Safety Board",
+  "url": "https://web.archive.org/web/20241117142903id_/https://jtsb.mlit.go.jp/kai/bunseki/bunsekikohosiryo/no5-2_naikounoriagekikan/gaiyou/pdf/kikansonsyouhen.pdf",
+  "note": "PDF pp. 16 and 19: surging taken for a nuisance, then rotor damage; four-stroke coastal ships"
+ },
+ "CHYBOWSKI2022": {
+  "title": "The Impact of Marine Engine Component Failures upon an Explosion in the Starting Air Manifold",
+  "authors": [
+   "L. Chybowski",
+   "D. Wiaterek",
+   "A. Jakubowski"
+  ],
+  "publisher": "Journal of Marine Science and Engineering 10, 1850",
+  "date": "2022-12-01",
+  "url": "https://doi.org/10.3390/jmse10121850"
+ }
+}

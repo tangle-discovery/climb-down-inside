@@ -1,0 +1,1068 @@
+{
+ "piston_crown": {
+  "volume_m3": 0.188029,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 1476.03,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   0.0,
+   8390.04
+  ],
+  "solids": 1
+ },
+ "piston_ring_1": {
+  "volume_m3": 0.001702,
+  "density": 7200,
+  "fill": 1.0,
+  "mass_kg": 12.26,
+  "copies": 14,
+  "cg_mm": [
+   -5.51,
+   -0.1,
+   8379.73
+  ],
+  "solids": 1
+ },
+ "piston_ring_2": {
+  "volume_m3": 0.001718,
+  "density": 7200,
+  "fill": 1.0,
+  "mass_kg": 12.37,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   -1.11,
+   8326.35
+  ],
+  "solids": 1
+ },
+ "piston_ring_3": {
+  "volume_m3": 0.001718,
+  "density": 7200,
+  "fill": 1.0,
+  "mass_kg": 12.37,
+  "copies": 14,
+  "cg_mm": [
+   1.11,
+   0.0,
+   8273.0
+  ],
+  "solids": 1
+ },
+ "piston_ring_4": {
+  "volume_m3": 0.001718,
+  "density": 7200,
+  "fill": 1.0,
+  "mass_kg": 12.37,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   1.11,
+   8219.6
+  ],
+  "solids": 1
+ },
+ "piston_skirt": {
+  "volume_m3": 0.048722,
+  "density": 7200,
+  "fill": 1.0,
+  "mass_kg": 350.8,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   -0.0,
+   8052.47
+  ],
+  "solids": 2
+ },
+ "spray_plate": {
+  "volume_m3": 0.023174,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 181.92,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   -0.0,
+   8162.53
+  ],
+  "solids": 85
+ },
+ "piston_rod": {
+  "volume_m3": 0.417061,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 3273.93,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   -0.0,
+   6637.04
+  ],
+  "solids": 2
+ },
+ "piston_bolt": {
+  "volume_m3": 0.008116,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 63.71,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   -0.0,
+   7984.17
+  ],
+  "solids": 24
+ },
+ "crosshead_pin": {
+  "volume_m3": 0.583876,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 4583.43,
+  "copies": 14,
+  "cg_mm": [
+   -0.11,
+   -0.0,
+   4116.97
+  ],
+  "solids": 1
+ },
+ "crosshead_middle": {
+  "volume_m3": 0.201397,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 1580.96,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   0.0,
+   4131.9
+  ],
+  "solids": 2
+ },
+ "guide_shoe": {
+  "volume_m3": 0.143056,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 1122.99,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   -30.96,
+   4130.0
+  ],
+  "solids": 58
+ },
+ "crosshead_retainer": {
+  "volume_m3": 0.013475,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 105.78,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   -0.0,
+   4107.22
+  ],
+  "solids": 14
+ },
+ "piston_rod_stud": {
+  "volume_m3": 0.004589,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 36.03,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   -0.0,
+   4590.16
+  ],
+  "solids": 8
+ },
+ "con_rod": {
+  "volume_m3": 0.687262,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 5395.01,
+  "copies": 14,
+  "cg_mm": [
+   -0.03,
+   0.51,
+   2854.22
+  ],
+  "solids": 1
+ },
+ "crosshead_cover": {
+  "volume_m3": 0.124838,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 979.98,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   -0.0,
+   4389.17
+  ],
+  "solids": 1
+ },
+ "crankpin_cover": {
+  "volume_m3": 0.137721,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 1081.11,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   0.0,
+   861.46
+  ],
+  "solids": 1
+ },
+ "con_rod_stud": {
+  "volume_m3": 0.036085,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 283.27,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   0.0,
+   2803.78
+  ],
+  "solids": 12
+ },
+ "crosshead_shell": {
+  "volume_m3": 0.02765,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 217.05,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   0.0,
+   3837.09
+  ],
+  "solids": 2
+ },
+ "crankpin_shell": {
+  "volume_m3": 0.012764,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 100.2,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   0.0,
+   1571.74
+  ],
+  "solids": 2
+ },
+ "locking_segment": {
+  "volume_m3": 0.002724,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 21.39,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   -0.0,
+   3649.03
+  ],
+  "solids": 10
+ },
+ "liner": {
+  "volume_m3": 1.125962,
+  "density": 7200,
+  "fill": 1.0,
+  "mass_kg": 8106.93,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   0.0,
+   7339.07
+  ],
+  "solids": 1
+ },
+ "anti_polishing_ring": {
+  "volume_m3": 0.005673,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 44.54,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   -0.0,
+   8518.34
+  ],
+  "solids": 1
+ },
+ "support_ring": {
+  "volume_m3": 0.533055,
+  "density": 7100,
+  "fill": 1.0,
+  "mass_kg": 3784.69,
+  "copies": 14,
+  "cg_mm": [
+   0.02,
+   -1.44,
+   7570.79
+  ],
+  "solids": 4
+ },
+ "water_guide": {
+  "volume_m3": 0.112506,
+  "density": 7200,
+  "fill": 1.0,
+  "mass_kg": 810.04,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   0.0,
+   8589.57
+  ],
+  "solids": 1
+ },
+ "lube_quill": {
+  "volume_m3": 0.005524,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 43.36,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   0.0,
+   7420.1
+  ],
+  "solids": 10
+ },
+ "cylinder_jacket": {
+  "volume_m3": 2.986431,
+  "density": 7200,
+  "fill": 1.0,
+  "mass_kg": 21502.3,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   -14.32,
+   6065.03
+  ],
+  "solids": 1
+ },
+ "gland_box": {
+  "volume_m3": 0.052937,
+  "density": 7200,
+  "fill": 1.0,
+  "mass_kg": 381.15,
+  "copies": 14,
+  "cg_mm": [
+   -2.25,
+   0.0,
+   5008.13
+  ],
+  "solids": 69
+ },
+ "cylinder_cover": {
+  "volume_m3": 0.833779,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 6545.16,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   6.1,
+   8900.62
+  ],
+  "solids": 1
+ },
+ "cover_stud": {
+  "volume_m3": 0.111841,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 877.95,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   0.0,
+   8289.07
+  ],
+  "solids": 16
+ },
+ "valve_seat": {
+  "volume_m3": 0.02536,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 199.08,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   -0.0,
+   8897.12
+  ],
+  "solids": 1
+ },
+ "exhaust_valve": {
+  "volume_m3": 0.037347,
+  "density": 8190,
+  "fill": 1.0,
+  "mass_kg": 305.87,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   -0.0,
+   9193.83
+  ],
+  "solids": 1
+ },
+ "air_spring_piston": {
+  "volume_m3": 0.008732,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 68.55,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   -0.0,
+   10406.7
+  ],
+  "solids": 2
+ },
+ "valve_cage": {
+  "volume_m3": 0.297753,
+  "density": 7100,
+  "fill": 1.0,
+  "mass_kg": 2114.04,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   13.89,
+   9582.76
+  ],
+  "solids": 3
+ },
+ "valve_cage_stud": {
+  "volume_m3": 0.008463,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 66.43,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   -0.0,
+   9681.32
+  ],
+  "solids": 6
+ },
+ "valve_actuator": {
+  "volume_m3": 0.089048,
+  "density": 7100,
+  "fill": 1.0,
+  "mass_kg": 632.24,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   -5.18,
+   10420.13
+  ],
+  "solids": 19
+ },
+ "injector_1": {
+  "volume_m3": 0.005969,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 46.86,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   537.46,
+   9099.53
+  ],
+  "solids": 4
+ },
+ "injector_2": {
+  "volume_m3": 0.005969,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 46.86,
+  "copies": 14,
+  "cg_mm": [
+   -465.45,
+   -268.73,
+   9099.53
+  ],
+  "solids": 4
+ },
+ "injector_3": {
+  "volume_m3": 0.005969,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 46.86,
+  "copies": 14,
+  "cg_mm": [
+   465.45,
+   -268.73,
+   9099.53
+  ],
+  "solids": 4
+ },
+ "starting_valve": {
+  "volume_m3": 0.010666,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 83.72,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   -478.0,
+   9136.81
+  ],
+  "solids": 5
+ },
+ "crank_throw": {
+  "volume_m3": 2.575881,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 20220.66,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   -0.0,
+   420.13
+  ],
+  "solids": 1
+ },
+ "crankshaft_journal": {
+  "volume_m3": 0.980025,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 7693.2,
+  "copies": 16,
+  "cg_mm": [
+   -0.0,
+   0.0,
+   -0.0
+  ],
+  "solids": 1
+ },
+ "gear_drive_1": {
+  "volume_m3": 1.408083,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 11053.45,
+  "copies": 1,
+  "cg_mm": [
+   -13.18,
+   0.0,
+   -0.0
+  ],
+  "solids": 26
+ },
+ "gear_drive_2": {
+  "volume_m3": 0.29486,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 2314.65,
+  "copies": 1,
+  "cg_mm": [
+   -0.0,
+   -0.0,
+   0.0
+  ],
+  "solids": 1
+ },
+ "gear_drive_3": {
+  "volume_m3": 0.176552,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 1385.93,
+  "copies": 1,
+  "cg_mm": [
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "solids": 1
+ },
+ "gear_drive_4": {
+  "volume_m3": 0.12714,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 998.05,
+  "copies": 1,
+  "cg_mm": [
+   -0.0,
+   -0.0,
+   0.0
+  ],
+  "solids": 1
+ },
+ "thrust_shaft": {
+  "volume_m3": 2.206265,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 17319.18,
+  "copies": 1,
+  "cg_mm": [
+   -1710.93,
+   0.0,
+   0.0
+  ],
+  "solids": 1
+ },
+ "thrust_bearing": {
+  "volume_m3": 0.223934,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 1757.88,
+  "copies": 1,
+  "cg_mm": [
+   -1315.27,
+   -0.0,
+   -134.23
+  ],
+  "solids": 21
+ },
+ "flywheel": {
+  "volume_m3": 0.963806,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 7565.88,
+  "copies": 1,
+  "cg_mm": [
+   -2672.61,
+   0.0,
+   -0.0
+  ],
+  "solids": 21
+ },
+ "axial_detuner": {
+  "volume_m3": 0.171321,
+  "density": 7100,
+  "fill": 1.0,
+  "mass_kg": 1216.38,
+  "copies": 1,
+  "cg_mm": [
+   24015.03,
+   0.0,
+   0.0
+  ],
+  "solids": 13
+ },
+ "free_end_shaft": {
+  "volume_m3": 0.55753,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 4376.61,
+  "copies": 1,
+  "cg_mm": [
+   24104.8,
+   -0.0,
+   0.0
+  ],
+  "solids": 1
+ },
+ "torsional_damper": {
+  "volume_m3": 5.34554,
+  "density": 7850,
+  "fill": 0.5,
+  "mass_kg": 20981.24,
+  "copies": 1,
+  "cg_mm": [
+   24618.44,
+   0.0,
+   -0.0
+  ],
+  "solids": 37
+ },
+ "bedplate_girder": {
+  "volume_m3": 1.551331,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 12177.94,
+  "copies": 16,
+  "cg_mm": [
+   -0.0,
+   -0.0,
+   -760.63
+  ],
+  "solids": 29
+ },
+ "bedplate_side": {
+  "volume_m3": 0.391335,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 3071.98,
+  "copies": 14,
+  "cg_mm": [
+   -4.44,
+   -0.0,
+   -928.96
+  ],
+  "solids": 14
+ },
+ "bedplate_pan": {
+  "volume_m3": 0.126477,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 992.84,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   197.54,
+   -2399.5
+  ],
+  "solids": 12
+ },
+ "main_bearing_cap": {
+  "volume_m3": 0.166764,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 1309.1,
+  "copies": 16,
+  "cg_mm": [
+   0.0,
+   -0.0,
+   557.66
+  ],
+  "solids": 1
+ },
+ "main_bearing_shell": {
+  "volume_m3": 0.031399,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 246.48,
+  "copies": 16,
+  "cg_mm": [
+   0.0,
+   -0.0,
+   -330.2
+  ],
+  "solids": 2
+ },
+ "main_bearing_stud": {
+  "volume_m3": 0.009165,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 71.94,
+  "copies": 16,
+  "cg_mm": [
+   -0.0,
+   0.0,
+   570.7
+  ],
+  "solids": 8
+ },
+ "tie_rod": {
+  "volume_m3": 0.314973,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 2472.54,
+  "copies": 16,
+  "cg_mm": [
+   -0.0,
+   0.0,
+   2776.58
+  ],
+  "solids": 12
+ },
+ "column_frame": {
+  "volume_m3": 1.171611,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 9197.15,
+  "copies": 16,
+  "cg_mm": [
+   0.0,
+   0.0,
+   2686.38
+  ],
+  "solids": 61
+ },
+ "column_door_side": {
+  "volume_m3": 0.240073,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 1884.57,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   148.52,
+   2778.35
+  ],
+  "solids": 6
+ },
+ "column_door": {
+  "volume_m3": 0.069261,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 543.7,
+  "copies": 14,
+  "cg_mm": [
+   0.65,
+   230.26,
+   1387.95
+  ],
+  "solids": 56
+ },
+ "oil_lever_lower": {
+  "volume_m3": 0.004795,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 37.64,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   1283.19,
+   3393.64
+  ],
+  "solids": 2
+ },
+ "oil_lever_upper": {
+  "volume_m3": 0.002798,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 21.96,
+  "copies": 14,
+  "cg_mm": [
+   -0.0,
+   884.18,
+   4059.71
+  ],
+  "solids": 2
+ },
+ "oil_pipes": {
+  "volume_m3": 0.017208,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 135.08,
+  "copies": 14,
+  "cg_mm": [
+   9.03,
+   1423.2,
+   2822.29
+  ],
+  "solids": 6
+ },
+ "scavenge_receiver": {
+  "volume_m3": 1.499493,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 11771.02,
+  "copies": 1,
+  "cg_mm": [
+   11375.0,
+   1712.87,
+   5714.11
+  ],
+  "solids": 31
+ },
+ "exhaust_manifold": {
+  "volume_m3": 4.141642,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 32511.89,
+  "copies": 1,
+  "cg_mm": [
+   11265.01,
+   2400.0,
+   10111.89
+  ],
+  "solids": 27
+ },
+ "exhaust_pipe": {
+  "volume_m3": 0.034332,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 269.51,
+  "copies": 14,
+  "cg_mm": [
+   0.0,
+   926.78,
+   9943.92
+  ],
+  "solids": 8
+ },
+ "turbocharger": {
+  "volume_m3": 4.848046,
+  "density": 7200,
+  "fill": 0.55,
+  "mass_kg": 19198.26,
+  "copies": 4,
+  "cg_mm": [
+   320.74,
+   4009.43,
+   8152.55
+  ],
+  "solids": 28
+ },
+ "air_cooler": {
+  "volume_m3": 4.531346,
+  "density": 7850,
+  "fill": 0.25,
+  "mass_kg": 8892.77,
+  "copies": 4,
+  "cg_mm": [
+   -9.51,
+   4267.91,
+   6442.31
+  ],
+  "solids": 32
+ },
+ "water_separator": {
+  "volume_m3": 0.394024,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 3093.09,
+  "copies": 4,
+  "cg_mm": [
+   -0.22,
+   3675.01,
+   4950.46
+  ],
+  "solids": 29
+ },
+ "aux_blower": {
+  "volume_m3": 0.730906,
+  "density": 7200,
+  "fill": 0.35,
+  "mass_kg": 1841.88,
+  "copies": 4,
+  "cg_mm": [
+   131.93,
+   2198.33,
+   7544.63
+  ],
+  "solids": 35
+ },
+ "supply_unit": {
+  "volume_m3": 3.825104,
+  "density": 7100,
+  "fill": 0.45,
+  "mass_kg": 12221.21,
+  "copies": 1,
+  "cg_mm": [
+   12177.55,
+   -2404.98,
+   3769.43
+  ],
+  "solids": 44
+ },
+ "rail_unit": {
+  "volume_m3": 0.226086,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 1774.77,
+  "copies": 14,
+  "cg_mm": [
+   12.34,
+   -2158.98,
+   7531.55
+  ],
+  "solids": 12
+ },
+ "fuel_rail": {
+  "volume_m3": 0.76393,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 5996.85,
+  "copies": 1,
+  "cg_mm": [
+   11375.0,
+   -1840.0,
+   7300.0
+  ],
+  "solids": 17
+ },
+ "servo_rail": {
+  "volume_m3": 0.898927,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 7056.58,
+  "copies": 1,
+  "cg_mm": [
+   11375.0,
+   -2060.0,
+   7640.0
+  ],
+  "solids": 17
+ },
+ "actuator_pipe": {
+  "volume_m3": 0.021243,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 166.76,
+  "copies": 14,
+  "cg_mm": [
+   179.84,
+   -1640.75,
+   9925.84
+  ],
+  "solids": 3
+ },
+ "injection_pipe": {
+  "volume_m3": 0.010621,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 83.37,
+  "copies": 14,
+  "cg_mm": [
+   -219.62,
+   -1160.98,
+   9061.91
+  ],
+  "solids": 6
+ },
+ "platform": {
+  "volume_m3": 1.031677,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 8098.66,
+  "copies": 1,
+  "cg_mm": [
+   11375.0,
+   907.36,
+   5932.3
+  ],
+  "solids": 164
+ },
+ "grating": {
+  "volume_m3": 7.065392,
+  "density": 7850,
+  "fill": 0.12,
+  "mass_kg": 6655.6,
+  "copies": 1,
+  "cg_mm": [
+   11375.0,
+   502.37,
+   6452.77
+  ],
+  "solids": 4
+ },
+ "ladder": {
+  "volume_m3": 0.087487,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 686.78,
+  "copies": 1,
+  "cg_mm": [
+   15662.86,
+   -366.67,
+   5800.58
+  ],
+  "solids": 45
+ },
+ "top_bracing": {
+  "volume_m3": 0.271839,
+  "density": 7850,
+  "fill": 1.0,
+  "mass_kg": 2133.93,
+  "copies": 1,
+  "cg_mm": [
+   10612.0,
+   -3211.57,
+   6780.0
+  ],
+  "solids": 10
+ }
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "part": "piston_crown",
+  "scale": "1:10",
+  "triangles": 67854,
+  "size_mm": [
+   95.7,
+   95.6,
+   43.2
+  ]
+ },
+ {
+  "part": "crosshead_pin",
+  "scale": "1:20",
+  "triangles": 9450,
+  "size_mm": [
+   45.0,
+   45.0,
+   63.6
+  ]
+ },
+ {
+  "part": "con_rod",
+  "scale": "1:20",
+  "triangles": 6466,
+  "size_mm": [
+   44.0,
+   70.5,
+   144.0
+  ]
+ },
+ {
+  "part": "crank_throw",
+  "scale": "1:20",
+  "triangles": 8648,
+  "size_mm": [
+   134.6,
+   96.0,
+   61.2
+  ]
+ },
+ {
+  "part": "exhaust_valve",
+  "scale": "1:10",
+  "triangles": 7102,
+  "size_mm": [
+   51.5,
+   51.5,
+   186.5
+  ]
+ },
+ {
+  "part": "cylinder_jacket",
+  "scale": "1:20",
+  "triangles": 7672,
+  "size_mm": [
+   83.8,
+   115.5,
+   110.0
+  ]
+ }
+]

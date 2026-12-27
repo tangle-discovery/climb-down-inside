@@ -1,0 +1,115 @@
+{
+ "hand": [
+  {
+   "what": "indicated pressure",
+   "hand": 19.594,
+   "model": 19.594,
+   "unit": "bar",
+   "gap_pct": -0.0,
+   "how": "5720 kW over 1.8096 m3 at 1.70 turns a second is 18.59 bar at the coupling; friction adds 1.0"
+  },
+  {
+   "what": "trapped mass",
+   "hand": 5.472,
+   "model": 5.069,
+   "unit": "kg",
+   "gap_pct": 7.9,
+   "how": "1.363 m3 left when the valve seals 100 deg before top, at 3.86 bar and 335 K: 95 % air, warmed 12 K by the walls, 5 % burned gas"
+  },
+  {
+   "what": "compression pressure",
+   "hand": 141.035,
+   "model": 135.531,
+   "unit": "bar",
+   "gap_pct": 4.1,
+   "how": "ratio 13.46 from the moment the valve seals, exponent 1.384, no heat lost"
+  },
+  {
+   "what": "air flow",
+   "hand": 147.547,
+   "model": 161.494,
+   "unit": "kg/s",
+   "gap_pct": -8.6,
+   "how": "6.20 kg a turn through 0.188 m2 of ports and 0.108 m2 of valve, 0.56 bar apart, ports open 72 deg; no blowdown, no suction"
+  }
+ ],
+ "steps": [
+  {
+   "load": 1.0,
+   "step_deg": 1.0,
+   "pmax": 145.9516,
+   "imep": 19.5942,
+   "bsfc": 171.7226,
+   "pcomp": 135.6221,
+   "pscav": 3.861
+  },
+  {
+   "load": 1.0,
+   "step_deg": 0.5,
+   "pmax": 146.082,
+   "imep": 19.5942,
+   "bsfc": 171.6667,
+   "pcomp": 135.5312,
+   "pscav": 3.8585
+  },
+  {
+   "load": 1.0,
+   "step_deg": 0.25,
+   "pmax": 146.0998,
+   "imep": 19.5942,
+   "bsfc": 171.6614,
+   "pcomp": 135.521,
+   "pscav": 3.8583
+  },
+  {
+   "load": 1.0,
+   "step_deg": 0.125,
+   "pmax": 146.0885,
+   "imep": 19.5942,
+   "bsfc": 171.6665,
+   "pcomp": 135.5295,
+   "pscav": 3.8585
+  },
+  {
+   "load": 0.5,
+   "step_deg": 1.0,
+   "pmax": 104.293,
+   "imep": 12.7136,
+   "bsfc": 172.4642,
+   "pcomp": 68.0904,
+   "pscav": 1.8616
+  },
+  {
+   "load": 0.5,
+   "step_deg": 0.5,
+   "pmax": 104.4799,
+   "imep": 12.7136,
+   "bsfc": 172.4124,
+   "pcomp": 68.1419,
+   "pscav": 1.8598
+  },
+  {
+   "load": 0.5,
+   "step_deg": 0.25,
+   "pmax": 104.511,
+   "imep": 12.7136,
+   "bsfc": 172.4114,
+   "pcomp": 68.0912,
+   "pscav": 1.8597
+  },
+  {
+   "load": 0.5,
+   "step_deg": 0.125,
+   "pmax": 104.5068,
+   "imep": 12.7136,
+   "bsfc": 172.4135,
+   "pcomp": 68.1198,
+   "pscav": 1.8597
+  }
+ ],
+ "half_degree_against_eighth_percent": {
+  "pmax": 0.0257,
+  "imep": 0.0,
+  "bsfc": 0.0006
+ }
+}

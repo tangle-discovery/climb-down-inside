@@ -1,0 +1,88 @@
+{
+ "rule": "IACS UR M53 Rev.6",
+ "dimensions": {
+  "s": -0.26262626262626265,
+  "w": 0.4141414141414142,
+  "b": 1.4595959595959596,
+  "r": 0.050505050505050504,
+  "dH": 0.398989898989899
+ },
+ "concentration": {
+  "bending": 3.2503219473746894,
+  "torsion": 1.7416243766127961
+ },
+ "nominal_bending_MPa": 18.759548479203463,
+ "bending": {
+  "rod force radial max kN": 6687.86198755519,
+  "min kN": -2081.920043943427,
+  "web arm m": 0.4329999999999999
+ },
+ "fatigue_strength_MPa": 189.03083051274547,
+ "cases": {
+  "all cylinders firing": {
+   "nominal_torsion_MPa": 27.190982095881704,
+   "at_rpm": 104.0,
+   "cut": [],
+   "equivalent_stress_MPa": 123.93021500297169,
+   "Q": 1.5253005936301551
+  },
+  "one cylinder cut, worst of all": {
+   "nominal_torsion_MPa": 35.08020431060266,
+   "at_rpm": 98.0,
+   "cut": [12],
+   "equivalent_stress_MPa": 141.64974191601812,
+   "Q": 1.3344947047261042
+  },
+  "12-cylinder engine (LEE2009), all firing": {
+   "nominal_torsion_MPa": 23.252819704371863,
+   "at_rpm": 104.0,
+   "cut": [],
+   "equivalent_stress_MPa": 115.99891190059783,
+   "Q": 1.629591410949875
+  }
+ },
+ "required_Q": 1.15,
+ "assumed": {
+  "tensile strength": 600.0,
+  "web yield": 320.0,
+  "fillet radius mm": 50.0,
+  "K": 1.05,
+  "friction": 0.2,
+  "shrink diameter mm": 990.0,
+  "shrink length mm": 410.00000000000006
+ },
+ "Q_if": {
+  "steel 560": 1.4639924619500548,
+  "steel 700": 1.6689532825838775,
+  "fillet 35 mm": 1.3972449496579211,
+  "fillet 70 mm": 1.6515437880124402,
+  "free-form forging, K = 1.0": 1.452667232028719,
+  "recess 30 mm": 1.509378000350959,
+  "no allowance for axial vibration (10 instead of 30)": 1.7170638039113881
+ },
+ "shrink_fit": {
+  "greatest_torque_all_firing_MNm": 11.19960175918759,
+  "greatest_torque_one_cut_MNm": 13.060210603981455,
+  "least_oversize_mm": 2.344652950254806,
+  "set_by": "torque",
+  "least_above_greatest": true,
+  "note": "where the least the torque asks for passes the most the web may bear, the assumed yield, friction or shrink length must be better in the real shaft",
+  "greatest_oversize_mm": 2.329864077669903,
+  "pressure_MPa": [160.97079660502902, 160.37790077169043],
+  "pressure_at_first_yield_MPa": 116.37718314372698,
+  "slip_torque_MNm": [20.321287112399908, 20.24643871311801],
+  "margin_against_slip": [1.8144651523639532, 1.8077820219374183],
+  "margin_one_cut": [1.5559693276465916, 1.5502383022020951],
+  "rule_wants": 2.0,
+  "why_less_than_2": "UR M53 sizes the oversize for twice the torque in a web that stays elastic; here the inner part of the web yields, so the same oversize grips a little less",
+  "hand_first_yield_slip_MNm": 14.69169689082683,
+  "heat_the_web_by_K": 196.11650485436894,
+  "if_oversize_is_1_600_of_diameter": {
+   "oversize_mm": 1.65,
+   "pressure_MPa": 124.45727632704933,
+   "margin_against_slip": 1.402884222581446,
+   "margin_one_cut": 1.2030238319717366,
+   "src": "HUDSON2007: about 1/600 on modern semi-built shafts, one man's round number; a sensitivity, not a correction"
+  }
+ }
+}

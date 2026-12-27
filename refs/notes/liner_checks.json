@@ -1,0 +1,524 @@
+{
+ "about": "refs/notes/liner_checks.py; computed with analysis/liner.py, whose misses apply here too: by its count of alkali none of the ten corroded ships should have worn",
+ "mode2_exponent": -0.284,
+ "run_in": [
+  {
+   "load": 0.5,
+   "film": 0.62,
+   "outlet_C": "normal, 75",
+   "ring_wall_C": 154.0,
+   "sulphur_pct": 2.7,
+   "acid_mg_a_turn": 1.82,
+   "alkali_over_acid": 3.91,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 10.5
+  },
+  {
+   "load": 0.5,
+   "film": 0.62,
+   "outlet_C": "normal, 75",
+   "ring_wall_C": 154.0,
+   "sulphur_pct": 1.0,
+   "acid_mg_a_turn": 0.664,
+   "alkali_over_acid": 10.7,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 3.67
+  },
+  {
+   "load": 0.5,
+   "film": 0.62,
+   "outlet_C": "normal, 75",
+   "ring_wall_C": 154.0,
+   "sulphur_pct": 0.5,
+   "acid_mg_a_turn": 0.325,
+   "alkali_over_acid": 21.9,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 1.65
+  },
+  {
+   "load": 0.5,
+   "film": 0.62,
+   "outlet_C": 70.0,
+   "ring_wall_C": 150.0,
+   "sulphur_pct": 2.7,
+   "acid_mg_a_turn": 1.82,
+   "alkali_over_acid": 3.89,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 10.7
+  },
+  {
+   "load": 0.5,
+   "film": 0.62,
+   "outlet_C": 70.0,
+   "ring_wall_C": 150.0,
+   "sulphur_pct": 1.0,
+   "acid_mg_a_turn": 0.671,
+   "alkali_over_acid": 10.6,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 3.82
+  },
+  {
+   "load": 0.5,
+   "film": 0.62,
+   "outlet_C": 70.0,
+   "ring_wall_C": 150.0,
+   "sulphur_pct": 0.5,
+   "acid_mg_a_turn": 0.331,
+   "alkali_over_acid": 21.4,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 1.81
+  },
+  {
+   "load": 0.5,
+   "film": 0.62,
+   "outlet_C": 60.0,
+   "ring_wall_C": 142.0,
+   "sulphur_pct": 2.7,
+   "acid_mg_a_turn": 1.83,
+   "alkali_over_acid": 3.88,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 10.8
+  },
+  {
+   "load": 0.5,
+   "film": 0.62,
+   "outlet_C": 60.0,
+   "ring_wall_C": 142.0,
+   "sulphur_pct": 1.0,
+   "acid_mg_a_turn": 0.676,
+   "alkali_over_acid": 10.5,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 3.96
+  },
+  {
+   "load": 0.5,
+   "film": 0.62,
+   "outlet_C": 60.0,
+   "ring_wall_C": 142.0,
+   "sulphur_pct": 0.5,
+   "acid_mg_a_turn": 0.337,
+   "alkali_over_acid": 21.1,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 1.95
+  },
+  {
+   "load": 0.5,
+   "film": 0.83,
+   "outlet_C": "normal, 75",
+   "ring_wall_C": 177.0,
+   "sulphur_pct": 2.7,
+   "acid_mg_a_turn": 2.22,
+   "alkali_over_acid": 3.2,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 8.49
+  },
+  {
+   "load": 0.5,
+   "film": 0.83,
+   "outlet_C": "normal, 75",
+   "ring_wall_C": 177.0,
+   "sulphur_pct": 1.0,
+   "acid_mg_a_turn": 0.692,
+   "alkali_over_acid": 10.3,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.109
+  },
+  {
+   "load": 0.5,
+   "film": 0.83,
+   "outlet_C": "normal, 75",
+   "ring_wall_C": 177.0,
+   "sulphur_pct": 0.5,
+   "acid_mg_a_turn": 0.317,
+   "alkali_over_acid": 22.4,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.0
+  },
+  {
+   "load": 0.5,
+   "film": 0.83,
+   "outlet_C": 70.0,
+   "ring_wall_C": 173.0,
+   "sulphur_pct": 2.7,
+   "acid_mg_a_turn": 2.3,
+   "alkali_over_acid": 3.09,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 10.6
+  },
+  {
+   "load": 0.5,
+   "film": 0.83,
+   "outlet_C": 70.0,
+   "ring_wall_C": 173.0,
+   "sulphur_pct": 1.0,
+   "acid_mg_a_turn": 0.754,
+   "alkali_over_acid": 9.42,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 1.42
+  },
+  {
+   "load": 0.5,
+   "film": 0.83,
+   "outlet_C": 70.0,
+   "ring_wall_C": 173.0,
+   "sulphur_pct": 0.5,
+   "acid_mg_a_turn": 0.334,
+   "alkali_over_acid": 21.3,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.0
+  },
+  {
+   "load": 0.5,
+   "film": 0.83,
+   "outlet_C": 60.0,
+   "ring_wall_C": 165.0,
+   "sulphur_pct": 2.7,
+   "acid_mg_a_turn": 2.39,
+   "alkali_over_acid": 2.97,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 12.9
+  },
+  {
+   "load": 0.5,
+   "film": 0.83,
+   "outlet_C": 60.0,
+   "ring_wall_C": 165.0,
+   "sulphur_pct": 1.0,
+   "acid_mg_a_turn": 0.843,
+   "alkali_over_acid": 8.43,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 3.73
+  },
+  {
+   "load": 0.5,
+   "film": 0.83,
+   "outlet_C": 60.0,
+   "ring_wall_C": 165.0,
+   "sulphur_pct": 0.5,
+   "acid_mg_a_turn": 0.389,
+   "alkali_over_acid": 18.3,
+   "wear_mm_1000h": 0.0225,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 1.03
+  },
+  {
+   "load": 0.73,
+   "film": 0.62,
+   "outlet_C": "normal, 75",
+   "ring_wall_C": 178.0,
+   "sulphur_pct": 2.7,
+   "acid_mg_a_turn": 1.7,
+   "alkali_over_acid": 5.37,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 7.56
+  },
+  {
+   "load": 0.73,
+   "film": 0.62,
+   "outlet_C": "normal, 75",
+   "ring_wall_C": 178.0,
+   "sulphur_pct": 1.0,
+   "acid_mg_a_turn": 0.535,
+   "alkali_over_acid": 17.1,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.287
+  },
+  {
+   "load": 0.73,
+   "film": 0.62,
+   "outlet_C": "normal, 75",
+   "ring_wall_C": 178.0,
+   "sulphur_pct": 0.5,
+   "acid_mg_a_turn": 0.247,
+   "alkali_over_acid": 37.0,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.0
+  },
+  {
+   "load": 0.73,
+   "film": 0.62,
+   "outlet_C": 70.0,
+   "ring_wall_C": 174.0,
+   "sulphur_pct": 2.7,
+   "acid_mg_a_turn": 1.77,
+   "alkali_over_acid": 5.17,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 9.43
+  },
+  {
+   "load": 0.73,
+   "film": 0.62,
+   "outlet_C": 70.0,
+   "ring_wall_C": 174.0,
+   "sulphur_pct": 1.0,
+   "acid_mg_a_turn": 0.579,
+   "alkali_over_acid": 15.8,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 1.39
+  },
+  {
+   "load": 0.73,
+   "film": 0.62,
+   "outlet_C": 70.0,
+   "ring_wall_C": 174.0,
+   "sulphur_pct": 0.5,
+   "acid_mg_a_turn": 0.26,
+   "alkali_over_acid": 35.2,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.0358
+  },
+  {
+   "load": 0.73,
+   "film": 0.62,
+   "outlet_C": 60.0,
+   "ring_wall_C": 166.0,
+   "sulphur_pct": 2.7,
+   "acid_mg_a_turn": 1.84,
+   "alkali_over_acid": 4.98,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 11.3
+  },
+  {
+   "load": 0.73,
+   "film": 0.62,
+   "outlet_C": 60.0,
+   "ring_wall_C": 166.0,
+   "sulphur_pct": 1.0,
+   "acid_mg_a_turn": 0.647,
+   "alkali_over_acid": 14.1,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 3.3
+  },
+  {
+   "load": 0.73,
+   "film": 0.62,
+   "outlet_C": 60.0,
+   "ring_wall_C": 166.0,
+   "sulphur_pct": 0.5,
+   "acid_mg_a_turn": 0.298,
+   "alkali_over_acid": 30.7,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.934
+  },
+  {
+   "load": 0.73,
+   "film": 0.83,
+   "outlet_C": "normal, 75",
+   "ring_wall_C": 205.0,
+   "sulphur_pct": 2.7,
+   "acid_mg_a_turn": 1.65,
+   "alkali_over_acid": 5.54,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.0
+  },
+  {
+   "load": 0.73,
+   "film": 0.83,
+   "outlet_C": "normal, 75",
+   "ring_wall_C": 205.0,
+   "sulphur_pct": 1.0,
+   "acid_mg_a_turn": 0.504,
+   "alkali_over_acid": 18.1,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.0
+  },
+  {
+   "load": 0.73,
+   "film": 0.83,
+   "outlet_C": "normal, 75",
+   "ring_wall_C": 205.0,
+   "sulphur_pct": 0.5,
+   "acid_mg_a_turn": 0.218,
+   "alkali_over_acid": 42.0,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.0
+  },
+  {
+   "load": 0.73,
+   "film": 0.83,
+   "outlet_C": 70.0,
+   "ring_wall_C": 201.0,
+   "sulphur_pct": 2.7,
+   "acid_mg_a_turn": 1.72,
+   "alkali_over_acid": 5.3,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.0
+  },
+  {
+   "load": 0.73,
+   "film": 0.83,
+   "outlet_C": 70.0,
+   "ring_wall_C": 201.0,
+   "sulphur_pct": 1.0,
+   "acid_mg_a_turn": 0.54,
+   "alkali_over_acid": 16.9,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.0
+  },
+  {
+   "load": 0.73,
+   "film": 0.83,
+   "outlet_C": 70.0,
+   "ring_wall_C": 201.0,
+   "sulphur_pct": 0.5,
+   "acid_mg_a_turn": 0.237,
+   "alkali_over_acid": 38.6,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.0
+  },
+  {
+   "load": 0.73,
+   "film": 0.83,
+   "outlet_C": 60.0,
+   "ring_wall_C": 194.0,
+   "sulphur_pct": 2.7,
+   "acid_mg_a_turn": 1.85,
+   "alkali_over_acid": 4.95,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.0
+  },
+  {
+   "load": 0.73,
+   "film": 0.83,
+   "outlet_C": 60.0,
+   "ring_wall_C": 194.0,
+   "sulphur_pct": 1.0,
+   "acid_mg_a_turn": 0.602,
+   "alkali_over_acid": 15.2,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.0
+  },
+  {
+   "load": 0.73,
+   "film": 0.83,
+   "outlet_C": 60.0,
+   "ring_wall_C": 194.0,
+   "sulphur_pct": 0.5,
+   "acid_mg_a_turn": 0.267,
+   "alkali_over_acid": 34.3,
+   "wear_mm_1000h": 0.0334,
+   "iron_um_in_48h_if_no_oil_met_the_acid": 0.0
+  }
+ ],
+ "pumps": [
+  {
+   "old_wall_C": 157.5,
+   "old_pump": "by turns",
+   "new_pump": "by load",
+   "slowing_multiplies_acid_over_alkali": {
+    "old": 0.878,
+    "new": 2.72
+   },
+   "pressure_held_share_pct": 0.42
+  },
+  {
+   "old_wall_C": 157.5,
+   "old_pump": "by turns",
+   "new_pump": "mode 2",
+   "slowing_multiplies_acid_over_alkali": {
+    "old": 0.878,
+    "new": 2.0
+   },
+   "pressure_held_share_pct": 0.54
+  },
+  {
+   "old_wall_C": 157.5,
+   "old_pump": "turned down",
+   "new_pump": "by load",
+   "slowing_multiplies_acid_over_alkali": {
+    "old": 1.24,
+    "new": 2.72
+   },
+   "pressure_held_share_pct": 0.69
+  },
+  {
+   "old_wall_C": 157.5,
+   "old_pump": "turned down",
+   "new_pump": "mode 2",
+   "slowing_multiplies_acid_over_alkali": {
+    "old": 1.24,
+    "new": 2.0
+   },
+   "pressure_held_share_pct": 1.1
+  },
+  {
+   "old_wall_C": 157.5,
+   "old_pump": "by load",
+   "new_pump": "by load",
+   "slowing_multiplies_acid_over_alkali": {
+    "old": 1.77,
+    "new": 2.72
+   },
+   "pressure_held_share_pct": 1.4
+  },
+  {
+   "old_wall_C": 157.5,
+   "old_pump": "by load",
+   "new_pump": "mode 2",
+   "slowing_multiplies_acid_over_alkali": {
+    "old": 1.77,
+    "new": 2.0
+   },
+   "pressure_held_share_pct": 4.6
+  },
+  {
+   "old_wall_C": 175.0,
+   "old_pump": "by turns",
+   "new_pump": "by load",
+   "slowing_multiplies_acid_over_alkali": {
+    "old": 1.24,
+    "new": 2.72
+   },
+   "pressure_held_share_pct": 0.61
+  },
+  {
+   "old_wall_C": 175.0,
+   "old_pump": "by turns",
+   "new_pump": "mode 2",
+   "slowing_multiplies_acid_over_alkali": {
+    "old": 1.24,
+    "new": 2.0
+   },
+   "pressure_held_share_pct": 0.94
+  },
+  {
+   "old_wall_C": 175.0,
+   "old_pump": "turned down",
+   "new_pump": "by load",
+   "slowing_multiplies_acid_over_alkali": {
+    "old": 1.74,
+    "new": 2.72
+   },
+   "pressure_held_share_pct": 1.2
+  },
+  {
+   "old_wall_C": 175.0,
+   "old_pump": "turned down",
+   "new_pump": "mode 2",
+   "slowing_multiplies_acid_over_alkali": {
+    "old": 1.74,
+    "new": 2.0
+   },
+   "pressure_held_share_pct": 3.7
+  },
+  {
+   "old_wall_C": 175.0,
+   "old_pump": "by load",
+   "new_pump": "by load",
+   "slowing_multiplies_acid_over_alkali": {
+    "old": 2.49,
+    "new": 2.72
+   },
+   "pressure_held_share_pct": 7.1
+  },
+  {
+   "old_wall_C": 175.0,
+   "old_pump": "by load",
+   "new_pump": "mode 2",
+   "slowing_multiplies_acid_over_alkali": {
+    "old": 2.49,
+    "new": 2.0
+   },
+   "pressure_held_share_pct": -2.7
+  }
+ ]
+}

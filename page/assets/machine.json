@@ -1,0 +1,34 @@
+{
+ "bytes": 5652409,
+ "solids": 5133208,
+ "places": 389756,
+ "words": 129269,
+ "light": 0,
+ "triangles": 4126871,
+ "levels": [
+  2976574,
+  1058240,
+  91559,
+  498
+ ],
+ "pieces": 181810,
+ "kinds": 7466,
+ "files": [
+  "bedplate",
+  "covers",
+  "crankshaft",
+  "exhaust",
+  "frames",
+  "fuel",
+  "galleries",
+  "jackets",
+  "pipework",
+  "pistons",
+  "room",
+  "running",
+  "supply",
+  "turbos",
+  "valves",
+  "wiring"
+ ]
+}

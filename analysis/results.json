@@ -1,0 +1,29 @@
+{
+  "torsion": {
+    "one_node": {"v": 99.42, "u": "cycles/min", "kind": "computed", "src": "analysis/torsion.py"},
+    "two_node": {"v": 532.6, "u": "cycles/min", "kind": "computed", "src": "analysis/torsion.py"},
+    "three_node": {"v": 640.4, "u": "cycles/min", "kind": "computed", "src": "analysis/torsion.py"},
+    "peak_line_one_cut": {"v": 26.7, "u": "MPa", "kind": "computed", "src": "analysis/torsion.py, at 98 rpm, order 1, on the 121 m line of the Emma Maersk class; class limit 35"}
+  },
+  "crankshaft": {
+    "acceptability": {"v": 1.53, "u": "-", "kind": "computed", "src": "analysis/crankshaft.py: IACS UR M53, rule wants 1.15; steel 600 N/mm2 and 50 mm fillet assumed"},
+    "slip_margin": {"v": 1.81, "u": "-", "kind": "computed", "src": "analysis/crankshaft.py: at the least oversize UR M53 allows, friction 0.2 assumed; the rule aims at 2 with an elastic web, and here the bore of the web yields"}
+  },
+  "tie_rod": {
+    "preload": {"v": 5220000.0, "u": "N", "kind": "computed", "src": "analysis/tie_rods.py: from the published stretch 15.5 to 17.5 mm (MM2014 1903-1) and the M140 thread; 5 % lost at the nut assumed"},
+    "joint_margin": {"v": 1.31, "u": "-", "kind": "computed", "src": "analysis/tie_rods.py: times the peak gas load on the worst girder before column and jacket part"}
+  },
+  "forces": {
+    "crosshead_pressure": {"v": 9.89, "u": "MPa", "kind": "computed", "src": "analysis/forces.py, full load"},
+    "crankpin_pressure": {"v": 17.7, "u": "MPa", "kind": "computed", "src": "analysis/forces.py, full load"},
+    "main_bearing_pressure": {"v": 11.7, "u": "MPa", "kind": "computed", "src": "analysis/forces.py, full load"},
+    "guide_force": {"v": 1.11, "u": "MN", "kind": "computed", "src": "analysis/forces.py, full load"},
+    "moment_1st_vertical": {"v": 2270.0, "u": "kNm", "kind": "computed", "src": "analysis/forces.py, full load"},
+    "moment_2nd_vertical": {"v": 1730.0, "u": "kNm", "kind": "computed", "src": "analysis/forces.py, full load"}
+  },
+  "feel": {
+    "ratio_low": {"v": 0.64, "u": "-", "kind": "computed", "src": "analysis/feel.py: platform shake after over before, one cylinder cut at full ahead, 5th percentile over 200 drawn ships and 14 cylinders; sideways, up and down and thrust only"},
+    "ratio_high": {"v": 2.2, "u": "-", "kind": "computed", "src": "analysis/feel.py: the same, 95th percentile"},
+    "once_a_turn": {"v": 0.005, "u": "m/s2", "kind": "computed", "src": "analysis/feel.py: once-a-turn motion of the platform, peak, weighted, middle case; half of us feel 0.015"}
+  }
+}

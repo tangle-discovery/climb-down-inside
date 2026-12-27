@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+.web/
+look/
+*.blend1
+cad/build/
+.venv/
+lifted/

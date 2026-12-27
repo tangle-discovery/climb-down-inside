@@ -1,0 +1,8 @@
+# First 11RTA96C, 960 x 2500 mm, 54,340 kW at 90 rpm, four turbochargers, camshaft engine. WNSD1997 figure 58, p. 41, digitised at 400 dpi by a colleague (refs/notes/measured-96C.md, section G).
+# Reading error: Pmax and Pcomp 0.2 bar, scavenge pressure 0.01 bar, temperatures 2 C, fuel 0.1 g/kWh. The figure does not say gauge or absolute (scavenge pressure can only be gauge), heating value or ambient conditions.
+# Its left end is labelled 25 but stands where a straight scale puts 30; that row is left out here.
+load_pct,pmax_bar,pcomp_bar,pscav_bar_gauge,T_before_turbine_C,T_after_turbine_C,bsfc_g_kWh
+50,97,69,0.9,347,278,167.5
+75,130,101,1.77,356,246,164.6
+85,142,114,2.14,370,246,164.9
+100,143,134,2.79,400,257,169.4

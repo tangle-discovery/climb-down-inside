@@ -1,0 +1,8 @@
+# MAN B&W 12K98ME-C, 980 x 2400 mm, 68,500 kW at 104 rpm, four MET83 turbochargers. Shop trial points of figure 9 in GUAN2014, read by eye on the enlarged figure.
+# Reading error: pressures 0.02 bar, temperatures 2 K, turbocharger speed 50 rpm, fuel 0.4 g/kWh. The figure has no cylinder pressures.
+load_pct,pscav_bar,pexh_bar,T_before_turbine_K,T_after_turbine_K,T_scav_K,tc_rpm,bsfc_g_kWh
+100,3.68,3.43,730,550,317,9982,176.7
+85,3.205,2.945,680,521,310,9168,172.2
+75,2.875,2.66,669,526,308,8659,172.6
+50,2.05,1.86,648,549,301,6929,177.3
+25,1.35,1.24,611,549,304,4028,184.3

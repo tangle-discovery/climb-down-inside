@@ -1,0 +1,350 @@
+{
+ "what": "Heat from the gas into piston crown, cover and liner of the 11RTA96C at 54,340 kW and 90 rpm, from the metal and the jacket water, not from the fuel. Low, middle, high.",
+ "parts": {
+  "crown": {
+   "kW": [
+    178,
+    217,
+    234
+   ],
+   "percent_of_fuel": [
+    1.78,
+    2.17,
+    2.34
+   ],
+   "model_kW": 102,
+   "over_the_model": [
+    1.75,
+    2.13,
+    2.29
+   ]
+  },
+  "cover": {
+   "kW": [
+    234,
+    301,
+    344
+   ],
+   "percent_of_fuel": [
+    2.34,
+    3.01,
+    3.44
+   ],
+   "model_kW": 142,
+   "over_the_model": [
+    1.65,
+    2.13,
+    2.43
+   ]
+  },
+  "liner": {
+   "kW": [
+    166,
+    185,
+    202
+   ],
+   "percent_of_fuel": [
+    1.66,
+    1.85,
+    2.02
+   ],
+   "model_kW": 243,
+   "over_the_model": [
+    0.68,
+    0.76,
+    0.83
+   ]
+  }
+ },
+ "wall_percent_of_fuel": [
+  5.8,
+  7.0,
+  7.8
+ ],
+ "model_wall_percent_of_fuel": 4.9,
+ "valve_cage": {
+  "kW": [
+   48,
+   71,
+   72
+  ],
+  "percent_of_fuel": [
+   0.48,
+   0.71,
+   0.72
+  ],
+  "what": "smooth pipe, with entrance effect, Nu = 0.07 Re^0.75. This heat reaches the jacket water after the gas has left the cylinder; the cycle counts it as exhaust"
+ },
+ "water_oil_radiation": {
+  "from_the_metal": [
+   9.2,
+   10.4,
+   11.2
+  ],
+  "cycle_as_tuned": 7.6,
+  "makers": {
+   "Sulzer 12RTA96C, 68,640 kW (WHR2004)": 11.2,
+   "MAN 12S90ME-C9.2, 69,720 kW (MANWHRS2014 PDF 5)": 8.7
+  }
+ },
+ "same_as": {
+  "film_factor": 0.49,
+  "hot_face_ratio": 2.56,
+  "what": "what heat.film_factor and heat.hot_face_ratio would be in engine.json"
+ },
+ "fuel_if_used": {
+  "full_load_fuel": 177.7,
+  "measured": 173.3,
+  "readings": 19,
+  "rms_percent": 3.89,
+  "worst": [
+   "11RT-flex96C",
+   25.0,
+   8.1
+  ],
+  "mean_miss_percent": {
+   "11RT-flex96C": 4.8,
+   "MAN B&W 7K98MC": 0.1,
+   "MAN B&W 12K98ME-C": 1.1,
+   "Sulzer 11RTA96C, 1997": 5.0
+  }
+ },
+ "peak_flux_MW_m2": {
+  "measured": 1.2,
+  "cycle_as_tuned": 1.23,
+  "with_the_metal_heat": 2.53,
+  "what": "highest flux in a turn at the cover rim of a 560 mm Sulzer, MW/m2 (Boulouchos in JENSEN2012, PDF 41). It speaks against the metal heat, unless the heat lasts longer rather than peaks higher"
+ },
+ "load_shape_of_jacket_heat": [
+  {
+   "load_pct": 50.0,
+   "model": 0.675,
+   "measured_water_rise": 0.622,
+   "man_formula": 0.629
+  },
+  {
+   "load_pct": 70.0,
+   "model": 0.803,
+   "measured_water_rise": 0.777,
+   "man_formula": 0.777
+  },
+  {
+   "load_pct": 85.0,
+   "model": 0.897,
+   "measured_water_rise": 0.811,
+   "man_formula": 0.889
+  },
+  {
+   "load_pct": 100.0,
+   "model": 1.0,
+   "measured_water_rise": 1.0,
+   "man_formula": 1.0
+  }
+ ],
+ "friction_shares_percent": {
+  "rings": 59,
+  "guide_shoes": 23,
+  "bearings": 12,
+  "skirt": 4,
+  "rod_seal": 2
+ },
+ "makers_percent_of_fuel": {
+  "Sulzer 12RTA96C, 68,640 kW (WHR2004)": {
+   "shaft": 49.3,
+   "exhaust": 25.4,
+   "cooler": 14.1,
+   "jacket": 6.3,
+   "oil": 4.3,
+   "radiation": 0.6
+  },
+  "MAN 12S90ME-C9.2, 69,720 kW (MANWHRS2014 PDF 5)": {
+   "shaft": 49.3,
+   "exhaust": 25.5,
+   "cooler": 16.5,
+   "jacket": 5.2,
+   "oil": 2.9,
+   "radiation": 0.6
+  }
+ },
+ "crown": {
+  "isotherms_kW_m2": [
+   227,
+   246,
+   265
+  ],
+  "by_ring_radius_mm": [
+   95,
+   167,
+   245,
+   316,
+   398
+  ],
+  "by_ring_isotherms": [
+   195,
+   252,
+   286,
+   278,
+   244
+  ],
+  "by_ring_cell_on_calculated": [
+   202,
+   258,
+   293,
+   276,
+   274
+  ],
+  "by_ring_cell_on_measured": [
+   225,
+   275,
+   375,
+   361,
+   325
+  ],
+  "measured_over_calculated": 1.22,
+  "measured_over_calculated_band": [
+   1.22,
+   1.22
+  ],
+  "measured_kW_m2": [
+   277,
+   300,
+   323
+  ]
+ },
+ "liner": {
+  "depth_mm": [
+   45,
+   157,
+   207.6,
+   272,
+   378,
+   479
+  ],
+  "measured_C": [
+   273,
+   233,
+   245,
+   232,
+   186,
+   184
+  ],
+  "runs": {
+   "used": {
+    "factor": 0.83,
+    "rms_K": 27.4,
+    "gas_kW": 185,
+    "rubbing_kW": 29,
+    "upper_four_depths": 0.94,
+    "each_depth": [
+     1.05,
+     0.91,
+     0.97,
+     0.81,
+     0.5,
+     0.58
+    ],
+    "wall_C": [
+     240,
+     222,
+     226,
+     234,
+     231,
+     215
+    ]
+   },
+   "conductivity 40": {
+    "factor": 0.74,
+    "rms_K": 28.3,
+    "gas_kW": 166,
+    "rubbing_kW": 29,
+    "upper_four_depths": 0.85,
+    "each_depth": [
+     0.96,
+     0.82,
+     0.87,
+     0.71,
+     0.44,
+     0.51
+    ],
+    "wall_C": [
+     238,
+     222,
+     227,
+     236,
+     233,
+     215
+    ]
+   },
+   "conductivity 50": {
+    "factor": 0.91,
+    "rms_K": 26.8,
+    "gas_kW": 202,
+    "rubbing_kW": 29,
+    "upper_four_depths": 1.03,
+    "each_depth": [
+     1.14,
+     0.99,
+     1.07,
+     0.9,
+     0.56,
+     0.64
+    ],
+    "wall_C": [
+     242,
+     223,
+     226,
+     233,
+     230,
+     215
+    ]
+   },
+   "water film x0.7": {
+    "factor": 0.79,
+    "rms_K": 25.1,
+    "gas_kW": 176,
+    "rubbing_kW": 29,
+    "upper_four_depths": 0.89,
+    "each_depth": [
+     0.97,
+     0.85,
+     0.92,
+     0.77,
+     0.49,
+     0.57
+    ],
+    "wall_C": [
+     245,
+     224,
+     227,
+     234,
+     229,
+     212
+    ]
+   },
+   "water film x1.4": {
+    "factor": 0.86,
+    "rms_K": 29.3,
+    "gas_kW": 191,
+    "rubbing_kW": 29,
+    "upper_four_depths": 0.98,
+    "each_depth": [
+     1.13,
+     0.95,
+     1.01,
+     0.83,
+     0.51,
+     0.58
+    ],
+    "wall_C": [
+     236,
+     221,
+     226,
+     235,
+     233,
+     218
+    ]
+   }
+  }
+ },
+ "weakest": "The cover: its cooling bores are not drawn anywhere we have, so its heat is what is left of the jacket water. Next the crown: the oil end of the bores was measured by thermocouples whose depth is not printed."
+}

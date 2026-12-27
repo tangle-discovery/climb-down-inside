@@ -1,0 +1,22 @@
+// Everything lettered on the engine, drawn once into one sheet: number plates, dials, counter drums, stencils.
+import * as THREE from 'three';
+const N = 1020;                                                       // corners fall on multiples of 4, so a byte holds them exactly
+export function makeSigns(orders) {
+  const c = document.createElement('canvas'); c.width = c.height = N; const g = c.getContext('2d'), rects = {}; let x = 0, y = 0, row = 0;
+  const slot = (k, w, h, draw) => { w = Math.ceil(w / 4) * 4; h = Math.ceil(h / 4) * 4; if (x + w > N) { x = 0; y += row + 4; row = 0; } g.save(); g.translate(x, y); g.beginPath(); g.rect(0, 0, w, h); g.clip(); draw(g, w, h); g.restore(); if (y + h > N) console.error('signs: the sheet is full at ' + k); rects[k] = [x / N, y / N, (x + w) / N, (y + h) / N]; x += w + 4; row = Math.max(row, h); };
+  const F = (px, f = 'plate') => `${px}px ${f}, "DIN Alternate", sans-serif`, mid = () => { g.textAlign = 'center'; g.textBaseline = 'middle'; };
+  // telegraph face: enamel sectors, one order each
+  slot('dial', 512, 512, (g, w) => { const R = w / 2, n = orders.length, a0 = -2.25, a1 = 2.25, st = (a1 - a0) / n; g.translate(R, R); g.fillStyle = '#0c0d0d'; g.fillRect(-R, -R, w, w);
+    orders.forEach((o, i) => { const a = a0 + st * i - Math.PI / 2; g.beginPath(); g.moveTo(0, 0); g.arc(0, 0, R * .97, a, a + st); g.closePath(); g.fillStyle = o.past ? '#7d1a10' : i % 2 ? '#e4dfcf' : '#d3cdb9'; g.fill(); g.strokeStyle = '#1a1a18'; g.lineWidth = 3; g.stroke(); g.save(); g.rotate(a0 + st * (i + .5)); g.translate(0, -R * .74); mid(); g.fillStyle = o.past ? '#f1e7cf' : '#141412'; const L = o.name.split(' '); g.font = F(L.some(t => t.length > 5) ? 34 : 40); L.forEach((t, k) => g.fillText(t.toUpperCase(), 0, (k - (L.length - 1) / 2) * 38)); g.restore(); });
+    g.beginPath(); g.arc(0, 0, R * .40, 0, 7); g.fillStyle = '#16211c'; g.fill(); g.strokeStyle = '#c9a24a'; g.lineWidth = 7; g.stroke(); mid(); g.fillStyle = '#d8cda8'; g.font = F(30); g.fillText('ENGINE', 0, R * .62 + 20); g.font = F(25); g.fillText('ORDERS', 0, R * .62 + 52); });
+  slot('drum', 60, 480, (g, w, h) => { g.fillStyle = '#ebe5d3'; g.fillRect(0, 0, w, h); mid(); g.fillStyle = '#121211'; g.font = F(50); for (let k = 0; k < 10; k++) g.fillText(k, w / 2, h * (k + .5) / 10 + 2); });
+  slot('hours', 240, 40, (g, w, h) => { g.fillStyle = '#e0d9c4'; g.fillRect(0, 0, w, h); mid(); g.fillStyle = '#141412'; g.font = F(33); g.fillText('HOURS RUN', w / 2, h / 2 + 2); });
+  slot('book', 260, 160, (g, w, h) => { g.fillStyle = '#ded3b4'; g.fillRect(0, 0, w, h); g.strokeStyle = '#1b1b19'; g.lineWidth = 3; g.strokeRect(7, 7, w - 14, h - 14); mid(); g.fillStyle = '#141412'; g.font = F(58); g.fillText('TEST', w / 2, h * .33); g.fillText('BOOK', w / 2, h * .70); });
+  const plate = (k, col, ink, L, px) => slot(k, 160, 120, (g, w, h) => { g.fillStyle = col; g.fillRect(0, 0, w, h); mid(); g.fillStyle = ink; g.font = F(px); L.forEach((t, i) => g.fillText(t, w / 2, h * (.31 + .40 * i))); });
+  plate('cutout', '#7d1a10', '#efe6cf', ['CUT', 'OUT'], 50); plate('putback', '#e0d9c4', '#141412', ['PUT', 'BACK'], 50);   // the telephone's own plate says what a touch does next
+  slot('cuttag', 128, 160, (g, w, h) => { g.fillStyle = '#b3200f'; g.fillRect(0, 0, w, h); g.fillStyle = '#0b0a08'; g.beginPath(); g.arc(w / 2, 22, 8, 0, 7); g.fill(); mid(); g.fillStyle = '#fff3dc'; g.font = F(58); g.fillText('CUT', w / 2, h * .60); });
+  for (let i = 1; i <= 14; i++) slot('n' + i, 68, 68, (g, w, h) => { g.fillStyle = '#e0d9c4'; g.fillRect(0, 0, w, h); g.strokeStyle = '#1b1b19'; g.lineWidth = 4; g.strokeRect(5, 5, w - 10, h - 10); mid(); g.fillStyle = '#141412'; g.font = F(46); g.fillText(i, w / 2, h / 2 + 3); });
+  slot('rail', 300, 44, (g, w, h) => { g.fillStyle = '#d3cdb9'; g.fillRect(0, 0, w, h); mid(); g.fillStyle = '#141412'; g.font = F(28); g.fillText('FUEL VALVES', w / 2, h / 2 + 2); });
+  slot('aft', 520, 96, (g, w, h) => { g.fillStyle = '#d3cdb9'; g.fillRect(0, 0, w, h); g.fillStyle = '#141412'; g.beginPath(); g.moveTo(20, h / 2); g.lineTo(78, 18); g.lineTo(78, 38); g.lineTo(150, 38); g.lineTo(150, h - 38); g.lineTo(78, h - 38); g.lineTo(78, h - 18); g.closePath(); g.fill(); mid(); g.font = F(58); g.fillText('PROPELLER', 335, h / 2 + 3); });
+  const t = new THREE.CanvasTexture(c); t.flipY = false; t.colorSpace = THREE.NoColorSpace; t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter; return { tex: t, rects };
+}

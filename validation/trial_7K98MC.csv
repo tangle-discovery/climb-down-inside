@@ -1,0 +1,7 @@
+# MAN B&W 7K98MC, 980 x 2660 mm, 40,100 kW at 94 rpm, three turbochargers. Shop trial points of figure 3 in GUAN2015 (Energies 8, 2015, CC BY), marker centres read at 400 dpi.
+# Reading error: pressures of air and gas 0.01 bar, temperatures 1 K, turbocharger speed 27 rpm, Pmax and Pcomp 0.3 bar, fuel 0.2 g/kWh. The figure does not print the correction to standard conditions.
+load_pct,pscav_bar,pexh_bar,T_before_turbine_K,T_after_turbine_K,T_compressor_out_K,T_scav_K,tc_rpm,pmax_bar,pcomp_bar,bsfc_g_kWh
+100,3.62,3.33,663,510,461,311,10928,139.4,126.9,177.9
+75,2.86,2.61,614,495,425,307,9680,128.1,99.8,175.9
+50,2.04,1.85,600,514,384,303,7794,98.0,72.1,179.5
+25,1.32,1.23,577,538,324,305,4307,73.5,47.4,186.3

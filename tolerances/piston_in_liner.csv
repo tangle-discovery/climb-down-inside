@@ -1,0 +1,6 @@
+place,liner_at,diameter_mm,cold_min_mm,cold_max_mm,liner_K,piston_K,hot_min_mm,hot_max_mm,hot_min_sheets_of_paper,sizes,temperatures
+top land,top,951.7,8.3,8.63,480,523,7.68,8.01,77.0,published,"published liner top, rest assumed"
+ring lands,top,956.7,3.3,3.63,480,523,2.67,3.0,27.0,published,"published liner top, rest assumed"
+skirt,middle,958.9,1.1,1.53,423,363,1.75,2.18,17.0,published,"published liner top, rest assumed"
+rubbing band,middle,959.3,0.7,1.03,423,363,1.35,1.68,13.0,published,"published liner top, rest assumed"
+rubbing band,low,959.3,0.7,1.03,343,363,0.49,0.82,5.0,published,"published liner top, rest assumed"
